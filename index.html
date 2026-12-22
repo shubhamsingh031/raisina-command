@@ -1,0 +1,2465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAISINA COMMAND — Prime Minister of India</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       APP SHELL: SOUTH BLOCK WAR ROOM
+       ========================================================= -->
+  <div id="app" class="war-room-shell">
+
+    <!-- ===================== TOP HUD BAR ===================== -->
+    <header class="top-hud" role="banner">
+      <div class="hud-brand">
+        <div class="emblem-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32">
+            <circle cx="18" cy="18" r="15" fill="none" stroke="currentColor" stroke-width="1.6" />
+            <circle cx="18" cy="18" r="4" fill="currentColor" />
+            <g stroke="currentColor" stroke-width="1.2">
+              <line x1="18" y1="3" x2="18" y2="11" />
+              <line x1="18" y1="25" x2="18" y2="33" />
+              <line x1="3" y1="18" x2="11" y2="18" />
+              <line x1="25" y1="18" x2="33" y2="18" />
+              <line x1="7.4" y1="7.4" x2="13" y2="13" />
+              <line x1="23" y1="23" x2="28.6" y2="28.6" />
+              <line x1="28.6" y1="7.4" x2="23" y2="13" />
+              <line x1="13" y1="23" x2="7.4" y2="28.6" />
+            </g>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">RAISINA COMMAND</h1>
+          <span class="brand-subtitle">PMO STRATEGIC WAR ROOM · SOUTH BLOCK</span>
+        </div>
+      </div>
+
+      <!-- 6 CORE KPI STRIP -->
+      <div class="hud-kpis" aria-label="National Key Performance Indicators">
+        <div class="kpi-pill" data-kpi="gdp" title="Nominal GDP and Annualized Real Growth Rate">
+          <span class="kpi-label">GDP / GROWTH</span>
+          <div class="kpi-value-row">
+            <span id="kpi-gdp" class="mono">$4.28T</span>
+            <span id="kpi-gdp-growth" class="kpi-sub mono">6.8%</span>
+            <span id="kpi-gdp-delta" class="kpi-delta neutral">—</span>
+          </div>
+        </div>
+
+        <div class="kpi-pill" data-kpi="fiscal" title="Treasury Cash Reserve and Fiscal Deficit (% of GDP)">
+          <span class="kpi-label">DEFICIT / RESERVES</span>
+          <div class="kpi-value-row">
+            <span id="kpi-deficit" class="mono">4.9%</span>
+            <span id="kpi-forex" class="kpi-sub mono">$655B</span>
+            <span id="kpi-deficit-delta" class="kpi-delta neutral">—</span>
+          </div>
+        </div>
+
+        <div class="kpi-pill" data-kpi="approval" title="Weighted National Public Approval">
+          <span class="kpi-label">PUBLIC APPROVAL</span>
+          <div class="kpi-value-row">
+            <span id="kpi-approval" class="mono">58.0%</span>
+            <span id="kpi-approval-delta" class="kpi-delta neutral">—</span>
+          </div>
+        </div>
+
+        <div class="kpi-pill" data-kpi="security" title="Composite National Security & Deterrence Index">
+          <span class="kpi-label">NAT. SECURITY</span>
+          <div class="kpi-value-row">
+            <span id="kpi-security" class="mono">72 / 100</span>
+            <span id="kpi-security-delta" class="kpi-delta neutral">—</span>
+          </div>
+        </div>
+
+        <div class="kpi-pill" data-kpi="influence" title="Global Diplomatic & Strategic Clout">
+          <span class="kpi-label">GLOBAL INFLUENCE</span>
+          <div class="kpi-value-row">
+            <span id="kpi-influence" class="mono">66 / 100</span>
+            <span id="kpi-influence-delta" class="kpi-delta neutral">—</span>
+          </div>
+        </div>
+
+        <div class="kpi-pill" data-kpi="seats" title="Lok Sabha Coalition Strength (272 Required for Majority)">
+          <span class="kpi-label">LOK SABHA</span>
+          <div class="kpi-value-row">
+            <span id="kpi-seats" class="mono">296 / 543</span>
+            <span id="kpi-seats-delta" class="kpi-delta neutral">—</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CLOCK, SPEED & SYSTEM CONTROLS -->
+      <div class="hud-controls">
+        <div class="date-box">
+          <div class="date-row">
+            <span id="hud-date" class="mono date-main">MAY 2026</span>
+            <span id="hud-difficulty-badge" class="badge badge-neutral">NORMAL</span>
+          </div>
+          <span id="hud-term-countdown" class="mono date-sub">TERM 1 · 60 MO TO POLLS</span>
+        </div>
+
+        <div class="time-controls" role="group" aria-label="Simulation Speed Controls">
+          <button id="btn-pause" class="btn-icon active" data-speed="0" title="Pause Simulation">❚❚</button>
+          <button id="btn-speed-1x" class="btn-icon" data-speed="1" title="Normal Speed (1x)">1x</button>
+          <button id="btn-speed-2x" class="btn-icon" data-speed="2" title="Fast Speed (2x)">2x</button>
+          <button id="btn-next-month" class="btn-primary btn-advance" title="Advance 1 Month (Spacebar)">
+            NEXT MONTH ▶
+          </button>
+        </div>
+
+        <div class="utility-controls">
+          <button id="btn-audio-toggle" class="btn-icon" title="Toggle War Room Audio" aria-pressed="true">🔊</button>
+          <button id="btn-save-load" class="btn-secondary" title="Save / Load Game">SAVES</button>
+          <button id="btn-chronicle" class="btn-secondary" title="Open PMO Historical Chronicle">CHRONICLE</button>
+          <button id="btn-cmd-palette" class="btn-ghost mono" title="Quick Command Palette (Press / or Ctrl+K)">CMD /</button>
+          <button id="btn-analytics" class="btn-secondary" title="Executive Analytics & 60-Month Forecast (Press A)">ANALYTICS</button>
+          <button id="btn-undo-turn" class="btn-ghost mono" title="Undo Last Month (Ctrl+Z)" disabled>↶ UNDO</button>
+          <button id="btn-engine-diag" class="btn-engine-pill mono" title="Engine Diagnostics & 500-Run Monte Carlo Simulator (Press E)">
+            <span id="engine-led" class="engine-led ok"></span>
+            <span id="engine-hud-text">ENGINE · 0 ERR</span>
+          </button>
+          <button id="btn-guide-manual" class="btn-guide mono" title="Interactive Tutorial & PM Field Manual (Press H)">? GUIDE</button>
+          <button id="btn-realism-desk" class="btn-secondary mono" title="Bharat Realism Desk: Monsoon, Coal, SPR, FCI, BRO & NCA (Press R)">REALISM</button>
+          <button id="btn-atlas-open" class="btn-secondary mono" title="Bharat 36-State Atlas & Extended Diplomacy (Press B)">ATLAS</button>
+          <button id="btn-tech-open" class="btn-secondary mono" title="24-Program Strategic Tech Tree (Press T)">TECH</button>
+          <button id="btn-seats543-open" class="btn-secondary mono" title="543 Lok Sabha Constituencies & 100 National Schemes (Press C)">543 &amp; SCHEMES</button>
+          <button id="btn-ost-toggle" class="btn-secondary mono" title="War Room Lossless Soundtrack Player (Press M)">♫ OST</button>
+          <button id="btn-v35-suite" class="btn-guide mono" title="Deep Command Suite: Theatre OrBat, Treaty Table, Bill Crafter, RBI & Press Q&A (Press G)">★ COMMAND</button>
+          <button id="btn-v40-warroom" class="btn-danger mono" title="Grand Strategy War Room: Wargame, 8 Sensex Sectors, Counter-Intel, Scenarios & Hall of Fame (Press W)">⚔ WAR ROOM</button>
+          <button id="btn-v45-hub" class="btn-secondary mono" title="Sovereign Ops Hub: ISRO Launch Control, PPP Tenders, Water/HDI, Supreme Court & Chanakya AI (Press X)">⚡ OPS HUB</button>
+          <button id="btn-v50-global" class="btn-secondary mono" title="Global Summits, Supply Chains, Sovereign Wealth Fund, NDMA & Shadow Cabinet (Press V)">🌐 GLOBAL</button>
+          <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================== MAIN WORKSPACE GRID ===================== -->
+    <div class="workspace-body">
+
+      <!-- LEFT NAVIGATION RAIL -->
+      <nav class="nav-rail" aria-label="Ministries Navigation">
+        <div class="nav-rail-top">
+          <span class="nav-section-label">COMMAND PORTFOLIOS</span>
+          <button type="button" id="btn-toggle-rail" class="btn-icon rail-toggle-btn" title="Compact / Expand Sidebar">⇄</button>
+        </div>
+        <button class="nav-btn active" data-tab="pmo" aria-selected="true">
+          <span class="nav-code mono">01</span>
+          <span class="nav-meta">
+            <span class="nav-title">PMO Overview</span>
+            <span class="nav-desc">Map, Alerts & Telemetry</span>
+          </span>
+          <span id="badge-pmo" class="nav-badge hidden">0</span>
+        </button>
+
+        <button class="nav-btn" data-tab="finance" aria-selected="false">
+          <span class="nav-code mono">02</span>
+          <span class="nav-meta">
+            <span class="nav-title">Finance</span>
+            <span class="nav-desc">Union Budget & Macro</span>
+          </span>
+          <span id="badge-finance" class="nav-badge hidden">!</span>
+        </button>
+
+        <button class="nav-btn" data-tab="defence" aria-selected="false">
+          <span class="nav-code mono">03</span>
+          <span class="nav-meta">
+            <span class="nav-title">Defence</span>
+            <span class="nav-desc">Forces, Borders & Arms</span>
+          </span>
+          <span id="badge-defence" class="nav-badge hidden">!</span>
+        </button>
+
+        <button class="nav-btn" data-tab="mea" aria-selected="false">
+          <span class="nav-code mono">04</span>
+          <span class="nav-meta">
+            <span class="nav-title">External Affairs</span>
+            <span class="nav-desc">Diplomacy & Trade Blocs</span>
+          </span>
+          <span id="badge-mea" class="nav-badge hidden">0</span>
+        </button>
+
+        <button class="nav-btn" data-tab="home" aria-selected="false">
+          <span class="nav-code mono">05</span>
+          <span class="nav-meta">
+            <span class="nav-title">Home & Parliament</span>
+            <span class="nav-desc">Bills, Voters & Stability</span>
+          </span>
+          <span id="badge-home" class="nav-badge hidden">0</span>
+        </button>
+
+        <button class="nav-btn" data-tab="infra" aria-selected="false">
+          <span class="nav-code mono">06</span>
+          <span class="nav-meta">
+            <span class="nav-title">Infra, Tech & Space</span>
+            <span class="nav-desc">Mega-Projects & ISRO</span>
+          </span>
+          <span id="badge-infra" class="nav-badge hidden">0</span>
+        </button>
+
+        <button class="nav-btn" data-tab="cabinet" aria-selected="false">
+          <span class="nav-code mono">07</span>
+          <span class="nav-meta">
+            <span class="nav-title">Cabinet &amp; States</span>
+            <span class="nav-desc">Ministers &amp; Rajya Sabha</span>
+          </span>
+          <span id="badge-cabinet" class="nav-badge hidden">!</span>
+        </button>
+
+        <button class="nav-btn" data-tab="ops" aria-selected="false">
+          <span class="nav-code mono">08</span>
+          <span class="nav-meta">
+            <span class="nav-title">Intel, Media &amp; Ops</span>
+            <span class="nav-desc">R&amp;AW, Narrative &amp; Opposition</span>
+          </span>
+          <span id="badge-ops" class="nav-badge hidden">!</span>
+        </button>
+
+        <button class="nav-btn" data-tab="vision" aria-selected="false">
+          <span class="nav-code mono">09</span>
+          <span class="nav-meta">
+            <span class="nav-title">Markets &amp; Vision</span>
+            <span class="nav-desc">Global, Ordinances &amp; Goals</span>
+          </span>
+          <span id="badge-vision" class="nav-badge hidden">★</span>
+        </button>
+
+        <button class="nav-btn" data-tab="campaign" aria-selected="false">
+          <span class="nav-code mono">10</span>
+          <span class="nav-meta">
+            <span class="nav-title">Campaign &amp; Courts</span>
+            <span class="nav-desc">543 Polls &amp; Institutions</span>
+          </span>
+          <span id="badge-campaign" class="nav-badge hidden">!</span>
+        </button>
+
+        <!-- QUICK RESOURCE SUMMARY IN RAIL FOOTER -->
+        <div class="rail-footer">
+          <div class="rail-stat">
+            <span class="rail-stat-label">POLITICAL CAPITAL</span>
+            <span id="rail-pol-cap" class="mono rail-stat-val">45 / 100</span>
+          </div>
+          <div class="rail-progress">
+            <div id="rail-pol-cap-bar" class="rail-progress-fill" style="width: 45%;"></div>
+          </div>
+
+          <div class="rail-stat">
+            <span class="rail-stat-label">TREASURY SURPLUS</span>
+            <span id="rail-treasury" class="mono rail-stat-val">₹2.4L Cr</span>
+          </div>
+
+          <div class="rail-stat">
+            <span class="rail-stat-label">AUTOSAVE</span>
+            <span id="rail-autosave-status" class="mono rail-stat-muted">READY</span>
+          </div>
+        </div>
+      </nav>
+
+      <!-- MAIN CONTENT VIEWS CONTAINER -->
+      <main class="main-viewport" id="main-viewport">
+
+        <!-- ACTIVE MULTI-TURN CRISIS ESCALATION BANNER (v1.5) -->
+        <div id="active-crisis-banner" class="crisis-banner hidden" role="alert">
+          <div class="crisis-banner-top">
+            <div class="crisis-banner-title-wrap">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span id="crisis-banner-eyebrow" class="badge badge-crimson mono">ACTIVE STANDOFF · LEVEL 2/5</span>
+              <strong id="crisis-banner-title">Frontier Escalation</strong>
+            </div>
+            <div class="crisis-banner-progress-wrap">
+              <span class="mono small-muted">RESOLUTION:</span>
+              <div class="crisis-mini-track"><div id="crisis-banner-bar" class="crisis-mini-fill" style="width: 20%;"></div></div>
+              <span id="crisis-banner-pct" class="mono">20%</span>
+            </div>
+          </div>
+          <div class="crisis-banner-bottom">
+            <span id="crisis-banner-desc" class="small-muted">Select a War Room directive to contain or de-escalate this crisis.</span>
+            <div class="crisis-banner-actions">
+              <button type="button" id="btn-crisis-contain" class="btn-secondary">TACTICAL CONTAINMENT</button>
+              <button type="button" id="btn-crisis-hotline" class="btn-secondary">HOTLINE DE-ESCALATE (-6 PC)</button>
+              <button type="button" id="btn-crisis-surge" class="btn-danger">FORCE PROJECTION SURGE</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- =====================================================
+             TAB 1: PMO OVERVIEW
+             ===================================================== -->
+        <section id="tab-pmo" class="tab-view active" aria-label="PMO Overview">
+          <div class="view-header">
+            <div>
+              <h2>Prime Minister's Office — Strategic Situation Room</h2>
+              <p class="view-subtitle">Real-time theatre status, cabinet memos, and national telemetry.</p>
+            </div>
+            <div class="header-actions">
+              <span id="pmo-threat-level" class="status-chip chip-stable">DEFCON: GUARDED</span>
+              <span id="pmo-election-phase" class="status-chip chip-info">GOVERNANCE PHASE</span>
+            </div>
+          </div>
+
+          <div id="monthly-delta-ribbon" class="delta-ribbon" aria-label="Monthly Telemetry Changes">
+            <span class="delta-ribbon-label mono">LAST TICK DELTA</span>
+            <div id="delta-ribbon-chips" class="delta-ribbon-chips mono">
+              <span class="delta-chip neutral">Awaiting first monthly tick...</span>
+            </div>
+          </div>
+
+          <div class="pmo-grid">
+            <!-- INTERACTIVE GEOPOLITICAL SVG MAP -->
+            <article class="panel panel-map">
+              <div class="panel-header">
+                <h3>Strategic Theatre Map — Indian Subcontinent & IOR</h3>
+                <div class="map-layer-tabs" role="group" aria-label="Map Overlay Layers">
+                  <button type="button" class="layer-btn active" data-map-layer="security">SECURITY</button>
+                  <button type="button" class="layer-btn" data-map-layer="economy">CORRIDORS</button>
+                  <button type="button" class="layer-btn" data-map-layer="political">POLITICAL</button>
+                </div>
+                <div class="map-legend">
+                  <span class="legend-item"><i class="dot dot-emerald"></i>Stable</span>
+                  <span class="legend-item"><i class="dot dot-saffron"></i>Elevated</span>
+                  <span class="legend-item"><i class="dot dot-crimson"></i>Flashpoint</span>
+                </div>
+              </div>
+
+              <div class="map-stage" id="map-stage">
+                <img id="map-backdrop-2k" class="map-backdrop-2k hidden" alt="" aria-hidden="true" />
+                <canvas id="war-room-canvas" class="war-room-canvas" aria-hidden="true"></canvas>
+                <svg id="strategic-map" viewBox="0 0 760 540" role="img" aria-label="Interactive Geopolitical Map of India and Indian Ocean Region">
+                  <defs>
+                    <pattern id="tactical-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+                      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="0.8" />
+                    </pattern>
+                    <radialGradient id="ocean-glow" cx="50%" cy="65%" r="60%">
+                      <stop offset="0%" stop-color="#112238" />
+                      <stop offset="100%" stop-color="#070d16" />
+                    </radialGradient>
+                  </defs>
+
+                  <!-- Ocean & Tactical Grid Backdrop -->
+                  <rect width="760" height="540" fill="url(#ocean-glow)" />
+                  <rect width="760" height="540" fill="url(#tactical-grid)" />
+
+                  <!-- Maritime Shipping Lanes -->
+                  <g class="sea-lanes" stroke="rgba(96,165,250,0.22)" stroke-width="1.2" stroke-dasharray="5 5" fill="none">
+                    <path d="M 45 270 Q 170 330 290 420 T 665 445" />
+                    <path d="M 105 175 Q 205 295 275 360" />
+                    <path d="M 465 290 Q 545 365 665 445" />
+                  </g>
+
+                  <!-- Neighboring Geopolitical Silhouettes (Stylized Context) -->
+                  <g class="neighbor-layer">
+                    <!-- Western Neighbor Zone -->
+                    <path id="map-neighbor-west" class="map-neighbor" data-zone="western_border"
+                      d="M 120 75 L 245 65 L 258 145 L 210 218 L 155 225 L 95 180 Z" />
+                    <!-- Northern Plateau / LAC Neighbor -->
+                    <path id="map-neighbor-north" class="map-neighbor" data-zone="northern_border"
+                      d="M 270 32 L 620 32 L 645 160 L 535 168 L 430 148 L 325 125 Z" />
+                    <!-- Eastern Neighbors -->
+                    <path id="map-neighbor-east" class="map-neighbor" data-zone="south_asia"
+                      d="M 555 185 L 650 175 L 675 315 L 590 325 L 545 245 Z" />
+                    <!-- Sri Lanka -->
+                    <path id="map-neighbor-sl" class="map-neighbor" data-zone="indian_ocean"
+                      d="M 386 418 C 397 416, 405 432, 398 448 C 391 456, 380 450, 381 436 Z" />
+                  </g>
+
+                  <!-- INDIA MAINLAND & STRATEGIC REGIONS -->
+                  <g id="india-regions">
+                    <!-- Northern Frontier / Ladakh & Himalayas -->
+                    <path id="zone-northern" class="map-zone" data-zone="northern_border"
+                      d="M 268 72 L 325 60 L 385 92 L 420 135 L 352 152 L 296 140 L 265 110 Z" />
+
+                    <!-- Western Frontier / Punjab-Rajasthan-Gujarat -->
+                    <path id="zone-western" class="map-zone" data-zone="western_border"
+                      d="M 265 110 L 296 140 L 320 205 L 292 260 L 222 268 L 198 232 L 238 188 L 256 142 Z" />
+
+                    <!-- Hindi Heartland / Central & National Capital Region -->
+                    <path id="zone-heartland" class="map-zone" data-zone="heartland"
+                      d="M 296 140 L 352 152 L 442 178 L 468 232 L 415 268 L 318 265 L 292 260 L 320 205 Z" />
+
+                    <!-- East & Northeast Corridor -->
+                    <path id="zone-northeast" class="map-zone" data-zone="northeast"
+                      d="M 442 178 L 518 162 L 598 158 L 608 198 L 558 228 L 520 208 L 492 248 L 468 232 Z" />
+
+                    <!-- Deccan & Southern Tech/Industrial Belt -->
+                    <path id="zone-south" class="map-zone" data-zone="south_india"
+                      d="M 292 260 L 415 268 L 452 292 L 395 362 L 364 415 L 336 410 L 302 332 L 278 282 Z" />
+
+                    <!-- Andaman & Nicobar / IOR Chokepoint Command -->
+                    <g id="zone-ior" class="map-zone" data-zone="indian_ocean">
+                      <ellipse cx="360" cy="468" rx="145" ry="42" class="maritime-zone-ring" />
+                      <circle cx="556" cy="378" r="5" />
+                      <circle cx="561" cy="396" r="4" />
+                      <circle cx="568" cy="418" r="5" />
+                      <circle cx="268" cy="404" r="4" />
+                    </g>
+                  </g>
+
+                  <!-- Strategic Markers & Dynamic Alert Pulses -->
+                  <g id="map-markers">
+                    <!-- New Delhi (Raisina Hill) -->
+                    <g class="city-marker" data-zone="heartland">
+                      <circle cx="332" cy="176" r="4.5" class="capital-dot" />
+                      <text x="342" y="179" class="map-label capital-label">NEW DELHI</text>
+                    </g>
+                    <!-- Ladakh / LAC -->
+                    <g id="marker-northern" class="alert-marker" data-zone="northern_border">
+                      <circle cx="348" cy="108" r="14" class="pulse-ring" />
+                      <circle cx="348" cy="108" r="4" class="marker-core" />
+                      <text x="364" y="104" class="map-label">LAC SECTOR</text>
+                    </g>
+                    <!-- Western Border -->
+                    <g id="marker-western" class="alert-marker" data-zone="western_border">
+                      <circle cx="242" cy="196" r="14" class="pulse-ring" />
+                      <circle cx="242" cy="196" r="4" class="marker-core" />
+                      <text x="150" y="198" class="map-label">WESTERN FRONT</text>
+                    </g>
+                    <!-- IOR Maritime Hub -->
+                    <g id="marker-ior" class="alert-marker" data-zone="indian_ocean">
+                      <circle cx="562" cy="402" r="14" class="pulse-ring" />
+                      <circle cx="562" cy="402" r="4" class="marker-core" />
+                      <text x="580" y="405" class="map-label">MALACCA / IOR</text>
+                    </g>
+                    <!-- Cyber / Space Command Node -->
+                    <g id="marker-cyber" class="alert-marker" data-zone="cyber_space">
+                      <circle cx="358" cy="348" r="12" class="pulse-ring" />
+                      <circle cx="358" cy="348" r="4" class="marker-core" />
+                      <text x="372" y="351" class="map-label">ISRO / CYBER</text>
+                    </g>
+                  </g>
+
+                  <!-- Compass & Scale Tag -->
+                  <text x="20" y="520" class="map-coord mono">INDIAN OCEAN REGION · STRATEGIC GRID v2.6</text>
+                </svg>
+
+                <!-- Map Zoom & Pan Controls (v1.6) -->
+                <div class="map-backdrop-controls" role="group" aria-label="2K Map Texture Mode">
+                  <button type="button" class="layer-btn active" data-map-tex="vector">VECTOR</button>
+                  <button type="button" class="layer-btn" data-map-tex="night">SAT 2K</button>
+                  <button type="button" class="layer-btn" data-map-tex="topo">TOPO 2K</button>
+                  <button type="button" class="layer-btn" data-map-tex="sonar">SONAR 2K</button>
+                </div>
+                <div class="map-zoom-controls" role="group" aria-label="Map Zoom Controls">
+                  <button type="button" id="btn-map-zoom-in" class="btn-icon" title="Zoom In">+</button>
+                  <button type="button" id="btn-map-zoom-out" class="btn-icon" title="Zoom Out">−</button>
+                  <button type="button" id="btn-map-zoom-reset" class="btn-icon mono" title="Reset Map View">1:1</button>
+                </div>
+
+                <!-- Floating Hover Tooltip -->
+                <div id="map-tooltip" class="map-tooltip hidden" role="tooltip">
+                  <div class="tooltip-header">
+                    <span id="tooltip-title">Region</span>
+                    <span id="tooltip-status" class="badge">STABLE</span>
+                  </div>
+                  <p id="tooltip-desc">Hover over a strategic zone for live intelligence.</p>
+                  <div id="tooltip-metrics" class="tooltip-metrics mono"></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- RIGHT COLUMN: LIVE ALERTS & CABINET MEMOS -->
+            <div class="pmo-side-stack">
+              <article class="panel panel-alerts">
+                <div class="panel-header">
+                  <h3>Active Strategic Alerts</h3>
+                  <span id="alert-count-chip" class="badge badge-saffron mono">0 ACTIVE</span>
+                </div>
+                <div id="pmo-alerts-list" class="scroll-list">
+                  <!-- Populated dynamically by JS -->
+                </div>
+              </article>
+
+              <article class="panel panel-memos">
+                <div class="panel-header">
+                  <h3>Cabinet Secretary Briefings</h3>
+                  <span class="mono panel-meta">PRIORITY DISPATCH</span>
+                </div>
+                <div id="pmo-memos-list" class="scroll-list">
+                  <!-- Populated dynamically by JS -->
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- LIVE TELEMETRY CHARTS ROW -->
+          <div class="charts-grid">
+            <article class="panel chart-card">
+              <div class="panel-header">
+                <h3>GDP Growth Trajectory (%)</h3>
+                <span id="chart-gdp-latest" class="mono chart-readout">6.8%</span>
+              </div>
+              <div id="chart-gdp" class="chart-mount" aria-label="GDP Growth Line Chart"></div>
+            </article>
+
+            <article class="panel chart-card">
+              <div class="panel-header">
+                <h3>Inflation vs. Public Approval</h3>
+                <div class="mini-legend">
+                  <span class="leg-inf">Inflation</span>
+                  <span class="leg-app">Approval</span>
+                </div>
+              </div>
+              <div id="chart-inflation-approval" class="chart-mount" aria-label="Inflation vs Approval Dual Line Chart"></div>
+            </article>
+
+            <article class="panel chart-card">
+              <div class="panel-header">
+                <h3>Union Budget Allocation</h3>
+                <span id="chart-budget-total" class="mono chart-readout">100%</span>
+              </div>
+              <div id="chart-budget-bar" class="chart-mount" aria-label="Union Budget Stacked Bar"></div>
+            </article>
+
+            <article class="panel chart-card">
+              <div class="panel-header">
+                <h3>Lok Sabha (543 Seats)</h3>
+                <span id="chart-parliament-status" class="mono chart-readout">MAJORITY</span>
+              </div>
+              <div id="chart-parliament-arc" class="chart-mount" aria-label="Lok Sabha 543-Seat Semicircle Arc"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- =====================================================
+             TAB 2: MINISTRY OF FINANCE
+             ===================================================== -->
+        <section id="tab-finance" class="tab-view" aria-label="Ministry of Finance">
+          <div class="view-header">
+            <div>
+              <h2>Ministry of Finance — North Block</h2>
+              <p class="view-subtitle">Allocate the Union Budget, calibrate taxation, and defend macroeconomic stability.</p>
+            </div>
+            <div class="header-actions">
+              <span id="fin-credit-rating" class="status-chip chip-stable">SOVEREIGN RATING: BBB+</span>
+              <button id="btn-autobalance-budget" class="btn-secondary">AUTO-BALANCE TO 100%</button>
+            </div>
+          </div>
+
+          <!-- MACRO INDICATORS STRIP -->
+          <div class="metrics-strip">
+            <div class="metric-box">
+              <span class="metric-label">REAL GDP GROWTH</span>
+              <span id="fin-gdp-growth" class="metric-val mono">6.8%</span>
+              <span id="fin-gdp-nominal" class="metric-sub mono">$4.28T Nominal</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">CPI INFLATION</span>
+              <span id="fin-inflation" class="metric-val mono">4.6%</span>
+              <span class="metric-sub">RBI Band: 2%–6%</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">UNEMPLOYMENT</span>
+              <span id="fin-unemployment" class="metric-val mono">7.2%</span>
+              <span class="metric-sub">Urban & Rural Avg</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">FOREX RESERVES</span>
+              <span id="fin-forex" class="metric-val mono">$655B</span>
+              <span id="fin-forex-cover" class="metric-sub mono">11.2 Mo Cover</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">FISCAL DEFICIT</span>
+              <span id="fin-deficit" class="metric-val mono">4.9%</span>
+              <span class="metric-sub">% of GDP</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">SOVEREIGN DEBT</span>
+              <span id="fin-debt" class="metric-val mono">81.4%</span>
+              <span class="metric-sub">Default Risk &gt; 115%</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">INR / USD RATE</span>
+              <span id="fin-rupee" class="metric-val mono">₹84.20</span>
+              <span id="fin-rupee-status" class="metric-sub">Stable</span>
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <!-- UNION BUDGET ALLOCATION SLIDERS -->
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Union Budget Allocation</h3>
+                <div class="budget-total-wrap">
+                  <span>TOTAL:</span>
+                  <span id="budget-total-pct" class="mono badge badge-emerald">100%</span>
+                </div>
+              </div>
+              <p id="budget-deficit-warning" class="inline-callout hidden">
+                Allocation exceeds 100%. Excess spending is financed via sovereign borrowing, increasing fiscal deficit and inflation.
+              </p>
+
+              <div class="slider-stack" id="budget-sliders">
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-bud-defence">Defence & Border Security</label>
+                    <span id="val-bud-defence" class="mono">18%</span>
+                  </div>
+                  <input type="range" id="slider-bud-defence" data-budget="defence" min="5" max="40" step="1" value="18" />
+                  <span class="slider-hint">Drives service readiness, modernization & border deterrence.</span>
+                </div>
+
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-bud-infra">Infrastructure & Energy</label>
+                    <span id="val-bud-infra" class="mono">24%</span>
+                  </div>
+                  <input type="range" id="slider-bud-infra" data-budget="infra" min="5" max="45" step="1" value="24" />
+                  <span class="slider-hint">Multiplies long-term GDP growth, logistics & mega-project speed.</span>
+                </div>
+
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-bud-health">Healthcare & Education</label>
+                    <span id="val-bud-health" class="mono">18%</span>
+                  </div>
+                  <input type="range" id="slider-bud-health" data-budget="health" min="5" max="35" step="1" value="18" />
+                  <span class="slider-hint">Lifts urban/youth approval, workforce productivity & pandemic resilience.</span>
+                </div>
+
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-bud-agri">Agriculture & Rural Welfare</label>
+                    <span id="val-bud-agri" class="mono">19%</span>
+                  </div>
+                  <input type="range" id="slider-bud-agri" data-budget="agri" min="5" max="40" step="1" value="19" />
+                  <span class="slider-hint">Stabilizes food inflation and protects rural voter approval.</span>
+                </div>
+
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-bud-science">Science, Tech & Space (ISRO)</label>
+                    <span id="val-bud-science" class="mono">10%</span>
+                  </div>
+                  <input type="range" id="slider-bud-science" data-budget="science" min="2" max="30" step="1" value="10" />
+                  <span class="slider-hint">Accelerates R&D, semiconductor & space programs, and global prestige.</span>
+                </div>
+
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-bud-internal">Internal Security & Disaster Prep</label>
+                    <span id="val-bud-internal" class="mono">11%</span>
+                  </div>
+                  <input type="range" id="slider-bud-internal" data-budget="internal" min="4" max="30" step="1" value="11" />
+                  <span class="slider-hint">Strengthens domestic stability, cyber defence & disaster relief.</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- TAXATION & FISCAL POLICY LEVERS -->
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Taxation, Tariffs & Subsidy Levers</h3>
+                <span id="fin-revenue-outlook" class="mono panel-meta">EST. REV: BALANCED</span>
+              </div>
+
+              <div class="slider-stack" id="tax-sliders">
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-tax-gst">GST Effective Rate</label>
+                    <span id="val-tax-gst" class="mono">16%</span>
+                  </div>
+                  <input type="range" id="slider-tax-gst" data-policy="gst" min="8" max="28" step="1" value="16" />
+                  <span class="slider-hint">Broad revenue engine; high GST feeds consumer inflation and hurts urban approval.</span>
+                </div>
+
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-tax-corp">Corporate Tax Rate</label>
+                    <span id="val-tax-corp" class="mono">22%</span>
+                  </div>
+                  <input type="range" id="slider-tax-corp" data-policy="corporateTax" min="15" max="35" step="1" value="22" />
+                  <span class="slider-hint">Lower rates attract FDI & business approval; higher rates boost near-term treasury.</span>
+                </div>
+
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-tax-income">Personal Income Tax Index</label>
+                    <span id="val-tax-income" class="mono">20%</span>
+                  </div>
+                  <input type="range" id="slider-tax-income" data-policy="incomeTax" min="10" max="35" step="1" value="20" />
+                  <span class="slider-hint">Directly impacts salaried Urban Middle Class sentiment and consumption.</span>
+                </div>
+
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-tax-tariffs">Import Tariffs (Avg)</label>
+                    <span id="val-tax-tariffs" class="mono">14%</span>
+                  </div>
+                  <input type="range" id="slider-tax-tariffs" data-policy="importTariffs" min="4" max="35" step="1" value="14" />
+                  <span class="slider-hint">Protects domestic industry & forex, but slows trade deals and raises input costs.</span>
+                </div>
+
+                <div class="slider-row">
+                  <div class="slider-head">
+                    <label for="slider-tax-subsidies">Fuel, Food & Fertilizer Subsidies</label>
+                    <span id="val-tax-subsidies" class="mono">15%</span>
+                  </div>
+                  <input type="range" id="slider-tax-subsidies" data-policy="subsidies" min="5" max="35" step="1" value="15" />
+                  <span class="slider-hint">Cushions rural households & inflation, but directly widens the fiscal deficit.</span>
+                </div>
+              </div>
+
+              <div class="policy-actions-bar">
+                <button id="btn-rbi-rate-hike" class="btn-secondary">RBI TIGHTENING (+50 BPS)</button>
+                <button id="btn-rbi-rate-cut" class="btn-secondary">RBI STIMULUS (-50 BPS)</button>
+                <button id="btn-disinvestment" class="btn-secondary">PSU DISINVESTMENT DRIVE</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- =====================================================
+             TAB 3: MINISTRY OF DEFENCE
+             ===================================================== -->
+        <section id="tab-defence" class="tab-view" aria-label="Ministry of Defence">
+          <div class="view-header">
+            <div>
+              <h2>Ministry of Defence — Integrated Defence Staff</h2>
+              <p class="view-subtitle">Maintain multi-front deterrence, modernize tri-service commands, and balance procurement.</p>
+            </div>
+            <div class="header-actions">
+              <span id="def-deterrence-chip" class="status-chip chip-stable">DETERRENCE: CREDIBLE</span>
+              <span id="def-skirmish-risk" class="status-chip chip-info mono">BORDER RISK: 14%</span>
+            </div>
+          </div>
+
+          <!-- 3 SERVICE BRANCHES -->
+          <div class="three-col-grid" id="service-branches-grid">
+            <article class="panel service-card" data-branch="army">
+              <div class="panel-header">
+                <h3>Indian Army</h3>
+                <span id="army-share-val" class="mono badge badge-neutral">48% SHARE</span>
+              </div>
+              <div class="meter-group">
+                <div class="meter-row">
+                  <span>Operational Readiness</span>
+                  <span id="army-readiness-val" class="mono">74%</span>
+                </div>
+                <div class="progress-track"><div id="army-readiness-bar" class="progress-fill fill-emerald" style="width:74%"></div></div>
+
+                <div class="meter-row">
+                  <span>Modernization Index</span>
+                  <span id="army-modern-val" class="mono">62%</span>
+                </div>
+                <div class="progress-track"><div id="army-modern-bar" class="progress-fill fill-blue" style="width:62%"></div></div>
+              </div>
+              <div class="slider-row compact">
+                <label for="slider-branch-army">Branch Budget Weight</label>
+                <input type="range" id="slider-branch-army" data-branch-share="army" min="20" max="65" value="48" />
+              </div>
+            </article>
+
+            <article class="panel service-card" data-branch="navy">
+              <div class="panel-header">
+                <h3>Indian Navy</h3>
+                <span id="navy-share-val" class="mono badge badge-neutral">24% SHARE</span>
+              </div>
+              <div class="meter-group">
+                <div class="meter-row">
+                  <span>Operational Readiness</span>
+                  <span id="navy-readiness-val" class="mono">76%</span>
+                </div>
+                <div class="progress-track"><div id="navy-readiness-bar" class="progress-fill fill-emerald" style="width:76%"></div></div>
+
+                <div class="meter-row">
+                  <span>Modernization Index</span>
+                  <span id="navy-modern-val" class="mono">68%</span>
+                </div>
+                <div class="progress-track"><div id="navy-modern-bar" class="progress-fill fill-blue" style="width:68%"></div></div>
+              </div>
+              <div class="slider-row compact">
+                <label for="slider-branch-navy">Branch Budget Weight</label>
+                <input type="range" id="slider-branch-navy" data-branch-share="navy" min="15" max="50" value="24" />
+              </div>
+            </article>
+
+            <article class="panel service-card" data-branch="airforce">
+              <div class="panel-header">
+                <h3>Indian Air Force</h3>
+                <span id="iaf-share-val" class="mono badge badge-neutral">28% SHARE</span>
+              </div>
+              <div class="meter-group">
+                <div class="meter-row">
+                  <span>Operational Readiness</span>
+                  <span id="iaf-readiness-val" class="mono">71%</span>
+                </div>
+                <div class="progress-track"><div id="iaf-readiness-bar" class="progress-fill fill-emerald" style="width:71%"></div></div>
+
+                <div class="meter-row">
+                  <span>Modernization Index</span>
+                  <span id="iaf-modern-val" class="mono">65%</span>
+                </div>
+                <div class="progress-track"><div id="iaf-modern-bar" class="progress-fill fill-blue" style="width:65%"></div></div>
+              </div>
+              <div class="slider-row compact">
+                <label for="slider-branch-iaf">Branch Budget Weight</label>
+                <input type="range" id="slider-branch-iaf" data-branch-share="airforce" min="15" max="50" value="28" />
+              </div>
+            </article>
+          </div>
+
+          <div class="two-col-grid">
+            <!-- STRATEGIC SECTORS -->
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Strategic Theatre Posture</h3>
+                <span class="mono panel-meta">4 ACTIVE COMMANDS</span>
+              </div>
+              <div id="defence-sectors-list" class="sector-stack">
+                <!-- Rendered dynamically for Northern Border, Western Border, IOR, Cyber/Space -->
+              </div>
+            </article>
+
+            <!-- PROCUREMENT: ATMANIRBHAR VS FOREIGN IMPORTS -->
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Defence Acquisition Council (Procurement)</h3>
+                <span id="def-indigenous-ratio" class="mono badge badge-blue">INDIGENOUS: 62%</span>
+              </div>
+              <div class="procurement-split">
+                <div class="procurement-col">
+                  <h4>Atmanirbhar Indigenous Orders</h4>
+                  <p class="small-muted">Lower long-term cost, boosts domestic GDP & manufacturing jobs, slower induction.</p>
+                  <div id="procurement-indigenous-list" class="action-card-list">
+                    <!-- Populated by JS -->
+                  </div>
+                </div>
+                <div class="procurement-col">
+                  <h4>Foreign Strategic Acquisitions</h4>
+                  <p class="small-muted">Immediate readiness & deterrence surge, drains Forex, shifts supplier diplomacy.</p>
+                  <div id="procurement-foreign-list" class="action-card-list">
+                    <!-- Populated by JS -->
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- =====================================================
+             TAB 4: MINISTRY OF EXTERNAL AFFAIRS
+             ===================================================== -->
+        <section id="tab-mea" class="tab-view" aria-label="Ministry of External Affairs">
+          <div class="view-header">
+            <div>
+              <h2>Ministry of External Affairs — Strategic Autonomy Desk</h2>
+              <p class="view-subtitle">Navigate multipolar alignments, secure energy & trade corridors, and manage great-power friction.</p>
+            </div>
+            <div class="header-actions">
+              <span id="mea-autonomy-score" class="status-chip chip-info mono">STRATEGIC AUTONOMY: 78</span>
+              <span id="mea-active-pacts" class="status-chip chip-stable mono">ACTIVE PACTS: 3</span>
+            </div>
+          </div>
+
+          <div class="mea-layout">
+            <!-- 8 INTERNATIONAL BLOCS / NATIONS LIST -->
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Bilateral & Multilateral Relations</h3>
+                <span class="mono panel-meta">SELECT PARTNER</span>
+              </div>
+              <div id="mea-nations-grid" class="nations-grid">
+                <!-- Populated dynamically with 8 powers: US, Russia, China, EU, Japan, Gulf, ASEAN, South Asia -->
+              </div>
+            </article>
+
+            <!-- SELECTED NATION DETAIL & DIPLOMATIC ACTIONS -->
+            <article class="panel mea-detail-panel">
+              <div class="panel-header">
+                <div>
+                  <h3 id="mea-selected-name">United States</h3>
+                  <span id="mea-selected-role" class="small-muted">Strategic Tech & Indo-Pacific Partner</span>
+                </div>
+                <span id="mea-selected-score" class="mono badge badge-emerald">+54</span>
+              </div>
+
+              <div class="mea-stats-row">
+                <div class="mini-stat">
+                  <span class="metric-label">BILATERAL TRADE</span>
+                  <span id="mea-selected-trade" class="mono">$128B / yr</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="metric-label">ACTIVE PACTS</span>
+                  <span id="mea-selected-pacts" class="mono">Defence Dialogue</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="metric-label">RIVAL FRICTION</span>
+                  <span id="mea-selected-rivals" class="mono">Russia, China</span>
+                </div>
+              </div>
+
+              <div class="relation-meter-wrap">
+                <div class="relation-scale mono">
+                  <span>-100 HOSTILE</span>
+                  <span>0 NEUTRAL</span>
+                  <span>+100 ALLY</span>
+                </div>
+                <div class="relation-bar-track">
+                  <div class="relation-center-tick"></div>
+                  <div id="mea-selected-bar" class="relation-bar-fill" style="width: 77%;"></div>
+                </div>
+              </div>
+
+              <p id="mea-selected-brief" class="brief-copy">
+                Select any global partner to review bilateral intelligence and dispatch diplomatic initiatives.
+              </p>
+
+              <div class="divider"></div>
+              <h4>Diplomatic Initiatives</h4>
+              <div id="mea-actions-grid" class="diplomacy-actions-grid">
+                <!-- State Visit, FTA, Defence Dialogue, Energy Deal, Joint Naval Exercise, Sanctions, Strategic Neutrality -->
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- =====================================================
+             TAB 5: MINISTRY OF HOME AFFAIRS & PARLIAMENT
+             ===================================================== -->
+        <section id="tab-home" class="tab-view" aria-label="Home Affairs and Parliament">
+          <div class="view-header">
+            <div>
+              <h2>Home Affairs & Sansad Bhavan (Parliament)</h2>
+              <p class="view-subtitle">Manage coalition arithmetic, pass structural reforms, and safeguard domestic harmony.</p>
+            </div>
+            <div class="header-actions">
+              <span id="home-coalition-status" class="status-chip chip-stable mono">COALITION STABILITY: 74%</span>
+              <button id="btn-party-whip" class="btn-secondary">ISSUE COALITION WHIP (-10 POL CAP)</button>
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <!-- PARLIAMENTARY LEGISLATION DOCKET -->
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Parliamentary Legislation Docket</h3>
+                <span id="home-polcap-chip" class="mono badge badge-saffron">POL CAP: 45</span>
+              </div>
+              <p class="small-muted">
+                Bills require Political Capital and at least <strong>272</strong> Lok Sabha votes. Contested reforms risk protests or coalition defections.
+              </p>
+              <div id="legislation-list" class="legislation-stack">
+                <!-- Populated dynamically by JS -->
+              </div>
+            </article>
+
+            <!-- DEMOGRAPHICS & INTERNAL SECURITY -->
+            <div class="side-column-stack">
+              <article class="panel">
+                <div class="panel-header">
+                  <h3>Demographic Approval Tracker</h3>
+                  <span id="home-weighted-approval" class="mono badge badge-emerald">AVG: 58%</span>
+                </div>
+                <div id="demographics-list" class="meter-group">
+                  <!-- Urban Middle Class, Rural/Farmers, Youth/Tech, Business/Industry -->
+                </div>
+              </article>
+
+              <article class="panel">
+                <div class="panel-header">
+                  <h3>Internal Security & Disaster Readiness</h3>
+                  <span id="home-stability-chip" class="mono badge badge-neutral">STABILITY: 76%</span>
+                </div>
+
+                <div class="meter-group">
+                  <div class="meter-row">
+                    <span>Domestic Law & Order Stability</span>
+                    <span id="home-internal-val" class="mono">76%</span>
+                  </div>
+                  <div class="progress-track"><div id="home-internal-bar" class="progress-fill fill-emerald" style="width:76%"></div></div>
+
+                  <div class="meter-row">
+                    <span>National Cyber Resilience</span>
+                    <span id="home-cyber-val" class="mono">64%</span>
+                  </div>
+                  <div class="progress-track"><div id="home-cyber-bar" class="progress-fill fill-blue" style="width:64%"></div></div>
+
+                  <div class="meter-row">
+                    <span>NDMA Disaster Relief Readiness</span>
+                    <span id="home-disaster-val" class="mono">68%</span>
+                  </div>
+                  <div class="progress-track"><div id="home-disaster-bar" class="progress-fill fill-saffron" style="width:68%"></div></div>
+                </div>
+
+                <div class="policy-actions-bar">
+                  <button id="btn-disaster-fund" class="btn-secondary">TOP UP DISASTER FUND</button>
+                  <button id="btn-cyber-drill" class="btn-secondary">CERT-IN CYBER HARDENING</button>
+                  <button id="btn-public-outreach" class="btn-secondary">MANN KI BAAT / OUTREACH</button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- =====================================================
+             TAB 6: INFRASTRUCTURE, TECH & SPACE
+             ===================================================== -->
+        <section id="tab-infra" class="tab-view" aria-label="Infrastructure, Technology and Space">
+          <div class="view-header">
+            <div>
+              <h2>National Infrastructure, Deep Tech & ISRO</h2>
+              <p class="view-subtitle">Commission multi-year transformational missions that unlock permanent national modifiers.</p>
+            </div>
+            <div class="header-actions">
+              <span id="infra-active-count" class="status-chip chip-info mono">ACTIVE MISSIONS: 0 / 3</span>
+              <span id="infra-completed-count" class="status-chip chip-stable mono">COMPLETED: 0</span>
+            </div>
+          </div>
+
+          <div id="megaprojects-grid" class="megaprojects-grid">
+            <!-- Populated dynamically with Semiconductor Mission, High-Speed Rail, 500GW Grid, Gaganyaan/Lunar, DPI Export, Deep-Water Ports, etc. -->
+          </div>
+        </section>
+
+              <!-- =====================================================
+             TAB 7: UNION CABINET & STATE POLITICS (EXPANSION)
+             ===================================================== -->
+        <section id="tab-cabinet" class="tab-view" aria-label="Union Cabinet and States">
+          <div class="view-header">
+            <div>
+              <h2>Union Council of Ministers &amp; Federal Arena</h2>
+              <p class="view-subtitle">Balance technocratic competence, coalition loyalty, and State Assembly momentum.</p>
+            </div>
+            <div class="header-actions">
+              <span id="cab-rs-chip" class="status-chip chip-info mono">RAJYA SABHA: 116 / 245</span>
+              <span id="cab-next-state-poll" class="status-chip chip-stable mono">NEXT STATE POLL: NOV 2026</span>
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Rajya Sabha (Upper House — 123 Majority)</h3>
+                <span id="rs-status-badge" class="badge badge-saffron mono">MINORITY</span>
+              </div>
+              <div class="meter-row">
+                <span>NDA / Coalition Upper House Strength</span>
+                <span id="rs-seats-text" class="mono">116 / 245</span>
+              </div>
+              <div class="election-bar-track">
+                <div class="majority-line" style="left: 50.2%;" title="123 Majority Mark"></div>
+                <div id="rs-bar-fill" class="election-bar-fill" style="width: 47.3%;"></div>
+              </div>
+              <p id="rs-effect-note" class="small-muted">
+                Win State Assembly elections to cross 123 seats and unlock +1.5 Political Capital/month and smoother legislative passage.
+              </p>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Upcoming State Assembly (Vidhan Sabha) Cycle</h3>
+                <span class="mono panel-meta">FEDERAL PULSE</span>
+              </div>
+              <div id="state-blocs-list" class="state-blocs-grid"></div>
+            </article>
+          </div>
+
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Cabinet Committee Portfolios</h3>
+              <span id="cab-avg-comp" class="mono panel-meta">AVG COMPETENCE: 74</span>
+            </div>
+            <div id="cabinet-ministers-grid" class="three-col-grid"></div>
+          </article>
+        </section>
+
+              <!-- =====================================================
+             TAB 8: INTEL, MEDIA & OPPOSITION AI (EXPANSION v1.3)
+             ===================================================== -->
+        <section id="tab-ops" class="tab-view" aria-label="Intelligence, Media and Opposition War Room">
+          <div class="view-header">
+            <div>
+              <h2>Media War Room, Opposition AI &amp; Intelligence Desk</h2>
+              <p class="view-subtitle">Counter opposition campaigns, direct R&amp;AW/IB covert ops, and run tactical deterrence exercises.</p>
+            </div>
+            <div class="header-actions">
+              <span id="ops-intel-chip" class="status-chip chip-info mono">INTEL POINTS: 30 / 100</span>
+              <span id="ops-opp-chip" class="status-chip chip-stable mono">OPPOSITION MOMENTUM: 32%</span>
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <!-- OPPOSITION AI & MEDIA NARRATIVE -->
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Opposition Alliance AI &amp; Media Pulse</h3>
+                <span id="ops-opp-target-badge" class="badge badge-saffron mono">TARGET: INFLATION</span>
+              </div>
+
+              <div class="ops-alert-banner" id="ops-campaign-banner">
+                <div class="item-top-row">
+                  <span id="ops-campaign-name" class="item-title">Opposition Monitoring Government Performance</span>
+                  <span id="ops-campaign-intensity" class="badge badge-neutral mono">LOW</span>
+                </div>
+                <p id="ops-campaign-desc" class="item-body">Opposition leaders are probing economic and parliamentary weak spots.</p>
+              </div>
+
+              <div class="meter-group">
+                <div class="meter-row">
+                  <span>Pro-Government Media Narrative</span>
+                  <span id="ops-media-val" class="mono">56%</span>
+                </div>
+                <div class="progress-track"><div id="ops-media-bar" class="progress-fill fill-blue" style="width:56%"></div></div>
+
+                <div class="meter-row">
+                  <span>Opposition Street &amp; Floor Momentum</span>
+                  <span id="ops-opp-val" class="mono">32%</span>
+                </div>
+                <div class="progress-track"><div id="ops-opp-bar" class="progress-fill fill-crimson" style="width:32%"></div></div>
+              </div>
+
+              <div class="divider"></div>
+              <h4>PMO Communications &amp; Counter-Narrative</h4>
+              <div id="ops-media-actions" class="diplomacy-actions-grid"></div>
+            </article>
+
+            <!-- R&AW / IB / NTRO COVERT INTELLIGENCE DESK -->
+            <article class="panel">
+              <div class="panel-header">
+                <h3>R&amp;AW · IB · NTRO Operations Desk</h3>
+                <span id="ops-intel-gain" class="mono panel-meta">+5 INTEL / MO</span>
+              </div>
+              <p class="small-muted">
+                Spend Intelligence Points on high-leverage covert operations. Success scales with Cyber Resilience and Security Index.
+              </p>
+              <div id="ops-intel-list" class="action-card-list"></div>
+            </article>
+          </div>
+
+          <!-- LIVE TACTICAL DETERRENCE OPERATIONS -->
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Joint Tactical Exercises &amp; Deterrence Operations</h3>
+              <span class="mono panel-meta">CHOOSE DOCTRINE · IMMEDIATE FIELD OUTCOME</span>
+            </div>
+            <div id="ops-tactical-grid" class="three-col-grid"></div>
+          </article>
+        </section>
+
+              <!-- =====================================================
+             TAB 9: GLOBAL MARKETS, ORDINANCES & VISION 2030 (v1.4)
+             ===================================================== -->
+        <section id="tab-vision" class="tab-view" aria-label="Global Markets, Executive Ordinances and Vision 2030">
+          <div class="view-header">
+            <div>
+              <h2>Global Macro Markets, Executive Ordinances &amp; Vision 2030</h2>
+              <p class="view-subtitle">Track international headwinds, invoke emergency PMO ordinances, and unlock historic premiership milestones.</p>
+            </div>
+            <div class="header-actions">
+              <span id="vis-climate-chip" class="status-chip chip-info mono">GLOBAL: EQUILIBRIUM</span>
+              <span id="vis-ach-count" class="status-chip chip-stable mono">ACHIEVEMENTS: 0 / 12</span>
+            </div>
+          </div>
+
+          <!-- GLOBAL MARKET TELEMETRY STRIP -->
+          <div class="market-strip">
+            <div class="metric-box">
+              <span class="metric-label">BSE SENSEX 30</span>
+              <span id="vis-sensex" class="metric-val mono">82,400</span>
+              <span id="vis-sensex-sub" class="metric-sub mono">Market Sentiment: Firm</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">BRENT CRUDE OIL</span>
+              <span id="vis-brent" class="metric-val mono">$78 / bbl</span>
+              <span id="vis-brent-sub" class="metric-sub">Import Bill Baseline</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">US FED FUNDS RATE</span>
+              <span id="vis-fed" class="metric-val mono">4.50%</span>
+              <span id="vis-fed-sub" class="metric-sub">Capital Flow Pressure</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-label">GLOBAL CLIMATE</span>
+              <span id="vis-climate-name" class="metric-val" style="font-size:14px;">Global Equilibrium</span>
+              <span id="vis-climate-effect" class="metric-sub">Balanced Trade &amp; Energy</span>
+            </div>
+          </div>
+
+          <!-- PMO EXECUTIVE ORDINANCES -->
+          <article class="panel">
+            <div class="panel-header">
+              <h3>PMO Sovereign Executive Ordinances (Once Per Term)</h3>
+              <span id="vis-ord-status" class="mono panel-meta">TERM 1 POWERS READY</span>
+            </div>
+            <div id="vis-ordinances-grid" class="ordinances-grid"></div>
+          </article>
+
+          <!-- VISION 2030 ACHIEVEMENTS -->
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Vision 2030 — National Legacy &amp; Achievements</h3>
+              <span class="mono panel-meta">UNLOCKING GRANTS POLITICAL CAPITAL</span>
+            </div>
+            <div id="vis-achievements-grid" class="achievements-grid"></div>
+          </article>
+        </section>
+
+              <!-- =====================================================
+             TAB 10: ELECTION CAMPAIGN HQ & INSTITUTIONS (v1.5)
+             ===================================================== -->
+        <section id="tab-campaign" class="tab-view" aria-label="Election Campaign HQ and Constitutional Institutions">
+          <div class="view-header">
+            <div>
+              <h2>National Election War Room &amp; Constitutional Institutions</h2>
+              <p class="view-subtitle">Track live 543-seat regional polling, run targeted PM rallies, and safeguard institutional credibility.</p>
+            </div>
+            <div class="header-actions">
+              <span id="camp-proj-chip" class="status-chip chip-stable mono">PROJECTED: 300 / 543</span>
+              <button type="button" id="btn-trigger-wargame" class="btn-secondary">SIMULATE STANDOFF DRILL</button>
+              <button type="button" id="btn-run-audit" class="btn-ghost mono">SYSTEM AUDIT</button>
+            </div>
+          </div>
+
+          <!-- LIVE 543-SEAT OPINION POLL TRACKER -->
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Live National Opinion Poll Projection (Lok Sabha — 272 Majority)</h3>
+              <span id="camp-swing-badge" class="badge badge-emerald mono">SAFE MAJORITY</span>
+            </div>
+            <div class="election-bar-track">
+              <div class="majority-line" style="left: 50.1%;" title="272 Majority Mark"></div>
+              <div id="camp-poll-bar" class="election-bar-fill" style="width: 55%;"></div>
+            </div>
+            <div id="camp-regions-grid" class="camp-regions-grid"></div>
+          </article>
+
+          <!-- CONSTITUTIONAL INSTITUTIONS & JUDICIAL BALANCE -->
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Constitutional &amp; Institutional Pillars</h3>
+                <span id="inst-avg-chip" class="badge badge-blue mono">TRUST: 80%</span>
+              </div>
+              <p class="small-muted">
+                Strong institutional credibility boosts FDI, Rupee stability, and Global Influence. Falling below 45% risks Supreme Court stays and investor flight.
+              </p>
+              <div class="meter-group">
+                <div class="meter-row">
+                  <span>Supreme Court Constitutional Alignment</span>
+                  <span id="inst-sc-val" class="mono">78%</span>
+                </div>
+                <div class="progress-track"><div id="inst-sc-bar" class="progress-fill fill-blue" style="width:78%"></div></div>
+
+                <div class="meter-row">
+                  <span>RBI Monetary Autonomy &amp; Credibility</span>
+                  <span id="inst-rbi-val" class="mono">82%</span>
+                </div>
+                <div class="progress-track"><div id="inst-rbi-bar" class="progress-fill fill-emerald" style="width:82%"></div></div>
+
+                <div class="meter-row">
+                  <span>Election Commission &amp; Federal Trust</span>
+                  <span id="inst-eci-val" class="mono">80%</span>
+                </div>
+                <div class="progress-track"><div id="inst-eci-bar" class="progress-fill fill-saffron" style="width:80%"></div></div>
+              </div>
+              <div class="policy-actions-bar">
+                <button type="button" id="btn-inst-judicial" class="btn-secondary">JUDICIAL INFRA GRANT</button>
+                <button type="button" id="btn-inst-rbi" class="btn-secondary">AFFIRM RBI CHARTER (-5 PC)</button>
+                <button type="button" id="btn-inst-federal" class="btn-secondary">INTER-STATE COUNCIL (-6 PC)</button>
+              </div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>National Manifesto &amp; Booth Mobilization</h3>
+                <span class="mono panel-meta">PRE-POLL OPERATIONS</span>
+              </div>
+              <p class="small-muted">
+                Deploy national campaign themes to lift voter turnout and lock in swing demographics ahead of the General Election.
+              </p>
+              <div id="camp-national-ops" class="action-card-list"></div>
+            </article>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- ===================== BOTTOM LIVE NEWS TICKER ===================== -->
+    <footer class="news-ticker" role="contentinfo">
+      <div class="ticker-tag">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span>NATIONAL WIRE</span>
+      </div>
+      <div class="ticker-viewport" aria-live="polite">
+        <div id="ticker-track" class="ticker-track">
+          <span>PM takes oath at Rashtrapati Bhavan; markets open firm as new 5-year mandate begins.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =========================================================
+       MODAL OVERLAYS
+       ========================================================= -->
+
+  <!-- 1. ONBOARDING & NEW GAME MODAL -->
+  <div id="modal-onboarding" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="onboard-title">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">CLASSIFIED · PMO TRANSITION BRIEFING</span>
+          <h2 id="onboard-title">Welcome to Raisina Hill, Prime Minister</h2>
+        </div>
+        <span id="onboard-step-indicator" class="mono badge badge-saffron">STEP 1 / 3</span>
+      </div>
+
+      <div class="modal-body">
+        <!-- Step 1: Mandate & Core Loop -->
+        <div class="onboard-step" data-step="1">
+          <p class="lead-text">
+            You have been sworn in as Prime Minister of India for a <strong>60-month term (May 2026 – April 2031)</strong>.
+            Every month, your budget allocations, tax policies, diplomatic alignments, and crisis rulings ripple across all six ministries.
+          </p>
+          <div class="briefing-cards">
+            <div class="briefing-item">
+              <h4>1. Balance the Macro</h4>
+              <p>Keep GDP growth strong while holding Inflation under 6% and Sovereign Debt below default levels.</p>
+            </div>
+            <div class="briefing-item">
+              <h4>2. Deter & Balance</h4>
+              <p>Fund the tri-services to prevent border flare-ups while protecting Strategic Autonomy across 8 global powers.</p>
+            </div>
+            <div class="briefing-item">
+              <h4>3. Hold 272+ Seats</h4>
+              <p>Survive coalition shocks, pass landmark reforms in Parliament, and win the 2031 General Election.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Controls & Crisis Engine -->
+        <div class="onboard-step hidden" data-step="2">
+          <p class="lead-text">
+            Use the <strong>Left Rail</strong> to govern each ministry and the <strong>Top HUD</strong> to advance time one month at a time or run at 1x/2x speed.
+          </p>
+          <ul class="briefing-list">
+            <li><strong>Interactive Map:</strong> Hover or click strategic zones on the PMO map to inspect border readiness and maritime risk.</li>
+            <li><strong>Cabinet Crises:</strong> Major shocks pause the simulation and present briefings from the Finance Secretary, NSA, Foreign Secretary, or Home Secretary. Some decisions trigger delayed follow-ups 3–6 months later.</li>
+            <li><strong>Mega-Projects:</strong> Launch up to 3 long-term national missions at once (Semiconductors, 500GW Grid, Gaganyaan) for permanent buffs.</li>
+          </ul>
+        </div>
+
+        <!-- Step 3: Difficulty Selection -->
+        <div class="onboard-step hidden" data-step="3">
+          <p class="lead-text">Select your geopolitical and economic starting scenario:</p>
+          <div class="difficulty-grid" role="radiogroup" aria-label="Difficulty Selection">
+            <button type="button" class="diff-card selected" data-difficulty="normal">
+              <div class="diff-head">
+                <h4>Normal Mandate</h4>
+                <span class="badge badge-emerald">RECOMMENDED</span>
+              </div>
+              <p>Realistic 2026 Indian macroeconomic baseline, comfortable 296-seat coalition, standard crisis cadence.</p>
+            </button>
+
+            <button type="button" class="diff-card" data-difficulty="hard">
+              <div class="diff-head">
+                <h4>Hard Coalition</h4>
+                <span class="badge badge-saffron">CHALLENGING</span>
+              </div>
+              <p>Slim 278-seat coalition, tighter fiscal space, stubborn inflation, and assertive neighboring postures.</p>
+            </button>
+
+            <button type="button" class="diff-card" data-difficulty="crisis">
+              <div class="diff-head">
+                <h4>Geopolitical Crisis</h4>
+                <span class="badge badge-crimson">EXTREME</span>
+              </div>
+              <p>Global energy shock, fragile 274-seat majority, high border flashpoint probability, and rapid event chains.</p>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button id="btn-onboard-prev" class="btn-ghost hidden">← BACK</button>
+        <div class="footer-right">
+          <button id="btn-onboard-skip" class="btn-secondary">SKIP BRIEFING</button>
+          <button id="btn-onboard-next" class="btn-primary">NEXT STEP →</button>
+          <button id="btn-onboard-start" class="btn-primary hidden">ASSUME OFFICE ▶</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. DYNAMIC CRISIS / EVENT MODAL -->
+  <div id="modal-event" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="event-title">
+    <div class="modal-card modal-event-card">
+      <div class="modal-header">
+        <div>
+          <div class="event-meta-row">
+            <span id="event-category" class="badge badge-saffron mono">NATIONAL SECURITY</span>
+            <span id="event-advisor" class="mono small-muted">BRIEFING BY: NATIONAL SECURITY ADVISOR</span>
+          </div>
+          <h2 id="event-title">Event Title</h2>
+        </div>
+        <span id="event-date" class="mono small-muted">AUG 2026</span>
+      </div>
+
+      <div class="modal-body">
+        <p id="event-description" class="event-body-copy"></p>
+        <div id="event-context-box" class="event-context-box hidden"></div>
+        <div id="event-choices" class="event-choices-stack">
+          <!-- 3-4 Policy Choice Buttons injected dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. SAVE / LOAD SLOTS MODAL -->
+  <div id="modal-saves" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="saves-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">LOCAL STORAGE ARCHIVE</span>
+          <h2 id="saves-title">Save & Load Campaign</h2>
+        </div>
+        <button id="btn-close-saves" class="btn-icon" aria-label="Close Save Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="save-slots-list" class="save-slots-stack">
+          <!-- Auto-save + 3 Manual Slots rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. GENERAL ELECTION / SCORECARD / GAME OVER MODAL -->
+  <div id="modal-endgame" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="endgame-title">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <span id="endgame-eyebrow" class="modal-eyebrow mono">ELECTION COMMISSION OF INDIA · RESULTS</span>
+          <h2 id="endgame-title">2031 General Election Results</h2>
+        </div>
+        <span id="endgame-overall-grade" class="grade-pill mono">A</span>
+      </div>
+
+      <div class="modal-body">
+        <p id="endgame-summary" class="lead-text"></p>
+
+        <!-- Election Seat Tally Visualizer (Hidden on Non-Election Game Overs) -->
+        <div id="election-results-block" class="election-block">
+          <div class="seat-tally-header">
+            <span id="election-coalition-seats" class="mono big-seat-num">304 / 543</span>
+            <span id="election-verdict-badge" class="badge badge-emerald">MAJORITY SECURED (272 NEEDED)</span>
+          </div>
+          <div class="election-bar-track">
+            <div class="majority-line" style="left: 50.1%;" title="272 Majority Mark"></div>
+            <div id="election-bar-fill" class="election-bar-fill" style="width: 56%;"></div>
+          </div>
+          <div id="election-regional-grid" class="regional-grid">
+            <!-- Regional seat breakdown cards (North, West, South, East, Northeast) -->
+          </div>
+        </div>
+
+        <!-- 4-Pillar Premiership Scorecard -->
+        <div id="scorecard-grades" class="scorecard-grid">
+          <!-- Economy, Security, Diplomacy, Governance Grades -->
+        </div>
+
+        <!-- Historical Milestones -->
+        <div class="milestones-box">
+          <h4>Term Chronicles & Key Milestones</h4>
+          <ul id="endgame-milestones" class="milestones-list">
+            <!-- Populated dynamically -->
+          </ul>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button id="btn-endgame-new" class="btn-secondary">START NEW CAMPAIGN</button>
+        <button id="btn-endgame-term2" class="btn-primary hidden">BEGIN TERM 2 (2031–2036) ▶</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION STACK -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <!-- 5. PMO HISTORICAL CHRONICLE MODAL -->
+  <div id="modal-chronicle" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="chronicle-title">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">NATIONAL ARCHIVES · PMO LOGBOOK</span>
+          <h2 id="chronicle-title">Prime Minister's Historical Chronicle</h2>
+        </div>
+        <button id="btn-close-chronicle" class="btn-icon" aria-label="Close Chronicle">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="chronicle-toolbar">
+          <div class="chronicle-filters" id="chronicle-filters">
+            <button type="button" class="layer-btn active" data-chron-filter="all">ALL</button>
+            <button type="button" class="layer-btn" data-chron-filter="economy">ECONOMY</button>
+            <button type="button" class="layer-btn" data-chron-filter="security">SECURITY</button>
+            <button type="button" class="layer-btn" data-chron-filter="politics">POLITICS</button>
+            <button type="button" class="layer-btn" data-chron-filter="milestone">MILESTONES</button>
+          </div>
+          <button id="btn-export-chronicle" class="btn-primary">EXPORT CHRONICLE (.TXT)</button>
+        </div>
+        <div id="chronicle-entries" class="chronicle-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. SPECIAL SESSION MODAL (BUDGET / STATE POLLS / CABINET CRISIS) -->
+  <div id="modal-special" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="special-title">
+    <div class="modal-card modal-lg modal-event-card">
+      <div class="modal-header">
+        <div>
+          <span id="special-eyebrow" class="modal-eyebrow mono">PARLIAMENTARY SPECIAL SESSION</span>
+          <h2 id="special-title">Union Budget Presentation</h2>
+        </div>
+        <span id="special-date" class="mono badge badge-saffron">FEB 2027</span>
+      </div>
+      <div class="modal-body">
+        <p id="special-desc" class="event-body-copy"></p>
+        <div id="special-summary-box" class="special-summary-box hidden"></div>
+        <div id="special-choices" class="event-choices-stack"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+    <!-- 7. TACTICAL & OPPOSITION CHALLENGE MODAL (v1.3) -->
+  <div id="modal-ops" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="ops-modal-title">
+    <div class="modal-card modal-lg modal-event-card">
+      <div class="modal-header">
+        <div>
+          <span id="ops-modal-eyebrow" class="modal-eyebrow mono">SOUTH BLOCK · CLASSIFIED OPERATIONS</span>
+          <h2 id="ops-modal-title">Operation Directive</h2>
+        </div>
+        <button id="btn-close-ops-modal" class="btn-icon" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p id="ops-modal-desc" class="event-body-copy"></p>
+        <div id="ops-modal-choices" class="event-choices-stack"></div>
+      </div>
+    </div>
+  </div>
+  <script src="expansion.js"></script>
+    <!-- 8. COMMAND PALETTE MODAL (v1.4) -->
+  <div id="modal-cmd" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="cmd-title">
+    <div class="modal-card cmd-card">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">SOUTH BLOCK QUICK LAUNCHER · PRESS / OR CTRL+K</span>
+          <h2 id="cmd-title">Command Palette</h2>
+        </div>
+        <button id="btn-close-cmd" class="btn-icon" aria-label="Close Command Palette">✕</button>
+      </div>
+      <div class="modal-body">
+        <input id="cmd-search-input" type="text" class="cmd-input" placeholder="Type a ministry, action, or shortcut (e.g., finance, save, balance, audio)..." autocomplete="off" />
+        <div id="cmd-results-list" class="cmd-results"></div>
+      </div>
+    </div>
+  </div>
+  <script src="expansion_v13.js"></script>
+  <script src="expansion_v14.js"></script>
+    <!-- 9. EXECUTIVE ANALYTICS & NITI AAYOG FORECAST MODAL (v1.6) -->
+  <div id="modal-analytics" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="analytics-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">NITI AAYOG &amp; PMO TELEMETRY · LIVE EXECUTIVE BRIEF</span>
+          <h2 id="analytics-title">Executive Analytics &amp; 5-Year Policy Simulator</h2>
+        </div>
+        <button id="btn-close-analytics" class="btn-icon" aria-label="Close Analytics">✕</button>
+      </div>
+      <div class="modal-body">
+        <!-- Live S-F Grade Forecast -->
+        <div class="analytics-top-bar">
+          <div id="an-live-grades" class="scorecard-grid" style="flex:1;"></div>
+          <div class="an-overall-box">
+            <span class="metric-label">LIVE GRADE</span>
+            <span id="an-overall-pill" class="grade-pill mono">B</span>
+          </div>
+        </div>
+
+        <!-- Dual High-Res SVG Charts -->
+        <div class="two-col-grid">
+          <article class="panel">
+            <div class="panel-header">
+              <h3>36-Month National Telemetry</h3>
+              <div class="mini-legend">
+                <span style="color:#34d399;">GDP×10</span>
+                <span style="color:#f87171;">CPI×8</span>
+                <span style="color:#60a5fa;">Approval</span>
+                <span style="color:#fbbf24;">Security</span>
+              </div>
+            </div>
+            <div id="an-macro-chart" class="an-chart-box"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <h3>8-Power Relations &amp; Trade Matrix</h3>
+              <span class="mono panel-meta">-100 TO +100 SCORE</span>
+            </div>
+            <div id="an-diplo-chart" class="an-chart-box"></div>
+          </article>
+        </div>
+
+        <!-- NITI Aayog 60-Month Forward Stress-Test Simulator -->
+        <article class="panel">
+          <div class="panel-header">
+            <h3>NITI Aayog 60-Month Policy Stress-Test (Cloned Non-Destructive Run)</h3>
+            <button type="button" id="btn-run-forecast" class="btn-primary">RUN 60-MONTH SIMULATION ▶</button>
+          </div>
+          <p class="small-muted">
+            Simulates 60 months forward using your current Union Budget, Tax levers, and Global Climate on an isolated clone to forecast long-term debt, inflation, and GDP sustainability without altering your live game.
+          </p>
+          <div id="an-forecast-output" class="forecast-grid">
+            <div class="mini-stat"><span class="metric-label">STATUS</span><span class="mono">Click "Run 60-Month Simulation" to project 5-year trajectory.</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+  <script src="expansion_v15.js"></script>
+    <!-- 10. ENGINE DIAGNOSTICS, MONTE CARLO & STRESS-TEST MODAL (v2.0) -->
+  <div id="modal-engine" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="engine-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA ENGINE v2.0 · DETERMINISTIC CORE &amp; WEB WORKER TELEMETRY</span>
+          <h2 id="engine-title">Simulation Engine &amp; 500-Timeline Monte Carlo Lab</h2>
+        </div>
+        <button id="btn-close-engine" class="btn-icon" aria-label="Close Engine Lab">✕</button>
+      </div>
+      <div class="modal-body">
+        <!-- Live Engine Health Strip -->
+        <div class="engine-metrics-grid">
+          <div class="metric-box">
+            <span class="metric-label">RENDER LOOP</span>
+            <span id="eng-fps" class="metric-val mono val-good">60 FPS</span>
+            <span class="metric-sub">High-DPI Tactical Canvas</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-label">LAST TICK COST</span>
+            <span id="eng-tick-ms" class="metric-val mono">0.4 ms</span>
+            <span class="metric-sub">Clamped &amp; Guarded</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-label">UNDO SNAPSHOTS</span>
+            <span id="eng-undo-count" class="metric-val mono">0 / 12</span>
+            <span class="metric-sub">Press Ctrl+Z to Rollback</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-label">RUNTIME ERRORS</span>
+            <span id="eng-err-count" class="metric-val mono val-good">0</span>
+            <span id="eng-heal-count" class="metric-sub mono">Auto-Heals: 0</span>
+          </div>
+        </div>
+
+        <!-- 500-Run Web Worker Monte Carlo Simulator -->
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Multi-Core Monte Carlo Forecast (500 Parallel 60-Month Timelines)</h3>
+            <div class="header-actions">
+              <span id="mc-runtime-badge" class="badge badge-blue mono">WEB WORKER READY</span>
+              <button type="button" id="btn-run-montecarlo" class="btn-primary">RUN 500 TIMELINES ▶</button>
+            </div>
+          </div>
+          <p class="small-muted">
+            Uses background CPU threads to simulate 500 independent 5-year futures with random crude shocks, monsoons, and border flare-ups based on your current policies.
+          </p>
+          <div id="mc-stats-grid" class="forecast-grid">
+            <div class="mini-stat"><span class="metric-label">RE-ELECTION ODDS</span><span class="mono">—</span></div>
+            <div class="mini-stat"><span class="metric-label">MEDIAN SEATS (P10–P90)</span><span class="mono">—</span></div>
+            <div class="mini-stat"><span class="metric-label">YEAR-5 GDP MEDIAN</span><span class="mono">—</span></div>
+            <div class="mini-stat"><span class="metric-label">DEFAULT RISK</span><span class="mono">—</span></div>
+            <div class="mini-stat"><span class="metric-label">THROUGHPUT</span><span class="mono">—</span></div>
+          </div>
+          <div id="mc-fan-chart" class="an-chart-box" style="height:175px;"></div>
+        </article>
+
+        <!-- Stress Test & Runtime Log -->
+        <div class="two-col-grid">
+          <article class="panel">
+            <div class="panel-header">
+              <h3>120-Month Zero-Error Engine Stress Benchmark</h3>
+              <button type="button" id="btn-run-stress" class="btn-secondary">RUN 120-MO STRESS TEST</button>
+            </div>
+            <p class="small-muted">Executes 10 full years of simulation ticks on an isolated clone to verify strict bounds, zero NaN drift, and raw tick speed.</p>
+            <div id="stress-test-output" class="mono small-muted">Ready to benchmark.</div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <h3>State Guard &amp; Runtime Console</h3>
+              <button type="button" id="btn-force-heal" class="btn-ghost">VERIFY &amp; HEAL STATE</button>
+            </div>
+            <div id="engine-error-log" class="scroll-list" style="max-height:130px;">
+              <div class="alert-item sev-good"><span class="item-body mono">All systems nominal. Zero uncaught exceptions.</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="expansion_v16.js"></script>
+    <!-- 11. PM'S FIELD MANUAL / DETAILED TUTORIAL MODAL (v2.1) -->
+  <div id="modal-guide" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="guide-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">CABINET SECRETARIAT · NEW PLAYER FIELD MANUAL</span>
+          <h2 id="guide-title">How to Govern India — RAISINA COMMAND Guide</h2>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="btn-launch-live-tour" class="btn-primary">▶ START 8-STOP GUIDED TOUR</button>
+          <button type="button" id="btn-close-guide" class="btn-icon" aria-label="Close Guide">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="guide-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-guide-tab="quickstart">1. FIRST 5 TURNS</button>
+          <button type="button" class="layer-btn" data-guide-tab="ministries">2. ALL 10 MINISTRIES</button>
+          <button type="button" class="layer-btn" data-guide-tab="mechanics">3. HOW SYSTEMS CONNECT</button>
+          <button type="button" class="layer-btn" data-guide-tab="winlose">4. WIN &amp; GAME OVER</button>
+          <button type="button" class="layer-btn" data-guide-tab="shortcuts">5. CONTROLS &amp; HOTKEYS</button>
+        </div>
+        <div id="guide-content" class="guide-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 12. INTERACTIVE SPOTLIGHT WALKTHROUGH OVERLAY (v2.1) -->
+  <div id="tour-layer" class="tour-layer hidden" aria-live="polite">
+    <div id="tour-spotlight" class="tour-spotlight"></div>
+    <div id="tour-popover" class="tour-popover" role="dialog" aria-modal="true" aria-labelledby="tour-step-title">
+      <div class="tour-head">
+        <span id="tour-step-badge" class="badge badge-saffron mono">STOP 1 / 8</span>
+        <button type="button" id="btn-tour-skip" class="btn-ghost" style="padding:3px 8px;font-size:10.5px;">SKIP TOUR ✕</button>
+      </div>
+      <h3 id="tour-step-title">Welcome to Raisina Hill</h3>
+      <p id="tour-step-body" class="tour-body"></p>
+      <div id="tour-tip-box" class="tour-tip-box"></div>
+      <div class="tour-footer">
+        <button type="button" id="btn-tour-prev" class="btn-ghost">← BACK</button>
+        <div class="tour-dots" id="tour-dots"></div>
+        <div class="tour-actions-right">
+          <button type="button" id="btn-tour-manual" class="btn-secondary">FULL MANUAL</button>
+          <button type="button" id="btn-tour-next" class="btn-primary">NEXT →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="engine_v20.js"></script>
+    <!-- 13. BHARAT REALISM DESK MODAL (v2.2) -->
+  <div id="modal-realism" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="realism-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">CABINET SECRETARIAT · STRUCTURAL REALISM COMMAND (PRESS R)</span>
+          <h2 id="realism-title">Bharat Realpolitik — Monsoon, Energy, Food, Trade &amp; Triad</h2>
+        </div>
+        <button type="button" id="btn-close-realism" class="btn-icon" aria-label="Close Realism Desk">✕</button>
+      </div>
+      <div class="modal-body">
+        <!-- Top Telemetry Row -->
+        <div class="realism-kpi-grid" id="real-modal-kpis"></div>
+
+        <!-- 2x2 Structural Realism Panels -->
+        <div class="two-col-grid">
+          <!-- IMD MONSOON & FCI FOOD SECURITY -->
+          <article class="panel">
+            <div class="panel-header">
+              <h3>IMD Monsoon &amp; FCI Food Security</h3>
+              <span id="real-monsoon-badge" class="badge badge-emerald mono">LPA: 100% (NORMAL)</span>
+            </div>
+            <div id="real-agri-meters" class="meter-group"></div>
+            <div class="policy-actions-bar">
+              <button type="button" id="btn-fci-omss" class="btn-secondary">FCI OPEN MARKET SALE (-4 MT)</button>
+              <button type="button" id="btn-fci-procure" class="btn-secondary">BOOST MSP PROCUREMENT</button>
+              <button type="button" id="btn-grain-curb" class="btn-ghost">TOGGLE GRAIN EXPORT CURB</button>
+            </div>
+          </article>
+
+          <!-- ENERGY SECURITY, COAL & SPR -->
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Energy Grid, Thermal Coal &amp; Strategic Oil (SPR)</h3>
+              <span id="real-power-badge" class="badge badge-emerald mono">GRID: STABLE</span>
+            </div>
+            <div id="real-energy-meters" class="meter-group"></div>
+            <div class="policy-actions-bar">
+              <button type="button" id="btn-spr-fill" class="btn-secondary">FILL SPR (+5 DAYS / -$4B)</button>
+              <button type="button" id="btn-spr-release" class="btn-secondary">RELEASE SPR (-4 DAYS / -CPI)</button>
+              <button type="button" id="btn-coal-rakes" class="btn-secondary">RAIL COAL RAKES (+6 DAYS)</button>
+              <button type="button" id="btn-nuclear-fleet" class="btn-ghost">10-REACTOR NUCLEAR PUSH</button>
+            </div>
+          </article>
+
+          <!-- EXTERNAL BALANCE, GST & 16TH FINANCE COMMISSION -->
+          <article class="panel">
+            <div class="panel-header">
+              <h3>External Balance, Remittances &amp; 16th Finance Comm.</h3>
+              <span id="real-cad-badge" class="badge badge-blue mono">CAD: 1.2% GDP</span>
+            </div>
+            <div id="real-external-stats" class="realism-mini-grid"></div>
+            <div class="slider-row" style="margin-top:6px;">
+              <div class="slider-head">
+                <label for="slider-fc-devolution">16th Finance Comm. State Tax Devolution</label>
+                <span id="val-fc-devolution" class="mono">41%</span>
+              </div>
+              <input type="range" id="slider-fc-devolution" min="38" max="45" step="1" value="41" />
+              <span class="slider-hint">Higher devolution boosts Chief Ministers &amp; State Capex; lower share reduces Centre fiscal deficit.</span>
+            </div>
+          </article>
+
+          <!-- BRO HIMALAYAN INFRA & NUCLEAR COMMAND AUTHORITY -->
+          <article class="panel">
+            <div class="panel-header">
+              <h3>BRO Border Tunnels &amp; Nuclear Command (NCA)</h3>
+              <span id="real-nfu-badge" class="badge badge-emerald mono">DOCTRINE: STRICT NFU</span>
+            </div>
+            <div id="real-strategic-meters" class="meter-group"></div>
+            <div class="policy-actions-bar">
+              <button type="button" id="btn-bro-accelerate" class="btn-secondary">FAST-TRACK BRO TUNNELS</button>
+              <button type="button" id="btn-ssbn-patrol" class="btn-secondary">EXTEND SSBN PATROL</button>
+              <button type="button" id="btn-toggle-nfu" class="btn-ghost">REVIEW NFU DOCTRINE</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- SECTORAL GDP STRUCTURE -->
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Real-Time Sectoral GDP Structure &amp; Parliamentary Calendar</h3>
+            <span id="real-session-badge" class="badge badge-saffron mono">RECESS</span>
+          </div>
+          <div id="real-sectoral-grid" class="realism-mini-grid"></div>
+        </article>
+      </div>
+    </div>
+  </div>
+  <script src="tutorial_v21.js"></script>
+    <!-- 14. BHARAT GRAND ATLAS, TECH TREE & EXTENDED DIPLOMACY MODAL (v2.5) -->
+  <div id="modal-atlas" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="atlas-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">BHARAT GRAND CONTENT ENGINE v2.5 · 36 STATES/UTS · 24 PROGRAMS · EXTENDED BLOCS</span>
+          <h2 id="atlas-title">Bharat Federal Atlas &amp; Strategic Capability Command</h2>
+        </div>
+        <button type="button" id="btn-close-atlas" class="btn-icon" aria-label="Close Bharat Atlas">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v25-view-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v25-view="states">28 STATES &amp; 8 UTS (543 SEATS)</button>
+          <button type="button" class="layer-btn" data-v25-view="tech">24-PROGRAM TECH TREE</button>
+          <button type="button" class="layer-btn" data-v25-view="extdiplo">EXTENDED DIPLOMACY (+4)</button>
+          <button type="button" class="layer-btn" data-v25-view="lore">EVENT &amp; PROGRAM ARCHIVE</button>
+        </div>
+
+        <!-- VIEW 1: 36 STATES & UTs -->
+        <div id="v25-panel-states" class="v25-subview">
+          <div class="atlas-toolbar">
+            <input type="text" id="atlas-search" class="cmd-input atlas-search-input" placeholder="Search any State, UT, or industry (e.g., Bihar, Gujarat, Ladakh, Semicon)..." />
+            <div class="chronicle-filters" id="atlas-region-filters">
+              <button type="button" class="layer-btn active" data-reg-filter="all">ALL (36)</button>
+              <button type="button" class="layer-btn" data-reg-filter="North">NORTH</button>
+              <button type="button" class="layer-btn" data-reg-filter="West">WEST</button>
+              <button type="button" class="layer-btn" data-reg-filter="South">SOUTH</button>
+              <button type="button" class="layer-btn" data-reg-filter="East">EAST</button>
+              <button type="button" class="layer-btn" data-reg-filter="Northeast">NORTHEAST</button>
+              <button type="button" class="layer-btn" data-reg-filter="UT">UTs (8)</button>
+            </div>
+          </div>
+          <div class="atlas-split">
+            <div id="atlas-states-grid" class="atlas-states-grid"></div>
+            <aside id="atlas-state-detail" class="atlas-detail-card">
+              <div class="item-top-row">
+                <h3 id="asd-name">Select a State or UT</h3>
+                <span id="asd-seats" class="badge badge-saffron mono">0 LS SEATS</span>
+              </div>
+              <span id="asd-meta" class="small-muted">Click any of India's 28 States or 8 Union Territories to inspect metrics and launch PM Special Grants.</span>
+              <div id="asd-metrics" class="meter-group"></div>
+              <p id="asd-specialty" class="brief-copy"></p>
+              <div id="asd-actions" class="action-card-list"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- VIEW 2: 24-PROGRAM STRATEGIC TECH TREE -->
+        <div id="v25-panel-tech" class="v25-subview hidden">
+          <div class="atlas-toolbar">
+            <div class="chronicle-filters" id="tech-branch-filters">
+              <button type="button" class="layer-btn active" data-tech-filter="all">ALL (24)</button>
+              <button type="button" class="layer-btn" data-tech-filter="defence">DEFENCE R&amp;D (6)</button>
+              <button type="button" class="layer-btn" data-tech-filter="space">ISRO &amp; SPACE (6)</button>
+              <button type="button" class="layer-btn" data-tech-filter="deeptech">DEEP TECH (6)</button>
+              <button type="button" class="layer-btn" data-tech-filter="logistics">LOGISTICS &amp; ENERGY (6)</button>
+            </div>
+            <span id="tech-summary-badge" class="badge badge-emerald mono">0 / 24 COMPLETED · MAX 4 ACTIVE</span>
+          </div>
+          <div id="v25-tech-grid" class="tech-tree-grid"></div>
+        </div>
+
+        <!-- VIEW 3: EXTENDED DIPLOMACY (+4 PARTNERS) -->
+        <div id="v25-panel-extdiplo" class="v25-subview hidden">
+          <p class="small-muted">
+            Expand India's strategic footprint beyond the core 8 blocs with key partners in critical minerals, defence co-production, and Global South leadership.
+          </p>
+          <div id="v25-extdiplo-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- VIEW 4: ARCHIVE -->
+        <div id="v25-panel-lore" class="v25-subview hidden">
+          <div id="v25-archive-stats" class="realism-kpi-grid"></div>
+          <div id="v25-archive-log" class="chronicle-list" style="max-height:330px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 15. EXPANDED v2.5 BRANCHING EVENT MODAL -->
+  <div id="modal-v25-event" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v25-ev-title">
+    <div class="modal-card modal-event-card">
+      <div class="modal-header">
+        <div>
+          <div class="event-meta-row">
+            <span id="v25-ev-cat" class="badge badge-saffron mono">GRAND DISPATCH</span>
+            <span id="v25-ev-adv" class="mono small-muted">BRIEFING BY: CABINET SECRETARY</span>
+          </div>
+          <h2 id="v25-ev-title">Strategic Development</h2>
+        </div>
+        <span id="v25-ev-date" class="mono small-muted">2026</span>
+      </div>
+      <div class="modal-body">
+        <p id="v25-ev-desc" class="event-body-copy"></p>
+        <div id="v25-ev-context" class="event-context-box hidden"></div>
+        <div id="v25-ev-choices" class="event-choices-stack"></div>
+      </div>
+    </div>
+  </div>
+  <script src="realism_v22.js"></script>
+    <!-- 16. FLOATING WAR ROOM LOSSLESS SOUNDTRACK PLAYER (v3.0) -->
+  <div id="ost-player-dock" class="ost-dock hidden" role="region" aria-label="War Room Soundtrack Player">
+    <div class="ost-top">
+      <div>
+        <span class="modal-eyebrow mono" style="margin:0;">WAR ROOM AUDIO · 44.1KHZ STEREO WAV</span>
+        <strong id="ost-track-name" style="font-size:13px;color:#f8f2e4;">01 · Raisina Dawn</strong>
+      </div>
+      <button type="button" id="btn-ost-close" class="btn-icon" style="min-width:24px;height:24px;">✕</button>
+    </div>
+    <div class="ost-eq" id="ost-eq-bars" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="ost-controls">
+      <button type="button" id="btn-ost-prev" class="btn-icon" title="Previous Track">⏮</button>
+      <button type="button" id="btn-ost-play" class="btn-primary" style="flex:1;padding:6px 10px;">▶ PLAY OST</button>
+      <button type="button" id="btn-ost-next" class="btn-icon" title="Next Track">⏭</button>
+    </div>
+    <div class="ost-vol-row">
+      <span class="mono small-muted">VOL</span>
+      <input type="range" id="ost-volume" min="0" max="100" value="45" />
+      <label class="mono small-muted" style="display:flex;align-items:center;gap:4px;cursor:pointer;">
+        <input type="checkbox" id="ost-auto-adapt" checked /> AUTO
+      </label>
+    </div>
+    <div id="ost-track-list" class="ost-track-list"></div>
+  </div>
+
+  <!-- 17. 543 CONSTITUENCIES & 100 NATIONAL SCHEMES COMMAND MODAL (v3.0) -->
+  <div id="modal-v30" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v30-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">GRAND STUDIO EDITION v3.0 · 543 INDIVIDUAL SEATS · 100 POLICY SCHEMES</span>
+          <h2 id="v30-title">543 Lok Sabha Constituencies &amp; 100 National Policy Schemes</h2>
+        </div>
+        <button type="button" id="btn-close-v30" class="btn-icon" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v30-tabs">
+          <button type="button" class="layer-btn active" data-v30-tab="seats543">ALL 543 LOK SABHA SEATS</button>
+          <button type="button" class="layer-btn" data-v30-tab="schemes100">100 NATIONAL SCHEMES</button>
+        </div>
+
+        <!-- 543 CONSTITUENCIES SUBVIEW -->
+        <div id="v30-panel-seats543" class="v25-subview">
+          <div class="realism-kpi-grid" id="seats543-tally-strip"></div>
+          <div class="atlas-toolbar">
+            <input type="text" id="seats543-search" class="cmd-input atlas-search-input" placeholder="Search any of 543 seats (e.g., Varanasi, Mumbai South, Patna Sahib, Wayanad)..." />
+            <div class="chronicle-filters" id="seats543-filters">
+              <button type="button" class="layer-btn active" data-s543-filter="all">ALL 543</button>
+              <button type="button" class="layer-btn" data-s543-filter="TOSSUP">TOSS-UP</button>
+              <button type="button" class="layer-btn" data-s543-filter="SAFE">SAFE GOVT</button>
+              <button type="button" class="layer-btn" data-s543-filter="LEAN">LEAN GOVT</button>
+              <button type="button" class="layer-btn" data-s543-filter="OPP">OPPOSITION</button>
+            </div>
+          </div>
+          <div id="seats543-grid" class="seats543-grid"></div>
+        </div>
+
+        <!-- 100 NATIONAL SCHEMES SUBVIEW -->
+        <div id="v30-panel-schemes100" class="v25-subview hidden">
+          <div class="atlas-toolbar">
+            <input type="text" id="schemes-search" class="cmd-input atlas-search-input" placeholder="Search 100 national schemes & missions..." />
+            <div class="chronicle-filters" id="schemes-filters">
+              <button type="button" class="layer-btn active" data-sch-filter="all">ALL (100)</button>
+              <button type="button" class="layer-btn" data-sch-filter="Economy">ECONOMY (20)</button>
+              <button type="button" class="layer-btn" data-sch-filter="Defence">DEFENCE (20)</button>
+              <button type="button" class="layer-btn" data-sch-filter="Welfare">WELFARE (20)</button>
+              <button type="button" class="layer-btn" data-sch-filter="Tech">TECH/INFRA (20)</button>
+              <button type="button" class="layer-btn" data-sch-filter="Foreign">FOREIGN (20)</button>
+            </div>
+            <span id="schemes-active-badge" class="badge badge-emerald mono">0 / 100 ENACTED</span>
+          </div>
+          <div id="schemes-grid" class="tech-tree-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/constituencies_543.js"></script>
+  <script src="content_v25.js"></script>
+    <!-- 18. DEEP COMMAND SUITE MODAL (v3.5) -->
+  <div id="modal-v35" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v35-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">SOUTH BLOCK DEEP COMMAND SUITE v3.5 · PRESS G ANYTIME</span>
+          <h2 id="v35-title">Strategic Operations, Treaties, Legislation, Banking &amp; Media Q&amp;A</h2>
+        </div>
+        <button type="button" id="btn-close-v35" class="btn-icon" aria-label="Close Command Suite">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v35-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v35-tab="orbat">1. THEATRE ORBAT (12 UNITS)</button>
+          <button type="button" class="layer-btn" data-v35-tab="summit">2. TREATY NEGOTIATOR</button>
+          <button type="button" class="layer-btn" data-v35-tab="crafter">3. CUSTOM BILL CRAFTER</button>
+          <button type="button" class="layer-btn" data-v35-tab="rbi">4. RBI &amp; 16TH FC DESK</button>
+          <button type="button" class="layer-btn" data-v35-tab="press">5. PM PRESS CONFERENCE</button>
+        </div>
+
+        <!-- SUBVIEW 1: INTEGRATED THEATRE COMMANDS & ORBAT -->
+        <div id="v35-panel-orbat" class="v25-subview">
+          <div id="orbat-theatres-summary" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Reassign India's 12 strategic strike corps, fighter wings, and naval fleets across the three Integrated Theatre Commands (Northern, Western HQ Jaipur, Maritime HQ Thiruvananthapuram) or Strategic Reserve. Deployed combat power boosts sector readiness and standoff resolution speed.
+          </p>
+          <div id="orbat-units-grid" class="orbat-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: BILATERAL TREATY NEGOTIATION TABLE -->
+        <div id="v35-panel-summit" class="v25-subview hidden">
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Select Partner &amp; Leader Dossier</h3>
+                <span id="sum-leader-mood" class="badge badge-blue mono">PRAGMATIST</span>
+              </div>
+              <div id="sum-partner-pills" class="chronicle-filters"></div>
+              <div id="sum-leader-card" class="guide-box" style="margin-top:6px;"></div>
+              <div class="divider"></div>
+              <h4>What India Offers (Concessions)</h4>
+              <div id="sum-offers-list" class="clause-list"></div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>What India Demands (Returns)</h3>
+                <span id="sum-odds-badge" class="badge badge-saffron mono">ACCEPTANCE: 50%</span>
+              </div>
+              <div id="sum-demands-list" class="clause-list"></div>
+              <div class="divider"></div>
+              <div class="meter-row"><span>Summit Acceptance Probability</span><span id="sum-odds-val" class="mono">50%</span></div>
+              <div class="progress-track"><div id="sum-odds-bar" class="progress-fill fill-saffron" style="width:50%"></div></div>
+              <p id="sum-preview-note" class="small-muted">Select at least 1 Indian Offer and 1 Demand to table a custom bilateral treaty.</p>
+              <button type="button" id="btn-sign-treaty" class="btn-primary">TABLE &amp; SIGN CUSTOM TREATY (-7 PC)</button>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 3: CUSTOM PARLIAMENTARY BILL CRAFTER -->
+        <div id="v35-panel-crafter" class="v25-subview hidden">
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Draft Custom Parliamentary Legislation</h3>
+                <span id="bill-craft-odds" class="badge badge-emerald mono">PASS ODDS: 72%</span>
+              </div>
+              <div class="slider-row">
+                <label for="craft-bill-name" class="small-muted">Official Short Title of the Bill</label>
+                <input type="text" id="craft-bill-name" class="cmd-input" value="Bharat Innovation &amp; Productivity Bill, 2026" maxlength="64" />
+              </div>
+              <div class="slider-row">
+                <label for="craft-bill-domain" class="small-muted">Primary Legislative Domain</label>
+                <select id="craft-bill-domain" class="cmd-input">
+                  <option value="economy">Taxation, Industry &amp; Ease of Business</option>
+                  <option value="tech">AI, Semiconductors &amp; Digital Sovereignty</option>
+                  <option value="welfare">Agriculture, Health &amp; Rural Shield</option>
+                  <option value="defence">Defence Production &amp; Internal Security</option>
+                  <option value="federal">Cooperative Federalism &amp; Urban Infra</option>
+                </select>
+              </div>
+              <h4>Pick 2 Policy Clauses</h4>
+              <div id="craft-clauses-list" class="clause-list"></div>
+              <h4>Pick 1 Coalition Compromise Rider (Optional)</h4>
+              <div id="craft-riders-list" class="clause-list"></div>
+              <button type="button" id="btn-enact-custom-bill" class="btn-primary">INTRODUCE &amp; VOTE IN SANSAD (-14 PC)</button>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Statute Book (Enacted Custom Laws)</h3>
+                <span id="craft-count-badge" class="badge badge-blue mono">0 ACTS IN FORCE</span>
+              </div>
+              <div id="craft-live-summary" class="guide-box"></div>
+              <div id="craft-enacted-list" class="scroll-list" style="max-height:300px;"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 4: RBI MONETARY, BANKING & 16TH FC GLIDE-PATH DESK -->
+        <div id="v35-panel-rbi" class="v25-subview hidden">
+          <div id="rbi-metrics-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>RBI Banking &amp; Liquidity Controls</h3>
+                <span id="rbi-health-badge" class="badge badge-emerald mono">BANKING: SOUND</span>
+              </div>
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="slider-rbi-crr">Cash Reserve Ratio (CRR)</label>
+                  <span id="val-rbi-crr" class="mono">4.5%</span>
+                </div>
+                <input type="range" id="slider-rbi-crr" min="3.0" max="6.5" step="0.25" value="4.5" />
+                <span class="slider-hint">Higher CRR drains excess liquidity (cools CPI &amp; strengthens banks); lower CRR sparks private credit &amp; GDP.</span>
+              </div>
+              <div class="meter-group" id="rbi-bars-group"></div>
+              <div class="policy-actions-bar">
+                <button type="button" id="btn-rbi-swap" class="btn-secondary">FX SWAP LINE (+$12B FOREX)</button>
+                <button type="button" id="btn-psu-recap" class="btn-secondary">PSU BANK RECAP (-1.2% NPA)</button>
+                <button type="button" id="btn-omo-buy" class="btn-ghost">RBI OMO BOND BUY (-0.35% YIELD)</button>
+              </div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>16th Finance Commission (2026–31) Fiscal Roadmap</h3>
+                <span id="fc16-status-badge" class="badge badge-blue mono">TRACKING</span>
+              </div>
+              <p class="small-muted">
+                Monitors real-time alignment with the 16th Finance Commission's 2030–31 macro targets: Centre Fiscal Deficit at <strong>3.5% of GDP</strong> and Combined Debt at <strong>73.1% of GDP</strong>. Staying on track lowers sovereign bond yields automatically.
+              </p>
+              <div id="fc16-targets-box" class="meter-group"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 5: LIVE PM PRESS CONFERENCE SIMULATOR -->
+        <div id="v35-panel-press" class="v25-subview hidden">
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <h3>National Press Conference &amp; Live Media Q&amp;A</h3>
+                <span class="small-muted">Questions are generated dynamically from your live economic, security, and political performance.</span>
+              </div>
+              <button type="button" id="btn-start-press" class="btn-primary">CONVENE PRESS BRIEFING ▶</button>
+            </div>
+            <div id="press-stage" class="press-stage">
+              <p class="small-muted">Click <strong>CONVENE PRESS BRIEFING</strong> to face 3 national correspondents from Print, Broadcast, and Financial desks (4-month cooldown).</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <script src="content_v30.js"></script>
+    <!-- 19. GRAND STRATEGY WAR ROOM MODAL (v4.0) -->
+  <div id="modal-v40" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v40-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v4.0 · TACTICAL WARGAME · MARKET SECTORS · COUNTER-INTEL · SCENARIOS</span>
+          <h2 id="v40-title">Grand Strategy War Room &amp; Campaign Command</h2>
+        </div>
+        <button type="button" id="btn-close-v40" class="btn-icon" aria-label="Close War Room">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v40-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v40-tab="wargame">1. TACTICAL WARGAME</button>
+          <button type="button" class="layer-btn" data-v40-tab="sectors">2. SENSEX SECTORS (8)</button>
+          <button type="button" class="layer-btn" data-v40-tab="counterintel">3. COUNTER-INTEL (4)</button>
+          <button type="button" class="layer-btn" data-v40-tab="scenarios">4. SCENARIOS (5)</button>
+          <button type="button" class="layer-btn" data-v40-tab="hof">5. HALL OF FAME</button>
+        </div>
+
+        <!-- SUBVIEW 1: 5-SECTOR INTERACTIVE TACTICAL WARGAME -->
+        <div id="v40-panel-wargame" class="v25-subview">
+          <div id="wg-status-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Select any theatre sector below and execute precision military, cyber, or diplomatic ops. Keep Escalation below 85% and War Wastage Reserves stocked.</span>
+            <div class="header-actions">
+              <button type="button" id="btn-wg-replenish" class="btn-secondary">RESTOCK WWR (+12 DAYS / -$4B)</button>
+              <button type="button" id="btn-wg-flashpoint" class="btn-danger">SIMULATE BORDER SKIRMISH</button>
+            </div>
+          </div>
+          <div class="wg-layout">
+            <div id="wg-sectors-grid" class="wg-sectors-grid"></div>
+            <aside class="atlas-detail-card" id="wg-command-deck">
+              <div class="item-top-row">
+                <h3 id="wg-sel-name">Eastern Ladakh (LAC)</h3>
+                <span id="wg-sel-badge" class="badge badge-emerald mono">CONTESTED</span>
+              </div>
+              <div id="wg-sel-meters" class="meter-group"></div>
+              <div class="divider"></div>
+              <h4>Theatre Directives (1 Op / Sector / Month)</h4>
+              <div id="wg-ops-list" class="action-card-list"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 2: 8-INDUSTRY SENSEX SECTOR SIMULATOR -->
+        <div id="v40-panel-sectors" class="v25-subview hidden">
+          <div id="sec-market-banner" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Every Indian industry reacts dynamically to your budgets, taxes, tariffs, monsoons, and tech breakthroughs. Grant targeted PLI boosts to grow key sectors or levy Windfall Taxes on booming sectors for instant fiscal relief.
+          </p>
+          <div id="v40-sectors-grid" class="sectors-board-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: COUNTER-INTELLIGENCE & SUBVERSION DESK -->
+        <div id="v40-panel-counterintel" class="v25-subview hidden">
+          <div id="ci-summary-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Foreign intelligence cells quietly accumulate sabotage progress every month. If any cell hits 100%, it strikes your economy, grid, or border readiness. Spend Intel Points (from Tab 08) or Political Capital to dismantle or flip them.
+          </p>
+          <div id="v40-ci-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: 5 PLAYABLE SCENARIOS -->
+        <div id="v40-panel-scenarios" class="v25-subview hidden">
+          <p class="lead-text">
+            Launch a curated historical or high-stakes alternate-start campaign immediately. Your current campaign is auto-saved to Manual Slot 3 before switching.
+          </p>
+          <div id="v40-scenarios-grid" class="scenarios-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 5: LEGACY HALL OF FAME -->
+        <div id="v40-panel-hof" class="v25-subview hidden">
+          <div class="atlas-toolbar">
+            <span class="small-muted">Permanent cross-campaign record of your premierships stored locally on your machine.</span>
+            <div class="header-actions">
+              <button type="button" id="btn-hof-snapshot" class="btn-primary">ARCHIVE CURRENT PREMIERSHIP</button>
+              <button type="button" id="btn-hof-clear" class="btn-ghost">CLEAR ARCHIVE</button>
+            </div>
+          </div>
+          <div id="v40-hof-list" class="chronicle-list" style="max-height:400px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="features_v35.js"></script>
+    <!-- 20. SOVEREIGN OPERATIONS HUB & CHANAKYA ADVISOR MODAL (v4.5) -->
+  <div id="modal-v45" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v45-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v4.5 · ISRO TELEMETRY · PPP TENDERS · WATER &amp; HDI · SUPREME COURT · CHANAKYA</span>
+          <h2 id="v45-title">Sovereign Operations Hub &amp; Chanakya Strategic Advisor</h2>
+        </div>
+        <button type="button" id="btn-close-v45" class="btn-icon" aria-label="Close Ops Hub">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v45-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v45-tab="chanakya">1. CHANAKYA ADVISOR</button>
+          <button type="button" class="layer-btn" data-v45-tab="isro">2. ISRO LAUNCH CONTROL</button>
+          <button type="button" class="layer-btn" data-v45-tab="tenders">3. PPP TENDER AUCTION</button>
+          <button type="button" class="layer-btn" data-v45-tab="society">4. WATER &amp; INDIA 2047</button>
+          <button type="button" class="layer-btn" data-v45-tab="scourt">5. SUPREME COURT DOCKET</button>
+        </div>
+
+        <!-- SUBVIEW 1: CHANAKYA LIVE STRATEGIC ADVISOR -->
+        <div id="v45-panel-chanakya" class="v25-subview">
+          <div id="chanakya-health-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Chanakya audits all 15 live simulation engines in real time, diagnoses your biggest bottlenecks, and gives one-click jump actions to resolve them.
+          </p>
+          <div id="chanakya-briefs-list" class="action-card-list" style="max-height:410px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+
+        <!-- SUBVIEW 2: LIVE ISRO LAUNCH TELEMETRY SIMULATOR -->
+        <div id="v45-panel-isro" class="v25-subview hidden">
+          <div id="isro-stats-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Mission Manifest &amp; Vehicle Configuration</h3>
+                <span id="isro-odds-badge" class="badge badge-emerald mono">RELIABILITY: 91%</span>
+              </div>
+              <div class="slider-row">
+                <label for="isro-mission-select" class="small-muted">Select Sriharikota Orbital Payload</label>
+                <select id="isro-mission-select" class="cmd-input"></select>
+              </div>
+              <div class="slider-row">
+                <label for="isro-rocket-select" class="small-muted">Select Launch Vehicle</label>
+                <select id="isro-rocket-select" class="cmd-input"></select>
+              </div>
+              <div class="slider-row">
+                <div class="slider-head">
+                  <label for="isro-qa-slider">Pre-Flight Cryogenic QA &amp; Redundancy</label>
+                  <span id="isro-qa-val" class="mono">75%</span>
+                </div>
+                <input type="range" id="isro-qa-slider" min="40" max="100" step="5" value="75" />
+                <span class="slider-hint">Higher QA lifts launch reliability cleanly; lower QA saves budget at higher failure risk.</span>
+              </div>
+              <div id="isro-mission-brief" class="guide-box"></div>
+              <button type="button" id="btn-isro-launch" class="btn-primary">INITIATE T-MINUS LAUNCH SEQUENCE ▶</button>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>ISTRAC Live Telemetry Console</h3>
+                <span id="isro-phase-badge" class="badge badge-blue mono">PAD STANDBY</span>
+              </div>
+              <div class="isro-telemetry-screen" id="isro-telemetry-screen">
+                <div class="isro-telem-row mono">
+                  <span>ALT: <strong id="isro-alt">0.0 km</strong></span>
+                  <span>VEL: <strong id="isro-vel">0.00 km/s</strong></span>
+                  <span>G-LOAD: <strong id="isro-g">1.0 G</strong></span>
+                </div>
+                <div class="isro-trajectory-bar">
+                  <div id="isro-rocket-marker" class="isro-rocket-marker" style="left:2%;">🚀</div>
+                  <div id="isro-orbit-fill" class="isro-orbit-fill" style="width:0%;"></div>
+                </div>
+                <div id="isro-telem-log" class="isro-telem-log mono">
+                  <div>[PAD-2] Sriharikota Satish Dhawan Space Centre online. Awaiting mission clearance.</div>
+                </div>
+              </div>
+              <h4>Completed Orbital Missions</h4>
+              <div id="isro-completed-list" class="action-card-tags"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 3: NATIONAL PPP TENDER AUCTION HOUSE -->
+        <div id="v45-panel-tenders" class="v25-subview hidden">
+          <div id="tenders-summary-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Award mega-tenders to an <strong>Indian PSU</strong> (max sovereignty &amp; jobs), <strong>Private Conglomerate</strong> (fastest delivery &amp; market surge), or <strong>Foreign Joint Venture</strong> (tech transfer &amp; FDI).
+          </p>
+          <div id="tenders-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: INDIA 2047 DEMOGRAPHICS, HDI & 4 RIVER BASINS -->
+        <div id="v45-panel-society" class="v25-subview hidden">
+          <div id="soc-kpi-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Human Capital &amp; Social Cohesion (2047 Track)</h3>
+                <span id="soc-hdi-badge" class="badge badge-blue mono">HDI INDEX: 0.672</span>
+              </div>
+              <div id="soc-hdi-meters" class="meter-group"></div>
+              <div class="policy-actions-bar">
+                <button type="button" id="btn-soc-stem" class="btn-secondary">NEP STEM &amp; IIT EXPANSION</button>
+                <button type="button" id="btn-soc-health" class="btn-secondary">AIIMS &amp; DISTRICT ICU DRIVE</button>
+                <button type="button" id="btn-soc-gini" class="btn-ghost">DIRECT MSME &amp; WAGE FLOOR</button>
+              </div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>4 Major River Basins &amp; Inter-State Water Grid</h3>
+                <span id="soc-water-badge" class="badge badge-emerald mono">BASINS: ADEQUATE</span>
+              </div>
+              <div id="soc-basins-list" class="action-card-list"></div>
+              <div class="policy-actions-bar">
+                <button type="button" id="btn-water-tribunal" class="btn-secondary">WATER TRIBUNAL ACCORD (-5 PC)</button>
+                <button type="button" id="btn-water-micro" class="btn-secondary">DRIP IRRIGATION BLITZ (+0.2% DEF)</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 5: SUPREME COURT CONSTITUTIONAL BENCH & PIL DOCKET -->
+        <div id="v45-panel-scourt" class="v25-subview hidden">
+          <div id="scourt-summary-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Direct the Attorney General of India on active Constitutional Bench hearings and Public Interest Litigations (PILs). Unresolved cases drain institutional trust or stall industrial projects.
+          </p>
+          <div id="scourt-docket-list" class="action-card-list" style="max-height:400px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="features_v40.js"></script>
+    <!-- 21. GLOBAL SUMMITS, SUPPLY CHAINS, NIIF, NDMA & SHADOW CABINET MODAL (v5.0) -->
+  <div id="modal-v50" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v50-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v5.0 · MULTILATERAL SUMMITS · SUPPLY CHAINS · SOVEREIGN WEALTH · NDMA · SHADOW CABINET</span>
+          <h2 id="v50-title">Global Governance, Strategic Reserves &amp; Shadow Cabinet Command</h2>
+        </div>
+        <button type="button" id="btn-close-v50" class="btn-icon" aria-label="Close Global Command">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v50-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v50-tab="summits">1. MULTILATERAL SUMMITS</button>
+          <button type="button" class="layer-btn" data-v50-tab="supply">2. SUPPLY CHAINS (5)</button>
+          <button type="button" class="layer-btn" data-v50-tab="niif">3. SOVEREIGN WEALTH (NIIF)</button>
+          <button type="button" class="layer-btn" data-v50-tab="ndma">4. NDMA &amp; HADR COMMAND</button>
+          <button type="button" class="layer-btn" data-v50-tab="shadow">5. SHADOW CABINET</button>
+        </div>
+
+        <!-- SUBVIEW 1: MULTILATERAL SUMMITS -->
+        <div id="v50-panel-summits" class="v25-subview">
+          <div id="v50-summits-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Table landmark international resolutions across the UN, G20, Quad, BRICS+, and Global South. Passage odds scale directly with your live bilateral relations and Global Influence.
+          </p>
+          <div id="v50-resolutions-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: 5-COMMODITY STRATEGIC SUPPLY CHAIN MATRIX -->
+        <div id="v50-panel-supply" class="v25-subview hidden">
+          <div id="v50-supply-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Lower India's import dependency across 5 critical commodities. Reaching &le; 35% import dependency on any commodity unlocks a permanent Sovereign Resilience bonus.
+          </p>
+          <div id="v50-supply-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: NIIF SOVEREIGN WEALTH FUND -->
+        <div id="v50-panel-niif" class="v25-subview hidden">
+          <div id="v50-niif-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Deploy Forex reserves into compounding sovereign assets. Monthly returns automatically build Forex and trim your Fiscal Deficit every turn.
+          </p>
+          <div id="v50-niif-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: NDMA & HADR COMMAND -->
+        <div id="v50-panel-ndma" class="v25-subview hidden">
+          <div id="v50-ndma-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Upgrade India's 4 Rapid Disaster &amp; Humanitarian Assistance (HADR) wings and run international relief deployments.</span>
+            <button type="button" id="btn-ndma-hadr" class="btn-primary">DEPLOY REGIONAL HADR MISSION (-4 PC)</button>
+          </div>
+          <div id="v50-ndma-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 5: OPPOSITION SHADOW CABINET -->
+        <div id="v50-panel-shadow" class="v25-subview hidden">
+          <div id="v50-shadow-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            The Opposition Shadow Cabinet crafts targeted counter-promises aimed at your weakest metrics. Run Policy Rebuttals to neutralize their 2031 manifesto momentum.
+          </p>
+          <div id="v50-shadow-grid" class="two-col-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="features_v45.js"></script>
+  <script src="features_v50.js"></script>
+</body>
+</html>
