@@ -153,6 +153,7 @@
           <button id="btn-v135-water" class="btn-secondary mono" title="National Water Grid, Nuclear Triad & BMD Shield, 6G Spectrum & PMO Presets (Press =)">💧 WATER &amp; 6G</button>
           <button id="btn-v140-orbital" class="btn-guide mono" title="Bharatiya Antariksh Station (BAS), Green Hydrogen, 7 Bullet Rail Corridors & Cross-Module Quick-Sweep (Press -)">🚀 SPACE &amp; H2</button>
           <button id="btn-v145-quantum" class="btn-secondary mono" title="National Quantum Mission, 16th Finance Commission Devolution, Narrative Command & Challenge Mutators (Press ,)">⚛️ QUANTUM</button>
+          <button id="btn-v150-core" class="btn-secondary mono" title="Engine Core v15.0: Fault Isolation, Tick Profiler, State Sanitizer & AI-PM Control Plane (Press .)">🛠️ CORE</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3875,6 +3876,56 @@
     </div>
   </div>
   <script src="features_v140.js"></script>
+    <!-- 42. ENGINE CORE v15.0 — RUNTIME SUPERVISOR, PROFILER & AI-PM READINESS MODAL -->
+  <div id="modal-v150" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v150-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA ENGINE CORE v15.0 · 36 MODULES · FAULT ISOLATION · NaN HEALER · AI-PM CONTROL PLANE</span>
+          <h2 id="v150-title">Engine Core Supervisor, Performance Telemetry &amp; AI-PM Readiness</h2>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="btn-v150-sanitize" class="btn-secondary">RUN STATE HEALER</button>
+          <button type="button" id="btn-v150-stress" class="btn-primary">24-MO STRESS TEST ▶</button>
+          <button type="button" id="btn-close-v150" class="btn-icon" aria-label="Close Engine Core Modal">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div id="v150-core-strip" class="realism-kpi-grid"></div>
+        <div class="two-col-grid">
+          <article class="panel">
+            <div class="panel-header">
+              <h3>AI-PM Control Plane Readiness (window.RaisinaCore)</h3>
+              <span id="v150-ai-ready-badge" class="badge badge-emerald mono">READY FOR AI PM ✓</span>
+            </div>
+            <div id="v150-ai-checks" class="action-card-list"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Live National Health Vector (AI Observation Feed)</h3>
+              <span id="v150-health-score" class="badge badge-blue mono">HEALTH --/100</span>
+            </div>
+            <div id="v150-health-bars" class="meter-group"></div>
+          </article>
+        </div>
+
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Module Fault Isolation &amp; Caught Error Log</h3>
+            <div class="header-actions">
+              <span id="v150-err-count" class="badge badge-emerald mono">0 CAUGHT ERRORS</span>
+              <button type="button" id="btn-v150-clear-err" class="btn-ghost">CLEAR LOG</button>
+            </div>
+          </div>
+          <div id="v150-err-log" class="scroll-list" style="max-height:155px;">
+            <div class="alert-item sev-good"><span class="item-body mono">All 36 module lifecycle hooks wrapped in fault-isolation boundaries. Zero errors detected.</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
   <script src="features_v145.js"></script>
+  <script src="engine_core_v150.js"></script>
 </body>
 </html>

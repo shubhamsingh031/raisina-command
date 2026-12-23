@@ -109,7 +109,7 @@
     });
     if (divCount > 0) {
       s.economy.deficit = clamp(s.economy.deficit - divCount * 0.025, 1.5, 13.5);
-      s.economy.treasuryCr = Number(clamp(s.economy.treasuryCr + divCount * 0.05, 0, 50).toFixed(2));
+      s.economy.treasuryCr = Number(clamp((Number.isFinite(s.economy.treasuryCr) ? s.economy.treasuryCr : 2.5) + divCount * 0.05, 0, 50).toFixed(2));
     }
 
     // 2. NICDC Smart Industrial Cities Organic Growth
@@ -175,7 +175,7 @@
     $('v115-psu-strip').innerHTML = `
       <div class="metric-box"><span class="metric-label">COMBINED PSU MCAP</span><span class="metric-val mono val-good">₹${totalMcap}L Cr</span><span class="metric-sub">6 Sovereign Crown Jewels</span></div>
       <div class="metric-box"><span class="metric-label">DIVIDEND / CAPEX SPLIT</span><span class="metric-val mono">${divN} DIV · ${capN} CAPEX</span><span class="metric-sub">Deficit Relief: -${(divN * 0.025).toFixed(3)}%/mo</span></div>
-      <div class="metric-box"><span class="metric-label">FISCAL DEFICIT</span><span class="metric-val mono">${s.economy.deficit.toFixed(1)}%</span><span class="metric-sub">Treasury Buffer: ₹${s.economy.treasuryCr.toFixed(1)}L Cr</span></div>
+      <div class="metric-box"><span class="metric-label">FISCAL DEFICIT</span><span class="metric-val mono">${s.economy.deficit.toFixed(1)}%</span><span class="metric-sub">Treasury Buffer: ₹${(Number.isFinite(s.economy.treasuryCr) ? s.economy.treasuryCr : 2.5).toFixed(1)}L Cr</span></div>
     `;
 
     $('v115-psu-grid').innerHTML = v.psus.map((p) => `

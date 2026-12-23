@@ -142,7 +142,7 @@
     const monsoon = s.realismV22 ? s.realismV22.monsoonLpa : 99;
     const gridMargin = s.v80 ? (s.v80.grid.coalGW * 0.82 + s.v80.grid.nuclearGW * 0.9 + s.v80.grid.hydroGW * 0.62 + s.v80.grid.renewGW * 0.24 + s.v80.grid.bessGW * 0.85 - s.v80.grid.peakDemandGW) : 14;
     const dpiAvg = s.v80 && s.v80.dpi ? Math.round(s.v80.dpi.reduce((a, d) => a + d.level, 0) / s.v80.dpi.length) : 60;
-    const niifAum = s.v50 && s.v50.niif ? (s.v50.niif.niif_tech + s.v50.niif.niif_mine + s.v50.niif.niif_port + s.v50.niif.niif_gold) : 40;
+    const niifAum = s.v50 && s.v50.niif ? (Number(s.v50.niif.niif_tech || 0) + Number(s.v50.niif.niif_mine || 0) + Number(s.v50.niif.niif_port || 0) + Number(s.v50.niif.niif_gold || 0)) : 40;
     const viksitTier = s.v70 ? s.v70.unlockedTiers.length : 1;
     const reformsCount = s.v75 ? s.v75.passedAmendments.length + s.v75.enactedTax25.length : 0;
     const rdPct = s.v85 && s.v85.rnd ? s.v85.rnd.rdPctGdp : 0.68;

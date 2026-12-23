@@ -171,7 +171,13 @@
     ['27 Frontier v10.5', () => Boolean(window.RaisinaFeaturesV105)],
     ['28 Sovereign v11.0',() => Boolean(window.RaisinaFeaturesV110)],
     ['29 PSU/Bio v11.5',  () => Boolean(window.RaisinaFeaturesV115)],
-    ['30 Studio v12.0',   () => Boolean(window.RaisinaFeaturesV120)]
+    ['30 Studio v12.0',   () => Boolean(window.RaisinaFeaturesV120)],
+    ['31 Capital v12.5',  () => Boolean(window.RaisinaFeaturesV125)],
+    ['32 IndoPac v13.0',  () => Boolean(window.RaisinaFeaturesV130)],
+    ['33 Water/6G v13.5', () => Boolean(window.RaisinaFeaturesV135)],
+    ['34 Space/H2 v14.0', () => Boolean(window.RaisinaFeaturesV140)],
+    ['35 Quantum v14.5',  () => Boolean(window.RaisinaFeaturesV145)],
+    ['36 Core v15.0',     () => Boolean(window.RaisinaCore)]
   ];
 
   let activeV120Tab = 'telemetry';
@@ -498,7 +504,7 @@
     scan(s);
 
     $('v120-audit-strip').innerHTML = `
-      <div class="metric-box"><span class="metric-label">MODULES ONLINE</span><span class="metric-val mono ${passed === 30 ? 'val-good' : 'val-warn'}">${passed} / 30</span><span class="metric-sub">Full Stack Verification</span></div>
+      <div class="metric-box"><span class="metric-label">MODULES ONLINE</span><span class="metric-val mono ${passed === results.length ? 'val-good' : 'val-warn'}">${passed} / ${results.length}</span><span class="metric-sub">Full Stack Verification</span></div>
       <div class="metric-box"><span class="metric-label">STATE MATH INTEGRITY</span><span class="metric-val mono ${badNums === 0 ? 'val-good' : 'val-danger'}">${badNums} NaN / Inf</span><span class="metric-sub">Recursive Deep Scan</span></div>
       <div class="metric-box"><span class="metric-label">543 SEATS CHECKSUM</span><span class="metric-val mono val-good">${window.RAISINA_CONSTITUENCIES_543 ? window.RAISINA_CONSTITUENCIES_543.length : 0} / 543</span><span class="metric-sub">Exact Constituency Match</span></div>
       <div class="metric-box"><span class="metric-label">ZERO-POPUP FLOW</span><span class="metric-val mono val-good">VERIFIED</span><span class="metric-sub">1x / 2x / 4x Blitz Ready</span></div>

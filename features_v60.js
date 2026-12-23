@@ -256,7 +256,7 @@
       : `"Tough reforms take patience: While near-term approval (${app.toFixed(1)}%) faces headwinds, sustained infrastructure spending and indigenous defence modernization lay the groundwork for long-term sovereignty."`;
 
     const criticOpEd = e.inflation > 5.8 || s.parliament.coalitionStability < 60
-      ? `"Warning bells cannot be ignored: Inflation at ${e.inflation.toFixed(1)}% and unemployment at ${e.economy.unemployment.toFixed(1)}% are testing voter patience. The PMO must prioritize price relief and federal consensus."`
+      ? `"Warning bells cannot be ignored: Inflation at ${e.inflation.toFixed(1)}% and unemployment at ${(e.unemployment ?? 0).toFixed(1)}% are testing voter patience. The PMO must prioritize price relief and federal consensus."`
       : `"Complacency is the real adversary: Even with calm headline metrics, sovereign debt (${e.debt.toFixed(1)}%) and geopolitical friction demand sharper fiscal consolidation before the next General Election."`;
 
     const secWire = `Northern LAC Tension: ${Math.round(s.defence.sectors.northern_border.tension)}% · Western Frontier: ${Math.round(s.defence.sectors.western_border.tension)}% · IOR Maritime Readiness: ${Math.round(s.defence.sectors.indian_ocean.readiness)}% · Indigenous Arms Share: ${Math.round(s.defence.indigenousRatio)}%.`;
