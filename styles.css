@@ -4842,3 +4842,26 @@ html[data-theme="daylight"] .v75-card {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   GRID, TRANSPORT & DPI v8.0 — POWER STACK, RAILWAYS, AVIATION & TOURS
+   ========================================================================== */
+.v80-dpi-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-left: 3px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.v80-dpi-card.mature {
+  border-color: rgba(16, 185, 129, 0.55);
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+html[data-theme="daylight"] .v80-dpi-card {
+  background: #ffffff;
+  color: #0f172a;
+}

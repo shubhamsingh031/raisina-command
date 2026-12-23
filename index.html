@@ -138,6 +138,7 @@
           <button id="btn-v65-metros" class="btn-secondary mono" title="8 Indian Megacities, Global Flashpoints & Executive Dossier (Press L)">🏙️ METROS</button>
           <button id="btn-v70-masterplan" class="btn-guide mono" title="Viksit Bharat 2047, Defence Exports, Strategic Corridors & Legacy Timeline (Press Y)">🎯 2047</button>
           <button id="btn-v75-reforms" class="btn-secondary mono" title="Constitutional Reforms, Census 2027, Income Tax Act 2025, Blue Economy & Clusters (Press K)">⚖️ REFORMS</button>
+          <button id="btn-v80-grid" class="btn-secondary mono" title="National Power Grid, Railways & Aviation, DPI 2.0 & PM Global Tour Planner (Press U)">⚡ GRID &amp; AI</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -2763,6 +2764,107 @@
     </div>
   </div>
   <script src="features_v70.js"></script>
+    <!-- 28. POWER GRID, RAILWAYS & AVIATION, DPI 2.0 & PM TOUR PLANNER MODAL (v8.0) -->
+  <div id="modal-v80" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v80-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v8.0 · NATIONAL GRID (GW) · RAIL &amp; AVIATION · DPI 2.0 · AIR INDIA ONE TOUR</span>
+          <h2 id="v80-title">National Power Grid, Transport Command, DPI 2.0 &amp; PM Global Tours</h2>
+        </div>
+        <button type="button" id="btn-close-v80" class="btn-icon" aria-label="Close Grid and AI Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v80-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v80-tab="grid">1. POWER GRID (GW)</button>
+          <button type="button" class="layer-btn" data-v80-tab="transport">2. RAILWAYS &amp; AVIATION</button>
+          <button type="button" class="layer-btn" data-v80-tab="dpi">3. DPI 2.0 &amp; SOVEREIGN AI</button>
+          <button type="button" class="layer-btn" data-v80-tab="tour">4. AIR INDIA ONE TOURS</button>
+        </div>
+
+        <!-- SUBVIEW 1: NATIONAL POWER GRID (GW) -->
+        <div id="v80-panel-grid" class="v25-subview">
+          <div id="v80-grid-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Installed Generation Capacity Mix (GW)</h3>
+                <span id="v80-grid-status" class="badge badge-emerald mono">RESERVE: HEALTHY</span>
+              </div>
+              <div id="v80-grid-bars" class="meter-group"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Commission New Grid Capacity</h3>
+                <span id="v80-tariff-badge" class="badge badge-blue mono">TARIFF: ₹6.40/kWh</span>
+              </div>
+              <p class="small-muted">
+                Peak power demand rises every quarter with GDP and spikes during April–June summers. Maintain positive Peak Margin to cut industrial power costs and prevent brownouts.
+              </p>
+              <div id="v80-grid-actions" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 2: INDIAN RAILWAYS & CIVIL AVIATION -->
+        <div id="v80-panel-transport" class="v25-subview hidden">
+          <div id="v80-trans-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Indian Railways Operations</h3>
+                <span id="v80-rail-ratio" class="badge badge-emerald mono">OP RATIO: 96.2%</span>
+              </div>
+              <div id="v80-rail-meters" class="meter-group"></div>
+              <div id="v80-rail-actions" class="action-card-list"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Civil Aviation &amp; Greenfield Hubs</h3>
+                <span id="v80-av-badge" class="badge badge-blue mono">162 AIRPORTS</span>
+              </div>
+              <div id="v80-av-meters" class="meter-group"></div>
+              <div id="v80-av-actions" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 3: DPI 2.0 & SOVEREIGN AI STACK -->
+        <div id="v80-panel-dpi" class="v25-subview hidden">
+          <div id="v80-dpi-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Upgrade India's 6 Digital Public Infrastructure &amp; Sovereign AI stacks. Reaching 80%+ average maturity unlocks passive monthly tax formalization (-Deficit) and GDP productivity gains.
+          </p>
+          <div id="v80-dpi-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: AIR INDIA ONE 3-STOP GLOBAL TOUR PLANNER -->
+        <div id="v80-panel-tour" class="v25-subview hidden">
+          <div id="v80-tour-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Select 3-Nation Overseas Itinerary</h3>
+                <span id="v80-tour-sel-count" class="badge badge-saffron mono">0 / 3 STOPS</span>
+              </div>
+              <div id="v80-tour-nations" class="clause-list"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Select Tour Doctrine &amp; Launch Circuit</h3>
+                <span id="v80-tour-state-badge" class="badge badge-blue mono">STANDBY</span>
+              </div>
+              <div id="v80-tour-doctrines" class="clause-list"></div>
+              <div class="divider"></div>
+              <div id="v80-tour-progress-box" class="guide-box"></div>
+              <button type="button" id="btn-launch-pm-tour" class="btn-primary">DISPATCH AIR INDIA ONE (3-MO TOUR · -10 PC)</button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v75.js"></script>
+  <script src="features_v80.js"></script>
 </body>
 </html>
