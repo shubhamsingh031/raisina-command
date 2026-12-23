@@ -145,6 +145,7 @@
           <button id="btn-v100-apex" class="btn-guide mono" title="Centenary Sovereign Apex v10.0: 26-Module Scorecard, Red Fort Address, 5-Year Plans & Biography Export (Press F)">👑 APEX</button>
           <button id="btn-v105-frontiers" class="btn-secondary mono" title="Frontier Command: Cyber Grid, Samudrayaan & Polar Bases, What-If Policy Lab & Save Profiler (Press D)">🛡️ FRONTIERS</button>
           <button id="btn-v110-sovereign" class="btn-secondary mono" title="Sovereign Credit Ratings, Coalition Allies, Strategic Stockpiles & Campaign Goals (Press S)">📈 SOVEREIGN</button>
+          <button id="btn-v115-psu" class="btn-secondary mono" title="Maharatna PSU Boardroom, NICDC Smart Cities, Bio-Shield & Save Vault (Press Z)">🏭 PSU &amp; BIO</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3344,6 +3345,84 @@
     </div>
   </div>
   <script src="features_v105.js"></script>
+    <!-- 35. MAHARATNA PSU BOARDROOM, NICDC SMART CITIES, BIO-SHIELD & VAULT MODAL (v11.5) -->
+  <div id="modal-v115" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v115-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v11.5 · MAHARATNA PSUS · NICDC SMART CITIES · BIO-SHIELD · A–Z COMMAND VAULT</span>
+          <h2 id="v115-title">Maharatna PSU Boardroom, Industrial Smart Cities, Bio-Shield &amp; Vault</h2>
+        </div>
+        <button type="button" id="btn-close-v115" class="btn-icon" aria-label="Close PSU and Bio-Shield Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v115-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v115-tab="psu">1. MAHARATNA PSUS (6)</button>
+          <button type="button" class="layer-btn" data-v115-tab="nicdc">2. NICDC SMART CITIES (6)</button>
+          <button type="button" class="layer-btn" data-v115-tab="bioshield">3. BIO-SHIELD &amp; PHARMA</button>
+          <button type="button" class="layer-btn" data-v115-tab="vault">4. SAVE VAULT &amp; A–Z KEYS</button>
+        </div>
+
+        <!-- SUBVIEW 1: MAHARATNA PSU BOARDROOM -->
+        <div id="v115-panel-psu" class="v25-subview">
+          <div id="v115-psu-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Steer India's 6 strategic crown-jewel PSUs. Switch each board between <strong>DIVIDEND</strong> (trims Fiscal Deficit every month), <strong>CAPEX</strong> (builds national GDP, Defence, Clean Grid, or Space capability), or execute a one-time <strong>10% MINORITY IPO</strong> for instant Forex &amp; Treasury cash.
+          </p>
+          <div id="v115-psu-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: 6 NICDC GREENFIELD SMART INDUSTRIAL CITIES -->
+        <div id="v115-panel-nicdc" class="v25-subview hidden">
+          <div id="v115-nicdc-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Expand plug-and-play manufacturing zones across 6 flagship NICDC Smart Industrial Cities. Pushing average occupancy &ge; 72% unlocks compounding monthly manufacturing job creation and Forex exports.
+          </p>
+          <div id="v115-nicdc-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: NATIONAL BIO-SHIELD & PANDEMIC READINESS -->
+        <div id="v115-panel-bioshield" class="v25-subview hidden">
+          <div id="v115-bio-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Keep Bio-Shield Readiness above Global Bio-Threat to block economic shocks completely and export vaccines globally.</span>
+            <button type="button" id="btn-v115-maitri" class="btn-primary">LAUNCH VACCINE MAITRI EXPORT (-4 PC)</button>
+          </div>
+          <div id="v115-bio-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: SOVEREIGN SAVE VAULT & COMPLETE A–Z HOTKEY MATRIX -->
+        <div id="v115-panel-vault" class="v25-subview hidden">
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>29-Module Campaign Save Vault</h3>
+                <span class="badge badge-emerald mono">PORTABLE JSON</span>
+              </div>
+              <p class="small-muted">
+                Download your complete 29-module Premiership state as a portable <code>.json</code> archive or restore a previously exported file anytime.
+              </p>
+              <div class="policy-actions-bar">
+                <button type="button" id="btn-v115-export-json" class="btn-primary">DOWNLOAD FULL SAVE (.JSON)</button>
+                <button type="button" id="btn-v115-import-btn" class="btn-secondary">RESTORE SAVE FILE (.JSON)</button>
+                <input type="file" id="v115-import-file" accept=".json" class="hidden" />
+              </div>
+              <div id="v115-vault-meta" class="guide-box" style="margin-top:8px;"></div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Complete A–Z Keyboard Command Reference</h3>
+                <span class="badge badge-saffron mono">ALL 29 MODULES</span>
+              </div>
+              <div id="v115-az-grid" class="v115-az-grid"></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v110.js"></script>
+  <script src="features_v115.js"></script>
 </body>
 </html>

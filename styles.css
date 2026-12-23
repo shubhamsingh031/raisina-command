@@ -5289,3 +5289,60 @@ html[data-theme="daylight"] .v110-goal-card {
 html[data-theme="daylight"] .v110-rating-pill {
   color: #92400e;
 }
+
+/* ==========================================================================
+   PSU BOARDROOM & BIO-SHIELD v11.5 — MAHARATNA, NICDC, BIO & A-Z VAULT
+   ========================================================================== */
+.v115-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-top: 3px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.v115-card.mode-capex {
+  border-top-color: var(--emerald);
+}
+.v115-card.mode-dividend {
+  border-top-color: var(--saffron);
+}
+.v115-card.mature {
+  border-color: rgba(16, 185, 129, 0.55);
+  border-top-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.v115-az-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 6px;
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.v115-az-chip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  background: rgba(11, 18, 30, 0.88);
+  border: 1px solid var(--border-subtle);
+  border-radius: 5px;
+  padding: 6px 8px;
+  font-size: 11px;
+  color: var(--text-primary);
+  text-align: left;
+}
+.v115-az-chip:hover {
+  border-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.12);
+}
+
+html[data-theme="daylight"] .v115-card,
+html[data-theme="daylight"] .v115-az-chip {
+  background: #ffffff;
+  color: #0f172a;
+}
