@@ -151,6 +151,7 @@
           <button id="btn-v125-capital" class="btn-secondary mono" title="Dalal Street Capital Markets, BNS Justice Reform, Cabinet Audit & 8x Guard (Press [)">🏦 CAPITAL</button>
           <button id="btn-v130-indopac" class="btn-secondary mono" title="Indo-Pacific Overseas Bases, Demographic Dividend (FLFPR/NEP), RBI Gold/CBDC Hedging & Dock Pinner (Press ;)">⚓ INDOPAC</button>
           <button id="btn-v135-water" class="btn-secondary mono" title="National Water Grid, Nuclear Triad & BMD Shield, 6G Spectrum & PMO Presets (Press =)">💧 WATER &amp; 6G</button>
+          <button id="btn-v140-orbital" class="btn-guide mono" title="Bharatiya Antariksh Station (BAS), Green Hydrogen, 7 Bullet Rail Corridors & Cross-Module Quick-Sweep (Press -)">🚀 SPACE &amp; H2</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3724,6 +3725,77 @@
     </div>
   </div>
   <script src="features_v130.js"></script>
+    <!-- 40. BAS SPACE STATION, GREEN HYDROGEN, 7 BULLET RAIL & QUICK-SWEEP MODAL (v14.0) -->
+  <div id="modal-v140" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v140-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v14.0 · 34 MODULES · BAS ORBITAL STATION · GREEN H2 · 7 BULLET RAIL · PMO QUICK-SWEEP</span>
+          <h2 id="v140-title">Bharatiya Antariksh Station, Green Hydrogen, Bullet Rail &amp; Quick-Sweep</h2>
+        </div>
+        <button type="button" id="btn-close-v140" class="btn-icon" aria-label="Close Space and Hydrogen Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v140-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v140-tab="bas">1. BAS SPACE STATION</button>
+          <button type="button" class="layer-btn" data-v140-tab="h2">2. GREEN HYDROGEN (4)</button>
+          <button type="button" class="layer-btn" data-v140-tab="hsr">3. BULLET RAIL (7)</button>
+          <button type="button" class="layer-btn" data-v140-tab="sweep">4. PMO QUICK-SWEEP</button>
+        </div>
+
+        <!-- SUBVIEW 1: BHARATIYA ANTARIKSH STATION (BAS) & DEEP-SPACE FLAGSHIPS -->
+        <div id="v140-panel-bas" class="v25-subview">
+          <div id="v140-bas-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>BAS 5-Module Orbital Assembly</h3>
+                <span id="v140-bas-badge" class="badge badge-saffron mono">1 / 5 MODULES</span>
+              </div>
+              <div id="v140-bas-modules" class="v140-mod-stack"></div>
+              <button type="button" id="btn-v140-launch-mod" class="btn-primary">LAUNCH NEXT BAS MODULE (+0.18% DEF · -5 PC)</button>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>ISRO Deep-Space Flagship Program</h3>
+                <span class="mono panel-meta">LVM3 / NGLV</span>
+              </div>
+              <div id="v140-missions-list" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 2: NATIONAL GREEN HYDROGEN & SAF HUBS -->
+        <div id="v140-panel-h2" class="v25-subview hidden">
+          <div id="v140-h2-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Build domestic electrolyzers and coastal green ammonia/SAF hubs. Scaling national output to <strong>5.0+ MMT/yr</strong> permanently shields India from imported oil CPI shocks and adds $1.2B Forex every month.
+          </p>
+          <div id="v140-h2-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: 7 HIGH-SPEED BULLET RAIL CORRIDORS (320 KM/H) -->
+        <div id="v140-panel-hsr" class="v25-subview hidden">
+          <div id="v140-hsr-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Designate one <strong>Priority Bullet Rail Corridor</strong> to receive accelerated monthly construction progress scaled by your Infrastructure Budget, or fast-track directly for permanent GDP &amp; Urban connectivity buffs.
+          </p>
+          <div id="v140-hsr-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: PMO CROSS-MODULE QUICK-SWEEP TRIAGE CONSOLE -->
+        <div id="v140-panel-sweep" class="v25-subview hidden">
+          <div id="v140-sweep-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Live cross-module bottleneck scanner auditing Economy, Coal, Cyber, Munitions, Fertilizer, Power Grid &amp; Coalition stability in one place.</span>
+            <button type="button" id="btn-v140-sweep-all" class="btn-primary">EXECUTE ALL SAFE FIXES ▶</button>
+          </div>
+          <div id="v140-sweep-list" class="action-card-list" style="max-height:390px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v135.js"></script>
+  <script src="features_v140.js"></script>
 </body>
 </html>
