@@ -134,6 +134,8 @@
           <button id="btn-theme-menu" class="btn-ghost mono" title="Switch War Room Theme & UI Scale">🎨 THEME</button>
           <button id="btn-v60-auto" class="btn-secondary mono" title="PMO Standing-Orders Autopilot Engine (Press P)">🤖 AUTOPILOT</button>
           <button id="btn-v60-news" class="btn-secondary mono" title="The Raisina Chronicle — Live National Broadsheet (Press N)">📰 PRESS</button>
+          <button id="btn-v65-inbox" class="btn-secondary mono" title="PM Decision Inbox — Silent Dispatches, Zero Popups (Press I)">📥 INBOX (0)</button>
+          <button id="btn-v65-metros" class="btn-secondary mono" title="8 Indian Megacities, Global Flashpoints & Executive Dossier (Press L)">🏙️ METROS</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -2570,6 +2572,68 @@
     </div>
   </div>
   <script src="polish_v55.js"></script>
+    <!-- 25. PM NON-BLOCKING INBOX, 8 MEGACITIES & GLOBAL MONITOR MODAL (v6.5) -->
+  <div id="modal-v65" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v65-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v6.5 · ZERO-POPUP INBOX · 8 MEGACITIES · GLOBAL FLASHPOINTS</span>
+          <h2 id="v65-title">PM's Decision Inbox, Megacity Command &amp; World Monitor</h2>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="btn-v65-dossier" class="btn-primary">EXPORT DOSSIER (.HTML)</button>
+          <button type="button" id="btn-close-v65" class="btn-icon" aria-label="Close">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v65-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v65-tab="inbox">1. PM DECISION INBOX</button>
+          <button type="button" class="layer-btn" data-v65-tab="metros">2. 8 MEGACITIES COMMAND</button>
+          <button type="button" class="layer-btn" data-v65-tab="world">3. GLOBAL FLASHPOINTS (6)</button>
+        </div>
+
+        <!-- SUBVIEW 1: NON-BLOCKING PM INBOX -->
+        <div id="v65-panel-inbox" class="v25-subview">
+          <div class="atlas-toolbar">
+            <span class="small-muted">Cabinet dispatches arrive silently here while you play—zero interruptions to 1x/2x/4x speed. Resolve them anytime for strategic rewards.</span>
+            <div class="header-actions">
+              <span id="v65-inbox-badge" class="badge badge-saffron mono">0 PENDING</span>
+              <button type="button" id="btn-v65-pull-brief" class="btn-secondary">REQUEST CABINET BRIEF</button>
+            </div>
+          </div>
+          <div id="v65-inbox-list" class="action-card-list" style="max-height:430px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+
+        <!-- SUBVIEW 2: 8 INDIAN MEGACITIES -->
+        <div id="v65-panel-metros" class="v25-subview hidden">
+          <div id="v65-metros-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-split">
+            <div id="v65-metros-grid" class="metros-grid"></div>
+            <aside class="atlas-detail-card" id="v65-metro-detail">
+              <div class="item-top-row">
+                <h3 id="md-name">Delhi NCR</h3>
+                <span id="md-aqi-badge" class="badge badge-saffron mono">AQI 185</span>
+              </div>
+              <span id="md-meta" class="small-muted">National Capital Region</span>
+              <div id="md-meters" class="meter-group"></div>
+              <p id="md-desc" class="brief-copy"></p>
+              <div id="md-actions" class="action-card-list"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 3: LIVE 6-THEATRE GLOBAL FLASHPOINT MONITOR -->
+        <div id="v65-panel-world" class="v25-subview hidden">
+          <div id="v65-world-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            External crises ripple directly into Indian Brent Crude prices, semiconductor supply, and Forex. Dispatch diplomatic or maritime countermeasures to insulate India.
+          </p>
+          <div id="v65-world-grid" class="two-col-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v60.js"></script>
+  <script src="features_v65.js"></script>
 </body>
 </html>

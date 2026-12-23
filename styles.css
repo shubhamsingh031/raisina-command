@@ -4634,3 +4634,85 @@ html[data-theme="daylight"] .auto-rule-card {
 @media (max-width: 900px) {
   .broadsheet-cols { grid-template-columns: 1fr; }
 }
+
+/* ==========================================================================
+   PM INBOX & MEGACITIES v6.5 — ZERO-POPUP DISPATCHES, METROS & WORLD WATCH
+   ========================================================================== */
+.metros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+  gap: 9px;
+}
+.metro-tile {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid var(--steel-blue);
+  border-radius: var(--radius-md);
+  padding: 10px 11px;
+  text-align: left;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.metro-tile:hover { border-color: var(--border-brass); background: rgba(20, 32, 52, 0.95); }
+.metro-tile.selected { border-color: var(--saffron); background: rgba(245, 158, 11, 0.12); }
+.metro-tile.aqi-bad { border-top-color: var(--crimson); }
+.metro-tile.aqi-mid { border-top-color: var(--saffron); }
+.metro-tile.aqi-ok  { border-top-color: var(--emerald); }
+
+.inbox-dispatch-card {
+  background: rgba(11, 18, 30, 0.94);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--saffron);
+  border-radius: var(--radius-md);
+  padding: 13px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.inbox-choices-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 7px;
+}
+.inbox-choice-btn {
+  background: rgba(18, 29, 46, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 8px 10px;
+  text-align: left;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.inbox-choice-btn:hover {
+  border-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.14);
+}
+.btn-inbox-alert {
+  border-color: rgba(245, 158, 11, 0.72) !important;
+  color: #fde68a !important;
+  background: rgba(245, 158, 11, 0.16) !important;
+}
+.world-flash-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--steel-blue);
+  border-radius: var(--radius-md);
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.world-flash-card.hot  { border-left-color: var(--crimson); background: rgba(239, 68, 68, 0.08); }
+.world-flash-card.warm { border-left-color: var(--saffron); }
+
+html[data-theme="daylight"] .metro-tile,
+html[data-theme="daylight"] .inbox-dispatch-card,
+html[data-theme="daylight"] .inbox-choice-btn,
+html[data-theme="daylight"] .world-flash-card {
+  background: #ffffff;
+  color: #0f172a;
+}
