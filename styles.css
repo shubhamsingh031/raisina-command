@@ -4716,3 +4716,102 @@ html[data-theme="daylight"] .world-flash-card {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   VIKSIT BHARAT 2047 SUITE v7.0 — LADDER, DEFENCE EXPORTS, CORRIDORS & TIMELINE
+   ========================================================================== */
+.tiers-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  max-height: 410px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.tier-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--steel-blue);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.tier-card.unlocked {
+  border-color: rgba(16, 185, 129, 0.5);
+  border-left-color: var(--emerald);
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.11), rgba(11, 18, 30, 0.92));
+}
+.tier-card.next-up {
+  border-color: rgba(245, 158, 11, 0.55);
+  border-left-color: var(--saffron);
+}
+.tier-req-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 9px;
+}
+.compare-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.compare-vals {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.timeline-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 310px;
+  overflow-y: auto;
+  padding-left: 14px;
+  border-left: 2px solid var(--border-brass);
+}
+.timeline-node {
+  position: relative;
+  background: rgba(11, 18, 30, 0.88);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8px 11px;
+  font-size: 12px;
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.timeline-node::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: 12px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--saffron);
+  border: 2px solid #0b111a;
+}
+
+html[data-theme="daylight"] .tier-card,
+html[data-theme="daylight"] .compare-card,
+html[data-theme="daylight"] .timeline-node {
+  background: #ffffff;
+  color: #0f172a;
+}

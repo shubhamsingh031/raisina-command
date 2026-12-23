@@ -136,6 +136,7 @@
           <button id="btn-v60-news" class="btn-secondary mono" title="The Raisina Chronicle — Live National Broadsheet (Press N)">📰 PRESS</button>
           <button id="btn-v65-inbox" class="btn-secondary mono" title="PM Decision Inbox — Silent Dispatches, Zero Popups (Press I)">📥 INBOX (0)</button>
           <button id="btn-v65-metros" class="btn-secondary mono" title="8 Indian Megacities, Global Flashpoints & Executive Dossier (Press L)">🏙️ METROS</button>
+          <button id="btn-v70-masterplan" class="btn-guide mono" title="Viksit Bharat 2047, Defence Exports, Strategic Corridors & Legacy Timeline (Press Y)">🎯 2047</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -2634,6 +2635,66 @@
     </div>
   </div>
   <script src="features_v60.js"></script>
+    <!-- 26. VIKSIT BHARAT 2047, DEFENCE EXPORTS, CORRIDORS & TIMELINE MODAL (v7.0) -->
+  <div id="modal-v70" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v70-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v7.0 · VIKSIT BHARAT 2047 · DEFENCE EXPORTS · CORRIDORS · LEGACY TIMELINE</span>
+          <h2 id="v70-title">Viksit Bharat 2047 Masterplan &amp; Sovereign Growth Command</h2>
+        </div>
+        <button type="button" id="btn-close-v70" class="btn-icon" aria-label="Close Viksit 2047 Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v70-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v70-tab="ladder">1. VIKSIT 2047 LADDER</button>
+          <button type="button" class="layer-btn" data-v70-tab="exports">2. DEFENCE EXPORTS (6)</button>
+          <button type="button" class="layer-btn" data-v70-tab="corridors">3. STRATEGIC CORRIDORS (6)</button>
+          <button type="button" class="layer-btn" data-v70-tab="timeline">4. DAY 1 VS TODAY &amp; TIMELINE</button>
+        </div>
+
+        <!-- SUBVIEW 1: 5-TIER VIKSIT BHARAT 2047 LADDER -->
+        <div id="v70-panel-ladder" class="v25-subview">
+          <div id="v70-ladder-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Advance India across 5 historic national development tiers. Reaching each tier automatically unlocks permanent macroeconomic, diplomatic, and political perks across all terms.
+          </p>
+          <div id="v70-tiers-list" class="tiers-stack"></div>
+        </div>
+
+        <!-- SUBVIEW 2: MAKE-IN-INDIA DEFENCE EXPORT MARKETPLACE -->
+        <div id="v70-panel-exports" class="v25-subview hidden">
+          <div id="v70-exports-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Pitch India's indigenous missiles, fighters, radars, and patrol vessels to partner nations. Higher Indigenous Ratio &amp; Global Influence unlock larger sovereign arms contracts.
+          </p>
+          <div id="v70-exports-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: 6 NATIONAL STRATEGIC & FREIGHT CORRIDORS -->
+        <div id="v70-panel-corridors" class="v25-subview hidden">
+          <div id="v70-corridors-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Upgrade India's 6 core economic and strategic connectivity corridors through Phases 1–3. Completed corridors permanently lower logistics inflation and lift real GDP growth.
+          </p>
+          <div id="v70-corridors-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: DAY 1 VS TODAY COMPARATOR & CHRONOLOGICAL TIMELINE -->
+        <div id="v70-panel-timeline" class="v25-subview hidden">
+          <div id="v70-compare-grid" class="compare-grid"></div>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Premiership Historical Era Timeline</h3>
+              <span id="v70-timeline-count" class="badge badge-blue mono">0 MILESTONES</span>
+            </div>
+            <div id="v70-timeline-feed" class="timeline-feed"></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v65.js"></script>
+  <script src="features_v70.js"></script>
 </body>
 </html>
