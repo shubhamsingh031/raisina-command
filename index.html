@@ -132,6 +132,8 @@
           <button id="btn-v45-hub" class="btn-secondary mono" title="Sovereign Ops Hub: ISRO Launch Control, PPP Tenders, Water/HDI, Supreme Court & Chanakya AI (Press X)">⚡ OPS HUB</button>
           <button id="btn-v50-global" class="btn-secondary mono" title="Global Summits, Supply Chains, Sovereign Wealth Fund, NDMA & Shadow Cabinet (Press V)">🌐 GLOBAL</button>
           <button id="btn-theme-menu" class="btn-ghost mono" title="Switch War Room Theme & UI Scale">🎨 THEME</button>
+          <button id="btn-v60-auto" class="btn-secondary mono" title="PMO Standing-Orders Autopilot Engine (Press P)">🤖 AUTOPILOT</button>
+          <button id="btn-v60-news" class="btn-secondary mono" title="The Raisina Chronicle — Live National Broadsheet (Press N)">📰 PRESS</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -2517,6 +2519,57 @@
     </div>
   </div>
   <script src="features_v50.js"></script>
+    <!-- 23. PMO STANDING-ORDERS AUTOPILOT MODAL (v6.0) -->
+  <div id="modal-v60-auto" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v60-auto-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">CABINET SECRETARIAT · AUTOMATED STANDING ORDERS (PRESS P)</span>
+          <h2 id="v60-auto-title">PMO Policy Autopilot &amp; Standing Directives</h2>
+        </div>
+        <div class="header-actions">
+          <span id="auto-active-chip" class="badge badge-emerald mono">0 / 8 ACTIVE</span>
+          <button type="button" id="btn-auto-enable-all" class="btn-secondary">ENABLE RECOMMENDED</button>
+          <button type="button" id="btn-close-v60-auto" class="btn-icon" aria-label="Close Autopilot">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p class="small-muted">
+          Standing Orders run automatically and silently at the end of every monthly tick—ideal for 2x and 4x Blitz speed. All executed orders are recorded in the Dispatch Log below.
+        </p>
+        <div id="v60-rules-grid" class="auto-rules-grid"></div>
+        <article class="panel">
+          <div class="panel-header">
+            <h3>Standing-Order Execution Log</h3>
+            <button type="button" id="btn-clear-auto-log" class="btn-ghost">CLEAR LOG</button>
+          </div>
+          <div id="v60-auto-log" class="scroll-list" style="max-height:150px;">
+            <div class="alert-item sev-good"><span class="item-body mono">Autopilot standing by. Toggle directives above to activate automated governance.</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <!-- 24. THE RAISINA CHRONICLE — DYNAMIC NATIONAL BROADSHEET MODAL (v6.0) -->
+  <div id="modal-v60-news" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v60-news-title">
+    <div class="modal-card modal-xl newspaper-modal">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">NEW DELHI EDITION · LIVE NATIONAL BROADSHEET (PRESS N)</span>
+          <h2 id="v60-news-title">THE RAISINA CHRONICLE</h2>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="btn-export-broadsheet" class="btn-secondary">EXPORT EDITION (.TXT)</button>
+          <button type="button" id="btn-close-v60-news" class="btn-icon" aria-label="Close Broadsheet">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div id="v60-broadsheet-body" class="broadsheet-page"></div>
+      </div>
+    </div>
+  </div>
   <script src="polish_v55.js"></script>
+  <script src="features_v60.js"></script>
 </body>
 </html>

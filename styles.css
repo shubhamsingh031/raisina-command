@@ -4503,3 +4503,134 @@ html[data-theme="daylight"] .nav-btn.active {
 html[data-theme="daylight"] .news-ticker {
   background: #1e293b;
 }
+
+/* ==========================================================================
+   AUTOPILOT & BROADSHEET v6.0 — STANDING ORDERS & NATIONAL NEWSPAPER
+   ========================================================================== */
+.auto-rules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 10px;
+}
+.auto-rule-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--text-muted);
+  border-radius: var(--radius-md);
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+.auto-rule-card.enabled {
+  border-color: rgba(16, 185, 129, 0.45);
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.07);
+}
+.auto-toggle-btn {
+  padding: 4px 9px;
+  border-radius: 99px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  background: rgba(148, 163, 184, 0.16);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+.auto-toggle-btn.on {
+  background: var(--emerald-soft);
+  color: #34d399;
+  border-color: rgba(16, 185, 129, 0.55);
+}
+
+/* Broadsheet Newspaper Styling */
+.broadsheet-page {
+  background: linear-gradient(180deg, rgba(16, 23, 36, 0.96), rgba(10, 15, 24, 0.98));
+  border: 1px solid var(--border-brass-strong);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.broadsheet-masthead {
+  text-align: center;
+  border-top: 2px double var(--brass-accent);
+  border-bottom: 2px double var(--brass-accent);
+  padding: 10px 6px;
+}
+.broadsheet-masthead h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  letter-spacing: 0.12em;
+  color: #f8f2e4;
+}
+.broadsheet-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 10.5px;
+  color: var(--brass-accent);
+  margin-top: 6px;
+}
+.broadsheet-lead {
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 12px;
+}
+.broadsheet-lead h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  line-height: 1.25;
+  color: #fef3c7;
+  margin-bottom: 6px;
+}
+.broadsheet-lead p {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+.broadsheet-cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.broadsheet-col {
+  background: rgba(8, 13, 22, 0.65);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.broadsheet-col h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  color: var(--brass-accent);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 5px;
+}
+.broadsheet-col p {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+html[data-theme="daylight"] .broadsheet-page {
+  background: #fdfbf7;
+  color: #111827;
+}
+html[data-theme="daylight"] .broadsheet-masthead h1,
+html[data-theme="daylight"] .broadsheet-lead h2 {
+  color: #0f172a;
+}
+html[data-theme="daylight"] .broadsheet-col,
+html[data-theme="daylight"] .auto-rule-card {
+  background: #ffffff;
+  color: #0f172a;
+}
+@media (max-width: 900px) {
+  .broadsheet-cols { grid-template-columns: 1fr; }
+}
