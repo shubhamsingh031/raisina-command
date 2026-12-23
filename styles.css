@@ -4963,3 +4963,92 @@ html[data-theme="daylight"] .v90-card {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   GRAND DOCTRINES & TRADE MATRIX v9.5 — DOCTRINES, TRADE, DRILLS & HONOURS
+   ========================================================================== */
+.v95-doctrine-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--steel-blue);
+  border-radius: var(--radius-md);
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+.v95-doctrine-card.active {
+  border-color: rgba(245, 158, 11, 0.65);
+  border-top-color: var(--saffron);
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.13), rgba(11, 18, 30, 0.94));
+}
+
+.v95-trade-row {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--brass-accent);
+  border-radius: var(--radius-md);
+  padding: 10px 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.v95-stance-group {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.v95-stance-btn {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 5px 8px;
+  border-radius: 5px;
+}
+.v95-stance-btn:hover {
+  border-color: var(--border-brass);
+  color: var(--text-primary);
+}
+.v95-stance-btn.active {
+  background: var(--saffron-soft);
+  border-color: var(--saffron);
+  color: #fef3c7;
+}
+
+.v95-drill-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--crimson);
+  border-radius: var(--radius-md);
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v95-drill-card.grade-high {
+  border-left-color: var(--emerald);
+}
+.v95-drill-card.grade-mid {
+  border-left-color: var(--saffron);
+}
+.v95-drill-grade {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 6px;
+  border: 1px solid var(--border-brass);
+}
+
+html[data-theme="daylight"] .v95-doctrine-card,
+html[data-theme="daylight"] .v95-trade-row,
+html[data-theme="daylight"] .v95-drill-card {
+  background: #ffffff;
+  color: #0f172a;
+}

@@ -141,6 +141,7 @@
           <button id="btn-v80-grid" class="btn-secondary mono" title="National Power Grid, Railways & Aviation, DPI 2.0 & PM Global Tour Planner (Press U)">⚡ GRID &amp; AI</button>
           <button id="btn-v85-rnd" class="btn-secondary mono" title="ANRF R&D, 35M Global Diaspora, Carbon Exchange (CCTS) & Master Directory (Press O)">🧬 R&amp;D &amp; CO2</button>
           <button id="btn-v90-cnp" class="btn-guide mono" title="Comprehensive National Power Radar, CAPF Security, Agri-Tech 2.0 & Soft Power (Press Q)">🏛️ CNP &amp; SEC</button>
+          <button id="btn-v95-doctrine" class="btn-secondary mono" title="Sovereign Grand Doctrines, $2T Trade Matrix, Tabletop Stress Drills & National Honours (Press J)">🧭 DOCTRINE</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3025,6 +3026,71 @@
     </div>
   </div>
   <script src="features_v85.js"></script>
+    <!-- 31. GRAND DOCTRINES, $2T TRADE MATRIX, STRESS DRILLS & NATIONAL HONOURS MODAL (v9.5) -->
+  <div id="modal-v95" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v95-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v9.5 · SOVEREIGN DOCTRINES · $2T TRADE MATRIX · TABLETOP DRILLS · STATE HONOURS</span>
+          <h2 id="v95-title">Grand Doctrines, Bilateral Trade Matrix, Crisis Drills &amp; National Honours</h2>
+        </div>
+        <button type="button" id="btn-close-v95" class="btn-icon" aria-label="Close Doctrine Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v95-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v95-tab="doctrines">1. GRAND DOCTRINES (3/9)</button>
+          <button type="button" class="layer-btn" data-v95-tab="trade">2. $2T TRADE MATRIX (8)</button>
+          <button type="button" class="layer-btn" data-v95-tab="drills">3. STRESS DRILLS (5)</button>
+          <button type="button" class="layer-btn" data-v95-tab="honours">4. NATIONAL HONOURS (6)</button>
+        </div>
+
+        <!-- SUBVIEW 1: PMO SOVEREIGN GRAND DOCTRINES -->
+        <div id="v95-panel-doctrines" class="v25-subview">
+          <div id="v95-doc-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Activate up to <strong>3 Grand Doctrines</strong> simultaneously to define your Premiership's monthly passive bonuses and strategic trade-offs. You can toggle doctrines anytime.
+          </p>
+          <div id="v95-doc-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: $2T EXPORT SPRINT & 8-BLOC BILATERAL TRADE MATRIX -->
+        <div id="v95-panel-trade" class="v25-subview hidden">
+          <div id="v95-trade-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Tune India's bilateral trade posture per partner: <strong>EXPORT PUSH</strong> lifts Forex &amp; exports (+slight deficit), <strong>BALANCED</strong> maintains baseline, and <strong>ANTI-DUMPING</strong> shields Indian factories &amp; cuts deficits (cools bilateral warmth).
+          </p>
+          <div id="v95-trade-list" class="action-card-list" style="max-height:400px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+
+        <!-- SUBVIEW 3: CABINET WAR-ROOM TABLETOP STRESS DRILLS -->
+        <div id="v95-panel-drills" class="v25-subview hidden">
+          <div id="v95-drills-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Execute zero-risk tabletop simulations audited against your live SPR, Forex, WWR, Cyber, Coal, and FCI buffers. Completing a drill scores your real survival grade (S–F) and grants a targeted readiness boost.
+          </p>
+          <div id="v95-drills-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: NATIONAL HONOURS & SOVEREIGN AWARDS REGISTRY -->
+        <div id="v95-panel-honours" class="v25-subview hidden">
+          <div id="v95-honours-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <div id="v95-honours-grid" class="action-card-list"></div>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Rashtrapati Bhavan Investiture Registry</h3>
+                <span id="v95-honours-count" class="badge badge-saffron mono">0 CONFERRED</span>
+              </div>
+              <div id="v95-honours-log" class="scroll-list" style="max-height:360px;">
+                <p class="small-muted">Confer state honours on the left to record recipients and inspire national morale.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v90.js"></script>
+  <script src="features_v95.js"></script>
 </body>
 </html>
