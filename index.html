@@ -139,6 +139,7 @@
           <button id="btn-v70-masterplan" class="btn-guide mono" title="Viksit Bharat 2047, Defence Exports, Strategic Corridors & Legacy Timeline (Press Y)">🎯 2047</button>
           <button id="btn-v75-reforms" class="btn-secondary mono" title="Constitutional Reforms, Census 2027, Income Tax Act 2025, Blue Economy & Clusters (Press K)">⚖️ REFORMS</button>
           <button id="btn-v80-grid" class="btn-secondary mono" title="National Power Grid, Railways & Aviation, DPI 2.0 & PM Global Tour Planner (Press U)">⚡ GRID &amp; AI</button>
+          <button id="btn-v85-rnd" class="btn-secondary mono" title="ANRF R&D, 35M Global Diaspora, Carbon Exchange (CCTS) & Master Directory (Press O)">🧬 R&amp;D &amp; CO2</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -2865,6 +2866,92 @@
     </div>
   </div>
   <script src="features_v75.js"></script>
+    <!-- 29. ANRF R&D, 35M DIASPORA, CARBON EXCHANGE & ALL-SYSTEMS DIRECTORY MODAL (v8.5) -->
+  <div id="modal-v85" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v85-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v8.5 · ANRF R&amp;D · 35M DIASPORA · CARBON EXCHANGE (CCTS) · MASTER DIRECTORY</span>
+          <h2 id="v85-title">Anusandhan R&amp;D, Global Diaspora, Carbon Market &amp; Master Launcher</h2>
+        </div>
+        <button type="button" id="btn-close-v85" class="btn-icon" aria-label="Close R&D and Carbon Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v85-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v85-tab="rnd">1. ANRF R&amp;D &amp; BRAIN GAIN</button>
+          <button type="button" class="layer-btn" data-v85-tab="diaspora">2. 35M DIASPORA HUBS (5)</button>
+          <button type="button" class="layer-btn" data-v85-tab="carbon">3. CARBON EXCHANGE (CCTS)</button>
+          <button type="button" class="layer-btn" data-v85-tab="directory">4. ALL-SYSTEMS LAUNCHER</button>
+        </div>
+
+        <!-- SUBVIEW 1: ANRF R&D & REVERSE BRAIN-GAIN -->
+        <div id="v85-panel-rnd" class="v25-subview">
+          <div id="v85-rnd-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>National Innovation &amp; Talent Pipeline</h3>
+                <span id="v85-braingain-badge" class="badge badge-saffron mono">BRAIN GAIN: 42%</span>
+              </div>
+              <div id="v85-rnd-meters" class="meter-group"></div>
+              <p class="small-muted">
+                Raising R&amp;D spend toward 2.0% of GDP and pushing Brain Gain above 65% unlocks permanent Reverse Brain-Drain dividends (+GDP, +Cyber, +Youth approval every month).
+              </p>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Anusandhan NRF &amp; University Directives</h3>
+                <span class="mono panel-meta">DEEP SCIENCE</span>
+              </div>
+              <div id="v85-rnd-actions" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 2: 35M GLOBAL DIASPORA HUBS -->
+        <div id="v85-panel-diaspora" class="v25-subview hidden">
+          <div id="v85-dia-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Engage India's 35M+ global diaspora across 5 strategic corridors. High diaspora clout strengthens bilateral diplomacy, expands NRI Forex remittances, and attracts sovereign bond inflows.
+          </p>
+          <div id="v85-dia-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: CARBON CREDIT TRADING SCHEME (CCTS) -->
+        <div id="v85-panel-carbon" class="v25-subview hidden">
+          <div id="v85-co2-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Net-Zero 2070 &amp; NDC Decarbonization Track</h3>
+                <span id="v85-ndc-badge" class="badge badge-blue mono">NDC TARGET: 45%</span>
+              </div>
+              <div id="v85-co2-meters" class="meter-group"></div>
+              <p class="small-muted">
+                Clean energy capacity and forest cover generate sovereign carbon credits every month. Auction banked credits to EU &amp; Japanese buyers for Forex and carbon-border relief.
+              </p>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>CCTS Market &amp; Green Sink Actions</h3>
+                <span id="v85-co2-price-badge" class="badge badge-emerald mono">₹1,450 / TONNE</span>
+              </div>
+              <div id="v85-co2-actions" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 4: ALL-SYSTEMS VISUAL LAUNCHER DIRECTORY -->
+        <div id="v85-panel-directory" class="v25-subview hidden">
+          <p class="small-muted">
+            Instant categorized command directory covering every ministry suite, wargame, analytics tool, and autopilot desk across all 23 modules.
+          </p>
+          <div id="v85-dir-grid" class="v85-dir-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v80.js"></script>
+  <script src="features_v85.js"></script>
 </body>
 </html>
