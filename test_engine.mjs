@@ -7,11 +7,11 @@ const MODULES = [
   'data/constituencies_543.js','content_v30.js','features_v35.js','features_v40.js',
   'features_v45.js','features_v50.js','polish_v55.js','features_v60.js','features_v65.js',
   'features_v70.js','features_v75.js','features_v80.js','features_v85.js','features_v90.js',
-  'features_v95.js'
+  'features_v95.js','features_v100.js'
 ];
 
 let failures = 0;
-console.log('=== RAISINA COMMAND v9.5 AUTOMATED VERIFICATION SUITE ===');
+console.log('=== RAISINA COMMAND v10.0 CENTENARY VERIFICATION SUITE ===');
 
 const html = fs.readFileSync('index.html', 'utf8');
 let checked = 0;
@@ -54,7 +54,7 @@ if (openBr === closeBr) console.log(`[OK] styles.css brace balance verified (${o
 else { console.error(`[FAIL] styles.css brace mismatch: ${openBr} '{' vs ${closeBr} '}'`); failures++; }
 
 if (failures === 0) {
-  console.log('\n[PASS] ALL VERIFICATION CHECKS PASSED — 0 ERRORS ACROSS 25 MODULES!');
+  console.log('\n[PASS] ALL VERIFICATION CHECKS PASSED — 0 ERRORS ACROSS 26 MODULES!');
 } else {
   console.error(`\n[FAIL] ${failures} issue(s) found.`);
   process.exit(1);

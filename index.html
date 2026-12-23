@@ -142,6 +142,7 @@
           <button id="btn-v85-rnd" class="btn-secondary mono" title="ANRF R&D, 35M Global Diaspora, Carbon Exchange (CCTS) & Master Directory (Press O)">🧬 R&amp;D &amp; CO2</button>
           <button id="btn-v90-cnp" class="btn-guide mono" title="Comprehensive National Power Radar, CAPF Security, Agri-Tech 2.0 & Soft Power (Press Q)">🏛️ CNP &amp; SEC</button>
           <button id="btn-v95-doctrine" class="btn-secondary mono" title="Sovereign Grand Doctrines, $2T Trade Matrix, Tabletop Stress Drills & National Honours (Press J)">🧭 DOCTRINE</button>
+          <button id="btn-v100-apex" class="btn-guide mono" title="Centenary Sovereign Apex v10.0: 26-Module Scorecard, Red Fort Address, 5-Year Plans & Biography Export (Press F)">👑 APEX</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3091,6 +3092,83 @@
     </div>
   </div>
   <script src="features_v90.js"></script>
+    <!-- 32. CENTENARY SOVEREIGN EDITION APEX MODAL (v10.0) -->
+  <div id="modal-v100" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v100-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v10.0 CENTENARY EDITION · 26 VERIFIED MODULES · PRESS F ANYTIME</span>
+          <h2 id="v100-title">Sovereign Apex Command, Red Fort Address &amp; 5-Year National Blueprints</h2>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="btn-v100-export-bio" class="btn-primary">EXPORT BIOGRAPHY (.MD)</button>
+          <button type="button" id="btn-close-v100" class="btn-icon" aria-label="Close Apex Command">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v100-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v100-tab="scorecard">1. 26-MODULE APEX SCORECARD</button>
+          <button type="button" class="layer-btn" data-v100-tab="redfort">2. RED FORT ADDRESS</button>
+          <button type="button" class="layer-btn" data-v100-tab="blueprints">3. 5-YEAR VISION BLUEPRINTS</button>
+          <button type="button" class="layer-btn" data-v100-tab="legacy">4. CENTENARY CHRONICLE</button>
+        </div>
+
+        <!-- SUBVIEW 1: UNIFIED 26-MODULE APEX SCORECARD -->
+        <div id="v100-panel-scorecard" class="v25-subview">
+          <div id="v100-hero-banner" class="v100-hero-banner"></div>
+          <div id="v100-pillars-grid" class="v100-pillars-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: RED FORT INDEPENDENCE DAY ADDRESS BUILDER -->
+        <div id="v100-panel-redfort" class="v25-subview hidden">
+          <div id="v100-rf-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Select 3 National Address Pillars</h3>
+                <span id="v100-rf-count" class="badge badge-saffron mono">3 / 3 SELECTED</span>
+              </div>
+              <div id="v100-rf-pillars" class="clause-list"></div>
+              <div class="divider"></div>
+              <h4>Select Oratorical Tone</h4>
+              <div id="v100-rf-tones" class="clause-list"></div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Live Draft — Ramparts of Red Fort</h3>
+                <span id="v100-rf-status" class="badge badge-emerald mono">READY TO DELIVER</span>
+              </div>
+              <div id="v100-rf-preview" class="v100-speech-box"></div>
+              <button type="button" id="btn-deliver-redfort" class="btn-primary">DELIVER RED FORT ADDRESS (12-MO MANDATE)</button>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 3: NITI AAYOG 5-YEAR NATIONAL VISION BLUEPRINTS -->
+        <div id="v100-panel-blueprints" class="v25-subview hidden">
+          <div id="v100-bp-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Select an active <strong>5-Year National Vision Blueprint</strong>. Each blueprint tracks 3 live structural targets across your simulation and silently awards permanent Golden-Era buffs the moment all targets are achieved.
+          </p>
+          <div id="v100-bp-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: CENTENARY CHRONICLE & BIOGRAPHY PREVIEW -->
+        <div id="v100-panel-legacy" class="v25-subview hidden">
+          <div id="v100-leg-strip" class="realism-kpi-grid"></div>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Premiership Historical Biography Preview</h3>
+              <button type="button" id="btn-v100-copy-bio" class="btn-secondary">COPY SUMMARY</button>
+            </div>
+            <pre id="v100-bio-preview" class="v100-bio-pre mono"></pre>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v95.js"></script>
+  <script src="features_v100.js"></script>
 </body>
 </html>

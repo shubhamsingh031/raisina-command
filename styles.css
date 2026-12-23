@@ -5052,3 +5052,127 @@ html[data-theme="daylight"] .v95-drill-card {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   CENTENARY SOVEREIGN APEX v10.0 — 26-MODULE SCORECARD, RED FORT & BLUEPRINTS
+   ========================================================================== */
+.v100-hero-banner {
+  background: linear-gradient(125deg, rgba(245, 158, 11, 0.16), rgba(16, 26, 44, 0.94) 55%, rgba(16, 185, 129, 0.14));
+  border: 1px solid var(--border-brass-strong);
+  border-radius: var(--radius-md);
+  padding: 15px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.v100-hero-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  color: #fef3c7;
+  margin-top: 2px;
+}
+.v100-legacy-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+.v100-legacy-num {
+  font-size: 28px;
+  font-weight: 800;
+  color: #34d399;
+  line-height: 1;
+}
+
+.v100-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 9px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.v100-pillar-tile {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--steel-blue);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  text-align: left;
+  color: var(--text-primary);
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+.v100-pillar-tile:hover {
+  border-color: var(--saffron);
+  transform: translateY(-1px);
+}
+.v100-pillar-tile.st-good { border-left-color: var(--emerald); }
+.v100-pillar-tile.st-warn { border-left-color: var(--saffron); }
+.v100-pillar-tile.st-bad  { border-left-color: var(--crimson); }
+
+.v100-speech-box {
+  background: rgba(8, 13, 22, 0.88);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--saffron);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #f3ede0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.v100-bp-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--steel-blue);
+  border-radius: var(--radius-md);
+  padding: 13px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v100-bp-card.active {
+  border-color: rgba(245, 158, 11, 0.65);
+  border-top-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.08);
+}
+.v100-bp-card.completed {
+  border-color: rgba(16, 185, 129, 0.6);
+  border-top-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.09);
+}
+
+.v100-bio-pre {
+  background: rgba(6, 10, 18, 0.9);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: #cbd5e1;
+  white-space: pre-wrap;
+  max-height: 330px;
+  overflow-y: auto;
+}
+
+html[data-theme="daylight"] .v100-hero-banner,
+html[data-theme="daylight"] .v100-pillar-tile,
+html[data-theme="daylight"] .v100-speech-box,
+html[data-theme="daylight"] .v100-bp-card,
+html[data-theme="daylight"] .v100-bio-pre {
+  background: #ffffff;
+  color: #0f172a;
+}
+html[data-theme="daylight"] .v100-hero-title {
+  color: #78350f;
+}
