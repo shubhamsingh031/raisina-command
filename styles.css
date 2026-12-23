@@ -5217,3 +5217,75 @@ html[data-theme="daylight"] .v105-slice-row {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   SOVEREIGN RATINGS & COALITION v11.0 — CREDIT DESK, ALLIES & STOCKPILES
+   ========================================================================== */
+.v110-agency-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.v110-agency-card.grade-a {
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+.v110-rating-pill {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border-brass-strong);
+  background: rgba(245, 158, 11, 0.14);
+  color: #fde68a;
+}
+.v110-ally-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--steel-blue);
+  border-radius: var(--radius-md);
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.v110-ally-card.loyal {
+  border-top-color: var(--emerald);
+  border-color: rgba(16, 185, 129, 0.45);
+}
+.v110-ally-card.restless {
+  border-top-color: var(--crimson);
+  border-color: rgba(239, 68, 68, 0.5);
+  background: rgba(239, 68, 68, 0.07);
+}
+.v110-goal-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--saffron);
+  border-radius: var(--radius-md);
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.v110-goal-card.achieved {
+  border-left-color: var(--emerald);
+  border-color: rgba(16, 185, 129, 0.55);
+  background: rgba(16, 185, 129, 0.09);
+}
+
+html[data-theme="daylight"] .v110-agency-card,
+html[data-theme="daylight"] .v110-ally-card,
+html[data-theme="daylight"] .v110-goal-card {
+  background: #ffffff;
+  color: #0f172a;
+}
+html[data-theme="daylight"] .v110-rating-pill {
+  color: #92400e;
+}

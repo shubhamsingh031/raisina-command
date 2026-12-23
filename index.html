@@ -144,6 +144,7 @@
           <button id="btn-v95-doctrine" class="btn-secondary mono" title="Sovereign Grand Doctrines, $2T Trade Matrix, Tabletop Stress Drills & National Honours (Press J)">🧭 DOCTRINE</button>
           <button id="btn-v100-apex" class="btn-guide mono" title="Centenary Sovereign Apex v10.0: 26-Module Scorecard, Red Fort Address, 5-Year Plans & Biography Export (Press F)">👑 APEX</button>
           <button id="btn-v105-frontiers" class="btn-secondary mono" title="Frontier Command: Cyber Grid, Samudrayaan & Polar Bases, What-If Policy Lab & Save Profiler (Press D)">🛡️ FRONTIERS</button>
+          <button id="btn-v110-sovereign" class="btn-secondary mono" title="Sovereign Credit Ratings, Coalition Allies, Strategic Stockpiles & Campaign Goals (Press S)">📈 SOVEREIGN</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3271,6 +3272,78 @@
     </div>
   </div>
   <script src="features_v100.js"></script>
+    <!-- 34. SOVEREIGN CREDIT RATINGS, COALITION ALLIES, STOCKPILES & GOALS MODAL (v11.0) -->
+  <div id="modal-v110" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v110-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v11.0 · SOVEREIGN RATINGS · COALITION FLOOR · STRATEGIC STOCKPILES · CAMPAIGN GOALS</span>
+          <h2 id="v110-title">Sovereign Credit Desk, NDA Coalition Management &amp; Critical Stockpiles</h2>
+        </div>
+        <button type="button" id="btn-close-v110" class="btn-icon" aria-label="Close Sovereign Desk">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v110-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v110-tab="ratings">1. CREDIT RATINGS (3)</button>
+          <button type="button" class="layer-btn" data-v110-tab="allies">2. COALITION ALLIES (6)</button>
+          <button type="button" class="layer-btn" data-v110-tab="stockpiles">3. STRATEGIC STOCKPILES</button>
+          <button type="button" class="layer-btn" data-v110-tab="goals">4. SOVEREIGN GOALS (6)</button>
+        </div>
+
+        <!-- SUBVIEW 1: GLOBAL SOVEREIGN CREDIT RATINGS -->
+        <div id="v110-panel-ratings" class="v25-subview">
+          <div id="v110-ratings-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Global Sovereign Rating Committee Verdicts</h3>
+                <span id="v110-outlook-badge" class="badge badge-emerald mono">OUTLOOK: POSITIVE</span>
+              </div>
+              <div id="v110-agencies-list" class="action-card-list"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>North Block Rating Upgrade Directives</h3>
+                <span class="mono panel-meta">BOND MARKET</span>
+              </div>
+              <p class="small-muted">
+                Reaching an average rating of <strong>A- or higher</strong> permanently triggers passive global bond-index inflows (+$1.6B Forex/mo), trims sovereign borrowing yields, and cuts fiscal interest drag.
+              </p>
+              <div id="v110-rating-actions" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 2: NDA COALITION ALLIES (6 REGIONAL PARTNERS) -->
+        <div id="v110-panel-allies" class="v25-subview hidden">
+          <div id="v110-allies-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Manage 6 regional alliance partners holding key Lok Sabha seats. Loyal allies (&ge; 75%) generate extra monthly Political Capital; unhappy allies (&lt; 35%) erode Coalition Stability.
+          </p>
+          <div id="v110-allies-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: CRITICAL STRATEGIC STOCKPILES & PORT LOGISTICS -->
+        <div id="v110-panel-stockpiles" class="v25-subview hidden">
+          <div id="v110-stock-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Monitor physical national reserves for chips, rare earths, and fertilizers alongside major container port turnaround hours. Keep port turnaround &le; 18 hrs and wafers &ge; 40K/mo for compounding export gains.
+          </p>
+          <div id="v110-stock-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: SOVEREIGN CAMPAIGN GOALS & RECORDS -->
+        <div id="v110-panel-goals" class="v25-subview hidden">
+          <div id="v110-goals-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Complete all 6 historic Sovereign Campaign Goals to cement India's multi-term ascent. Each milestone unlocks silently the moment its threshold is achieved.
+          </p>
+          <div id="v110-goals-grid" class="tenders-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v105.js"></script>
+  <script src="features_v110.js"></script>
 </body>
 </html>

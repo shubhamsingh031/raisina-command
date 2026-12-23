@@ -75,7 +75,7 @@
       g.threat = clamp(g.threat + drift, 8, 96);
       if (g.threat >= 82) {
         g.threat = 48;
-        s.home.cyber = clamp(g.home.cyber - 2.5, 15, 100);
+        s.home.cyber = clamp(s.home.cyber - 2.5, 15, 100);
         s.home.stability = clamp(s.home.stability - 1.5, 10, 100);
         B.addTicker(s, `CERT-IN ALERT: Foreign APT probed ${g.name} — harden grid in Frontiers (D)!`);
       }

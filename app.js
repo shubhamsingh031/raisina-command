@@ -1085,6 +1085,7 @@
     if (window.RaisinaFeaturesV95) window.RaisinaFeaturesV95.onPassiveTick();
     if (window.RaisinaFeaturesV100) window.RaisinaFeaturesV100.onPassiveTick();
     if (window.RaisinaFeaturesV105) window.RaisinaFeaturesV105.onPassiveTick();
+    if (window.RaisinaFeaturesV110) window.RaisinaFeaturesV110.onPassiveTick();
     let handledSpecial = window.RaisinaExpansion && window.RaisinaExpansion.onTick();
     if (!handledSpecial && window.RaisinaExpansionV13) handledSpecial = window.RaisinaExpansionV13.onEventTick();
     if (!handledSpecial && window.RaisinaContentV25) handledSpecial = window.RaisinaContentV25.onEventTick();
@@ -1783,6 +1784,7 @@
     if (window.RaisinaFeaturesV95) window.RaisinaFeaturesV95.onRender();
     if (window.RaisinaFeaturesV100) window.RaisinaFeaturesV100.onRender();
     if (window.RaisinaFeaturesV105) window.RaisinaFeaturesV105.onRender();
+    if (window.RaisinaFeaturesV110) window.RaisinaFeaturesV110.onRender();
     if (window.RaisinaEngineV20) window.RaisinaEngineV20.onRender();
   }
 
@@ -2527,6 +2529,7 @@
     if (window.RaisinaFeaturesV95) window.RaisinaFeaturesV95.onInit();
     if (window.RaisinaFeaturesV100) window.RaisinaFeaturesV100.onInit();
     if (window.RaisinaFeaturesV105) window.RaisinaFeaturesV105.onInit();
+    if (window.RaisinaFeaturesV110) window.RaisinaFeaturesV110.onInit();
     const hasAuto = Boolean(localStorage.getItem(STORAGE_PREFIX + 'auto'));
     if (hasAuto && loadFromSlot('auto')) {
       showToast('Restored your latest South Block Auto-Save.', 'info');
