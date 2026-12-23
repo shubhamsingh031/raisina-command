@@ -146,6 +146,7 @@
           <button id="btn-v105-frontiers" class="btn-secondary mono" title="Frontier Command: Cyber Grid, Samudrayaan & Polar Bases, What-If Policy Lab & Save Profiler (Press D)">🛡️ FRONTIERS</button>
           <button id="btn-v110-sovereign" class="btn-secondary mono" title="Sovereign Credit Ratings, Coalition Allies, Strategic Stockpiles & Campaign Goals (Press S)">📈 SOVEREIGN</button>
           <button id="btn-v115-psu" class="btn-secondary mono" title="Maharatna PSU Boardroom, NICDC Smart Cities, Bio-Shield & Save Vault (Press Z)">🏭 PSU &amp; BIO</button>
+          <button id="btn-v120-studio" class="btn-guide mono" title="v12.0 30-Module Studio: Macro Telemetry Charts + CSV, Election Manifesto, Contingency Reserve & Live Audit (Press ])">📡 v12 STUDIO</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3423,6 +3424,79 @@
     </div>
   </div>
   <script src="features_v110.js"></script>
+    <!-- 36. 30-MODULE TELEMETRY STUDIO, MANIFESTO, CONTINGENCY & LIVE AUDIT MODAL (v12.0) -->
+  <div id="modal-v120" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v120-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v12.0 · 30-MODULE LANDMARK · TELEMETRY CSV · MANIFESTO · CONTINGENCY · SELF-AUDIT</span>
+          <h2 id="v120-title">Macro Telemetry Studio, Election Manifesto &amp; 30-Module System Audit</h2>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="btn-v120-csv" class="btn-primary">EXPORT TELEMETRY (.CSV)</button>
+          <button type="button" id="btn-close-v120" class="btn-icon" aria-label="Close v12 Studio">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v120-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v120-tab="telemetry">1. MACRO TELEMETRY STUDIO</button>
+          <button type="button" class="layer-btn" data-v120-tab="manifesto">2. ELECTION MANIFESTO (4/8)</button>
+          <button type="button" class="layer-btn" data-v120-tab="contingency">3. CONTINGENCY &amp; PROTOCOLS</button>
+          <button type="button" class="layer-btn" data-v120-tab="audit">4. 30-MODULE LIVE AUDIT</button>
+        </div>
+
+        <!-- SUBVIEW 1: MULTI-SERIES MACRO TELEMETRY STUDIO -->
+        <div id="v120-panel-telemetry" class="v25-subview">
+          <div id="v120-tel-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <div class="chronicle-filters" id="v120-metric-picks">
+              <button type="button" class="layer-btn active" data-v120-metric="macro">GDP / CPI / DEFICIT</button>
+              <button type="button" class="layer-btn" data-v120-metric="external">GDP ($T) &amp; FOREX ($B)</button>
+              <button type="button" class="layer-btn" data-v120-metric="power">APPROVAL / SEC / INFLUENCE</button>
+              <button type="button" class="layer-btn" data-v120-metric="seats">LOK SABHA SEATS</button>
+            </div>
+            <div class="chronicle-filters" id="v120-range-picks">
+              <button type="button" class="layer-btn" data-v120-range="12">12M</button>
+              <button type="button" class="layer-btn" data-v120-range="36">36M</button>
+              <button type="button" class="layer-btn active" data-v120-range="all">FULL CAREER</button>
+            </div>
+          </div>
+          <div id="v120-chart-canvas" class="v120-chart-box"></div>
+          <div id="v120-chart-legend" class="v120-legend-row mono"></div>
+        </div>
+
+        <!-- SUBVIEW 2: PM ELECTION MANIFESTO & PROMISE TRACKER -->
+        <div id="v120-panel-manifesto" class="v25-subview hidden">
+          <div id="v120-man-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Select up to <strong>4 Sovereign Manifesto Planks</strong> for your term. Each plank tracks live national performance and silently triggers permanent electoral swing, approval, and Political Capital rewards once fulfilled.
+          </p>
+          <div id="v120-man-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: CONTINGENCY RESERVE & CONSTITUTIONAL PROTOCOLS -->
+        <div id="v120-panel-contingency" class="v25-subview hidden">
+          <div id="v120-cont-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Build the Consolidated Fund Contingency Reserve during calm years and deploy Constitutional Crisis Protocols during severe shocks.</span>
+            <button type="button" id="btn-v120-fund-cont" class="btn-secondary">TOP UP CONTINGENCY (+₹0.75L Cr / +0.18% DEF)</button>
+          </div>
+          <div id="v120-prot-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: 30-MODULE LIVE INTEGRITY SELF-AUDIT -->
+        <div id="v120-panel-audit" class="v25-subview hidden">
+          <div id="v120-audit-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Real-time browser diagnostic checking all 30 simulation hooks, state integrity, NaN safety, and zero-popup status.</span>
+            <button type="button" id="btn-v120-run-audit" class="btn-primary">RUN LIVE 30-MODULE AUDIT ▶</button>
+          </div>
+          <div id="v120-audit-grid" class="v120-audit-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v115.js"></script>
+  <script src="features_v120.js"></script>
 </body>
 </html>

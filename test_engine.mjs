@@ -7,14 +7,17 @@ const MODULES = [
   'data/constituencies_543.js','content_v30.js','features_v35.js','features_v40.js',
   'features_v45.js','features_v50.js','polish_v55.js','features_v60.js','features_v65.js',
   'features_v70.js','features_v75.js','features_v80.js','features_v85.js','features_v90.js',
-  'features_v95.js','features_v100.js','features_v105.js','features_v110.js','features_v115.js'
+  'features_v95.js','features_v100.js','features_v105.js','features_v110.js','features_v115.js',
+  'features_v120.js'
 ];
 
 let failures = 0;
-console.log('=== RAISINA COMMAND v11.5 AUTOMATED VERIFICATION SUITE ===');
+console.log('=== RAISINA COMMAND v12.0 — 30-MODULE AUTOMATED VERIFICATION SUITE ===');
 
 const html = fs.readFileSync('index.html', 'utf8');
+const appJs = fs.readFileSync('app.js', 'utf8');
 let checked = 0;
+
 for (const mod of MODULES) {
   if (!fs.existsSync(mod)) {
     console.log(`[SKIP] ${mod} not present`);
@@ -28,12 +31,21 @@ for (const mod of MODULES) {
     } else {
       checked++;
     }
+    // Verify exported window.Raisina* namespace is wired into app.js
+    if (mod !== 'app.js' && !mod.startsWith('data/')) {
+      const raw = fs.readFileSync(mod, 'utf8');
+      const m = raw.match(/window\.(Raisina[A-Za-z0-9_]+)\s*=/);
+      if (m && !appJs.includes(m[1])) {
+        console.error(`[FAIL] ${mod} defines window.${m[1]} but app.js does NOT hook it!`);
+        failures++;
+      }
+    }
   } catch (err) {
     console.error(`[FAIL] Syntax error in ${mod}:\n${err.stderr?.toString() || err.message}`);
     failures++;
   }
 }
-console.log(`[OK] Verified syntax & HTML wiring for ${checked} JS modules.`);
+console.log(`[OK] Verified syntax, HTML wiring & app.js hooks for ${checked} JS modules.`);
 
 if (fs.existsSync('data/constituencies_543.js')) {
   const raw = fs.readFileSync('data/constituencies_543.js', 'utf8');
@@ -44,7 +56,6 @@ if (fs.existsSync('data/constituencies_543.js')) {
   else { console.error(`[FAIL] Expected 543 constituencies, got ${count}`); failures++; }
 }
 
-const appJs = fs.readFileSync('app.js', 'utf8');
 if (appJs.includes('NO_POPUPS_PATCH')) console.log('[OK] Zero-Popup Monthly Flow verified active.');
 
 const css = fs.readFileSync('styles.css', 'utf8');
@@ -54,7 +65,7 @@ if (openBr === closeBr) console.log(`[OK] styles.css brace balance verified (${o
 else { console.error(`[FAIL] styles.css brace mismatch: ${openBr} '{' vs ${closeBr} '}'`); failures++; }
 
 if (failures === 0) {
-  console.log('\n[PASS] ALL VERIFICATION CHECKS PASSED — 0 ERRORS ACROSS 29 MODULES!');
+  console.log('\n[PASS] ALL VERIFICATION CHECKS PASSED — 0 ERRORS ACROSS 30 MODULES!');
 } else {
   console.error(`\n[FAIL] ${failures} issue(s) found.`);
   process.exit(1);
