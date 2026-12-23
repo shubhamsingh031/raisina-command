@@ -5662,3 +5662,42 @@ html[data-theme="daylight"] .v140-sweep-row {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   QUANTUM, 16TH FC & MUTATORS v14.5 — DEEP TECH, DEVOLUTION & CHALLENGES
+   ========================================================================== */
+.v145-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v145-card.apex {
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+.v145-mutator-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--text-muted);
+  border-radius: var(--radius-md);
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+.v145-mutator-card.active {
+  border-color: rgba(239, 68, 68, 0.55);
+  border-left-color: var(--crimson);
+  background: rgba(239, 68, 68, 0.09);
+}
+html[data-theme="daylight"] .v145-card,
+html[data-theme="daylight"] .v145-mutator-card {
+  background: #ffffff;
+  color: #0f172a;
+}
