@@ -5176,3 +5176,44 @@ html[data-theme="daylight"] .v100-bio-pre {
 html[data-theme="daylight"] .v100-hero-title {
   color: #78350f;
 }
+
+/* ==========================================================================
+   FRONTIER COMMAND & PROFILER v10.5 — CYBER GRID, POLAR, WHAT-IF & SLICES
+   ========================================================================== */
+.v105-grid-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v105-grid-card.hardened {
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+.v105-grid-card.alert {
+  border-left-color: var(--crimson);
+  background: rgba(239, 68, 68, 0.08);
+}
+.v105-whatif-out {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 9px;
+}
+.v105-slice-row {
+  background: rgba(11, 18, 30, 0.9);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+html[data-theme="daylight"] .v105-grid-card,
+html[data-theme="daylight"] .v105-slice-row {
+  background: #ffffff;
+  color: #0f172a;
+}

@@ -143,6 +143,7 @@
           <button id="btn-v90-cnp" class="btn-guide mono" title="Comprehensive National Power Radar, CAPF Security, Agri-Tech 2.0 & Soft Power (Press Q)">🏛️ CNP &amp; SEC</button>
           <button id="btn-v95-doctrine" class="btn-secondary mono" title="Sovereign Grand Doctrines, $2T Trade Matrix, Tabletop Stress Drills & National Honours (Press J)">🧭 DOCTRINE</button>
           <button id="btn-v100-apex" class="btn-guide mono" title="Centenary Sovereign Apex v10.0: 26-Module Scorecard, Red Fort Address, 5-Year Plans & Biography Export (Press F)">👑 APEX</button>
+          <button id="btn-v105-frontiers" class="btn-secondary mono" title="Frontier Command: Cyber Grid, Samudrayaan & Polar Bases, What-If Policy Lab & Save Profiler (Press D)">🛡️ FRONTIERS</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3169,6 +3170,107 @@
     </div>
   </div>
   <script src="features_v95.js"></script>
+    <!-- 33. FRONTIER COMMAND: CYBER, DEEP-OCEAN/POLAR, WHAT-IF LAB & PROFILER MODAL (v10.5) -->
+  <div id="modal-v105" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v105-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v10.5 · CYBER WARFARE · SAMUDRAYAAN &amp; POLAR · WHAT-IF LAB · ENGINE PROFILER</span>
+          <h2 id="v105-title">Sovereign Frontier Command, Policy Impact Sandbox &amp; Telemetry Profiler</h2>
+        </div>
+        <button type="button" id="btn-close-v105" class="btn-icon" aria-label="Close Frontier Command">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v105-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v105-tab="cyber">1. CYBER-WARFARE GRID (4)</button>
+          <button type="button" class="layer-btn" data-v105-tab="polar">2. DEEP-OCEAN &amp; POLAR (4)</button>
+          <button type="button" class="layer-btn" data-v105-tab="whatif">3. WHAT-IF POLICY LAB</button>
+          <button type="button" class="layer-btn" data-v105-tab="profiler">4. 27-MODULE PROFILER</button>
+        </div>
+
+        <!-- SUBVIEW 1: NATIONAL CYBER-WARFARE & CRITICAL INFRA SHIELD -->
+        <div id="v105-panel-cyber" class="v25-subview">
+          <div id="v105-cyber-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Defend India's 4 sovereign digital backbones from hostile APT probes. Keeping average hardening &ge; 82% generates passive monthly Cyber Shield and Intel Points while suppressing sabotage risk.
+          </p>
+          <div id="v105-cyber-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: SAMUDRAYAAN DEEP-OCEAN & POLAR STRATEGIC BASES -->
+        <div id="v105-panel-polar" class="v25-subview hidden">
+          <div id="v105-polar-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Expand India's strategic reach across the 6,000m seabed of the Indian Ocean, East Antarctica, the Svalbard Arctic, and Andaman acoustic listening lines for permanent mineral, climate, and naval buffs.
+          </p>
+          <div id="v105-polar-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: INTERACTIVE WHAT-IF MACRO POLICY IMPACT LAB -->
+        <div id="v105-panel-whatif" class="v25-subview hidden">
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Hypothetical Policy &amp; Shock Sliders</h3>
+                <button type="button" id="btn-v105-wi-reset" class="btn-ghost">SYNC TO LIVE</button>
+              </div>
+              <div class="slider-row">
+                <div class="slider-head"><label for="wi-infra">Infrastructure Budget Share</label><span id="wi-infra-val" class="mono">24%</span></div>
+                <input type="range" id="wi-infra" min="10" max="40" step="1" value="24" />
+              </div>
+              <div class="slider-row">
+                <div class="slider-head"><label for="wi-def">Defence Budget Share</label><span id="wi-def-val" class="mono">18%</span></div>
+                <input type="range" id="wi-def" min="10" max="35" step="1" value="18" />
+              </div>
+              <div class="slider-row">
+                <div class="slider-head"><label for="wi-ctax">Corporate Tax Rate</label><span id="wi-ctax-val" class="mono">22%</span></div>
+                <input type="range" id="wi-ctax" min="14" max="32" step="1" value="22" />
+              </div>
+              <div class="slider-row">
+                <div class="slider-head"><label for="wi-gst">Effective GST Rate</label><span id="wi-gst-val" class="mono">16%</span></div>
+                <input type="range" id="wi-gst" min="10" max="24" step="1" value="16" />
+              </div>
+              <div class="slider-row">
+                <div class="slider-head"><label for="wi-rbi">RBI Repo Rate</label><span id="wi-rbi-val" class="mono">6.25%</span></div>
+                <input type="range" id="wi-rbi" min="4.0" max="9.0" step="0.25" value="6.25" />
+              </div>
+              <div class="slider-row">
+                <div class="slider-head"><label for="wi-brent">Simulated Brent Crude Stress ($/bbl)</label><span id="wi-brent-val" class="mono">$78</span></div>
+                <input type="range" id="wi-brent" min="50" max="130" step="2" value="78" />
+              </div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Predicted 12-Month Macro Impact</h3>
+                <span id="wi-verdict-badge" class="badge badge-emerald mono">BALANCED MIX</span>
+              </div>
+              <p class="small-muted">
+                Instant non-destructive equilibrium forecast comparing your sandbox sliders against current live cabinet settings.
+              </p>
+              <div id="v105-whatif-out" class="v105-whatif-out"></div>
+              <div class="divider"></div>
+              <button type="button" id="btn-v105-wi-apply" class="btn-primary">APPLY POLICY MIX TO LIVE CABINET ▶</button>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 4: 27-MODULE TELEMETRY INSPECTOR & SAVE OPTIMIZER -->
+        <div id="v105-panel-profiler" class="v25-subview hidden">
+          <div id="v105-prof-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Inspect live state footprint across all 27 simulation modules and compact old history/log arrays without losing progress.</span>
+            <div class="header-actions">
+              <button type="button" id="btn-v105-compact" class="btn-primary">COMPACT LOGS &amp; OPTIMIZE SAVE</button>
+              <button type="button" id="btn-v105-copy-diag" class="btn-secondary">COPY TELEMETRY JSON</button>
+            </div>
+          </div>
+          <div id="v105-slices-list" class="action-card-list" style="max-height:360px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v100.js"></script>
+  <script src="features_v105.js"></script>
 </body>
 </html>
