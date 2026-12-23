@@ -8,11 +8,11 @@ const MODULES = [
   'features_v45.js','features_v50.js','polish_v55.js','features_v60.js','features_v65.js',
   'features_v70.js','features_v75.js','features_v80.js','features_v85.js','features_v90.js',
   'features_v95.js','features_v100.js','features_v105.js','features_v110.js','features_v115.js',
-  'features_v120.js'
+  'features_v120.js','features_v125.js'
 ];
 
 let failures = 0;
-console.log('=== RAISINA COMMAND v12.0 — 30-MODULE AUTOMATED VERIFICATION SUITE ===');
+console.log('=== RAISINA COMMAND v12.5 — 31-MODULE AUTOMATED VERIFICATION SUITE ===');
 
 const html = fs.readFileSync('index.html', 'utf8');
 const appJs = fs.readFileSync('app.js', 'utf8');
@@ -31,7 +31,6 @@ for (const mod of MODULES) {
     } else {
       checked++;
     }
-    // Verify exported window.Raisina* namespace is wired into app.js
     if (mod !== 'app.js' && !mod.startsWith('data/')) {
       const raw = fs.readFileSync(mod, 'utf8');
       const m = raw.match(/window\.(Raisina[A-Za-z0-9_]+)\s*=/);
@@ -65,7 +64,7 @@ if (openBr === closeBr) console.log(`[OK] styles.css brace balance verified (${o
 else { console.error(`[FAIL] styles.css brace mismatch: ${openBr} '{' vs ${closeBr} '}'`); failures++; }
 
 if (failures === 0) {
-  console.log('\n[PASS] ALL VERIFICATION CHECKS PASSED — 0 ERRORS ACROSS 30 MODULES!');
+  console.log('\n[PASS] ALL VERIFICATION CHECKS PASSED — 0 ERRORS ACROSS 31 MODULES!');
 } else {
   console.error(`\n[FAIL] ${failures} issue(s) found.`);
   process.exit(1);

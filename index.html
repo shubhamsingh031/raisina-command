@@ -105,6 +105,7 @@
           <button id="btn-speed-1x" class="btn-icon" data-speed="1" title="Normal Speed (1x)">1x</button>
           <button id="btn-speed-2x" class="btn-icon" data-speed="2" title="Fast Speed (2x)">2x</button>
           <button id="btn-speed-4x" class="btn-icon" data-speed="4" title="Blitz Speed (4x)">4x</button>
+          <button id="btn-speed-8x" class="btn-icon" data-speed="8" title="Hyper-Blitz Speed (8x · 180ms/mo)">8x</button>
           <button id="btn-next-month" class="btn-primary btn-advance" title="Advance 1 Month (Spacebar)">
             NEXT MONTH ▶
           </button>
@@ -147,6 +148,7 @@
           <button id="btn-v110-sovereign" class="btn-secondary mono" title="Sovereign Credit Ratings, Coalition Allies, Strategic Stockpiles & Campaign Goals (Press S)">📈 SOVEREIGN</button>
           <button id="btn-v115-psu" class="btn-secondary mono" title="Maharatna PSU Boardroom, NICDC Smart Cities, Bio-Shield & Save Vault (Press Z)">🏭 PSU &amp; BIO</button>
           <button id="btn-v120-studio" class="btn-guide mono" title="v12.0 30-Module Studio: Macro Telemetry Charts + CSV, Election Manifesto, Contingency Reserve & Live Audit (Press ])">📡 v12 STUDIO</button>
+          <button id="btn-v125-capital" class="btn-secondary mono" title="Dalal Street Capital Markets, BNS Justice Reform, Cabinet Audit & 8x Guard (Press [)">🏦 CAPITAL</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3497,6 +3499,78 @@
     </div>
   </div>
   <script src="features_v115.js"></script>
+    <!-- 37. CAPITAL MARKETS, BNS JUSTICE, CABINET AUDIT & 8X HYPER-BLITZ MODAL (v12.5) -->
+  <div id="modal-v125" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v125-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v12.5 · DALAL STREET &amp; SEBI · BNS JUSTICE · CABINET AUDIT · 8X HYPER-BLITZ</span>
+          <h2 id="v125-title">Capital Markets Command, BNS Judicial Modernization &amp; Cabinet Audit</h2>
+        </div>
+        <button type="button" id="btn-close-v125" class="btn-icon" aria-label="Close Capital and Justice Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v125-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v125-tab="markets">1. DALAL STREET &amp; SEBI</button>
+          <button type="button" class="layer-btn" data-v125-tab="justice">2. BNS &amp; JUDICIAL REFORM</button>
+          <button type="button" class="layer-btn" data-v125-tab="audit">3. CABINET GRADE &amp; FOCUS</button>
+          <button type="button" class="layer-btn" data-v125-tab="blitz">4. 8X HYPER-BLITZ GUARD</button>
+        </div>
+
+        <!-- SUBVIEW 1: DALAL STREET, SEBI & CAPITAL ARCHITECTURE -->
+        <div id="v125-panel-markets" class="v25-subview">
+          <div id="v125-mkt-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Capital Gains Tax Stance:</span>
+            <div class="v95-stance-group" id="v125-cgt-group">
+              <button type="button" class="v95-stance-btn" data-cgt-stance="investor">PRO-INVESTOR (+FDI / +BIZ)</button>
+              <button type="button" class="v95-stance-btn active" data-cgt-stance="balanced">BALANCED REGIME</button>
+              <button type="button" class="v95-stance-btn" data-cgt-stance="revenue">REVENUE-FIRST (-DEFICIT)</button>
+            </div>
+            <button type="button" id="btn-v125-masala" class="btn-primary">ISSUE MASALA BONDS (+$10B FX)</button>
+          </div>
+          <div id="v125-mkt-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: BNS & JUDICIAL / POLICE MODERNIZATION -->
+        <div id="v125-panel-justice" class="v25-subview hidden">
+          <div id="v125-jus-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Modernize policing, forensics, and commercial benches under the Bharatiya Nyaya Sanhita (BNS). Cutting case pendency below 4.0 Cr and contract resolution below 550 days unlocks permanent Business FDI &amp; Stability bonuses.
+          </p>
+          <div id="v125-jus-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: PM'S 4-CLUSTER CABINET AUDIT & PRIORITY FOCUS -->
+        <div id="v125-panel-audit" class="v25-subview hidden">
+          <div id="v125-cab-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Review real-time departmental report cards across all 4 Cabinet clusters. Assign a <strong>6-Month PMO Priority Focus</strong> to amplify monthly gains in your chosen sector.
+          </p>
+          <div id="v125-cab-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: 8X HYPER-BLITZ & SAFETY AUTO-STOP GUARD -->
+        <div id="v125-panel-blitz" class="v25-subview hidden">
+          <div id="v125-blitz-strip" class="realism-kpi-grid"></div>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>8x Hyper-Blitz Speed &amp; Auto-Pause Guardrails</h3>
+              <div class="header-actions">
+                <button type="button" id="btn-v125-start-8x" class="btn-primary">LAUNCH 8X HYPER-BLITZ ▶</button>
+                <button type="button" id="btn-v125-stop-8x" class="btn-ghost">PAUSE ❚❚</button>
+              </div>
+            </div>
+            <p class="small-muted">
+              8x Hyper-Blitz advances 1 month every 180ms (~5.5 months/sec) with zero popups. Toggle safety guardrails below so the engine automatically pauses if a critical threshold trips.
+            </p>
+            <div id="v125-guards-grid" class="auto-rules-grid"></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v120.js"></script>
+  <script src="features_v125.js"></script>
 </body>
 </html>

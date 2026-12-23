@@ -5447,3 +5447,48 @@ html[data-theme="daylight"] .v120-audit-tile {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   CAPITAL MARKETS & BNS JUSTICE v12.5 — DALAL STREET, COURTS & CABINET AUDIT
+   ========================================================================== */
+.v125-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v125-card.elite {
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+.v125-card.focused {
+  border-color: var(--saffron);
+  border-left-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.11);
+}
+.v125-grade-box {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 800;
+  min-width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  border: 1px solid var(--border-brass-strong);
+  background: rgba(255, 255, 255, 0.04);
+}
+#btn-speed-8x.active {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.35), rgba(239, 68, 68, 0.28));
+  border-color: var(--saffron);
+  color: #fef3c7;
+}
+html[data-theme="daylight"] .v125-card {
+  background: #ffffff;
+  color: #0f172a;
+}
