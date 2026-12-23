@@ -140,6 +140,7 @@
           <button id="btn-v75-reforms" class="btn-secondary mono" title="Constitutional Reforms, Census 2027, Income Tax Act 2025, Blue Economy & Clusters (Press K)">⚖️ REFORMS</button>
           <button id="btn-v80-grid" class="btn-secondary mono" title="National Power Grid, Railways & Aviation, DPI 2.0 & PM Global Tour Planner (Press U)">⚡ GRID &amp; AI</button>
           <button id="btn-v85-rnd" class="btn-secondary mono" title="ANRF R&D, 35M Global Diaspora, Carbon Exchange (CCTS) & Master Directory (Press O)">🧬 R&amp;D &amp; CO2</button>
+          <button id="btn-v90-cnp" class="btn-guide mono" title="Comprehensive National Power Radar, CAPF Security, Agri-Tech 2.0 & Soft Power (Press Q)">🏛️ CNP &amp; SEC</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -2952,6 +2953,78 @@
     </div>
   </div>
   <script src="features_v80.js"></script>
+    <!-- 30. CNP 6-AXIS RADAR, CAPF SECURITY, AGRI-TECH 2.0 & SOFT POWER MODAL (v9.0) -->
+  <div id="modal-v90" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v90-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v9.0 · COMPREHENSIVE NATIONAL POWER · CAPF SECURITY · AGRI-TECH 2.0 · SOFT POWER</span>
+          <h2 id="v90-title">National Power Radar, CAPF Internal Security, Agri-Tech &amp; Soft Power</h2>
+        </div>
+        <button type="button" id="btn-close-v90" class="btn-icon" aria-label="Close CNP and Security Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v90-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v90-tab="cnp">1. NATIONAL POWER RADAR</button>
+          <button type="button" class="layer-btn" data-v90-tab="capf">2. CAPF &amp; INTERNAL SEC (6)</button>
+          <button type="button" class="layer-btn" data-v90-tab="agri">3. AGRI-TECH &amp; DAIRY 2.0</button>
+          <button type="button" class="layer-btn" data-v90-tab="culture">4. TOURISM, AVGC &amp; 2036 SPORTS</button>
+        </div>
+
+        <!-- SUBVIEW 1: COMPREHENSIVE NATIONAL POWER (CNP) 6-AXIS RADAR -->
+        <div id="v90-panel-cnp" class="v25-subview">
+          <div id="v90-cnp-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>6-Axis Sovereign Capability Radar</h3>
+                <span id="v90-cnp-rank-badge" class="badge badge-saffron mono">GLOBAL RANK #4</span>
+              </div>
+              <div id="v90-radar-box" class="v90-radar-box"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Global Comprehensive National Power Leaderboard</h3>
+                <span class="mono panel-meta">DYNAMIC BENCHMARK</span>
+              </div>
+              <p class="small-muted">
+                India's live CNP Score (0–1000) aggregates your economy, military deterrence, tech/space stack, diplomacy, domestic stability, and HDI/green grid in real time.
+              </p>
+              <div id="v90-peers-list" class="meter-group"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 2: CAPF INTERNAL SECURITY & ANTI-FRAUD COMMAND -->
+        <div id="v90-panel-capf" class="v25-subview hidden">
+          <div id="v90-capf-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Modernize India's 6 Central Armed Police &amp; Internal Security wings. Reaching 80%+ average CAPF readiness permanently lifts Domestic Stability, curbs smuggling, and shields UPI/cyber networks.
+          </p>
+          <div id="v90-capf-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: AGRI-TECH & WHITE REVOLUTION 2.0 -->
+        <div id="v90-panel-agri" class="v25-subview hidden">
+          <div id="v90-agri-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Cut India's $18B+ edible oil and pulse import bill while scaling cooperative dairy and agri-processing. High Agri Self-Sufficiency permanently dampens food CPI spikes and boosts rural incomes.
+          </p>
+          <div id="v90-agri-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: HERITAGE TOURISM, AVGC & 2036 OLYMPIC SPORTS -->
+        <div id="v90-panel-culture" class="v25-subview hidden">
+          <div id="v90-cult-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Transform India's heritage, wellness, creative gaming/cinema (AVGC), and Olympic sports pipelines into global soft-power and high-margin Forex engines.
+          </p>
+          <div id="v90-cult-grid" class="two-col-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v85.js"></script>
+  <script src="features_v90.js"></script>
 </body>
 </html>

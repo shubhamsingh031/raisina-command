@@ -4909,3 +4909,57 @@ html[data-theme="daylight"] .v85-dia-card {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   CNP RADAR & INTERNAL SECURITY v9.0 — 6-AXIS RADAR, CAPF & SOFT POWER
+   ========================================================================== */
+.v90-radar-box {
+  width: 100%;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.08), rgba(6, 10, 18, 0.72));
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 10px;
+}
+.v90-radar-box svg {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+}
+.v90-peer-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 7px 10px;
+  background: rgba(11, 18, 30, 0.85);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+.v90-peer-row.is-india {
+  border-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.11);
+}
+.v90-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-left: 3px solid var(--saffron);
+  border-radius: var(--radius-md);
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.v90-card.elite {
+  border-color: rgba(16, 185, 129, 0.55);
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+html[data-theme="daylight"] .v90-radar-box,
+html[data-theme="daylight"] .v90-peer-row,
+html[data-theme="daylight"] .v90-card {
+  background: #ffffff;
+  color: #0f172a;
+}
