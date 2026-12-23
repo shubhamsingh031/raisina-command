@@ -5552,3 +5552,44 @@ html[data-theme="daylight"] .v130-dock-item {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   WATER GRID, TRIAD & 6G v13.5 — RIVER LINKS, BMD SHIELD & PMO PRESETS
+   ========================================================================== */
+.v135-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v135-card.apex {
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+.v135-card.shield {
+  border-left-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.08);
+}
+.v135-preset-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--brass-accent);
+  border-radius: var(--radius-md);
+  padding: 13px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color var(--transition-fast);
+}
+.v135-preset-card:hover {
+  border-color: var(--saffron);
+}
+html[data-theme="daylight"] .v135-card,
+html[data-theme="daylight"] .v135-preset-card {
+  background: #ffffff;
+  color: #0f172a;
+}
