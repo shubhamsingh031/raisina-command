@@ -4815,3 +4815,30 @@ html[data-theme="daylight"] .timeline-node {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   REFORMS & BLUE ECONOMY v7.5 — CONSTITUTIONAL CHAMBER & CLUSTERS
+   ========================================================================== */
+.v75-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-top: 3px solid var(--steel-blue);
+  border-radius: var(--radius-md);
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v75-card.enacted {
+  border-color: rgba(16, 185, 129, 0.55);
+  border-top-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+.v75-card.tier-max {
+  border-color: rgba(245, 158, 11, 0.55);
+  border-top-color: var(--saffron);
+}
+html[data-theme="daylight"] .v75-card {
+  background: #ffffff;
+  color: #0f172a;
+}

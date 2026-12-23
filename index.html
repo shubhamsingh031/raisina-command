@@ -137,6 +137,7 @@
           <button id="btn-v65-inbox" class="btn-secondary mono" title="PM Decision Inbox — Silent Dispatches, Zero Popups (Press I)">📥 INBOX (0)</button>
           <button id="btn-v65-metros" class="btn-secondary mono" title="8 Indian Megacities, Global Flashpoints & Executive Dossier (Press L)">🏙️ METROS</button>
           <button id="btn-v70-masterplan" class="btn-guide mono" title="Viksit Bharat 2047, Defence Exports, Strategic Corridors & Legacy Timeline (Press Y)">🎯 2047</button>
+          <button id="btn-v75-reforms" class="btn-secondary mono" title="Constitutional Reforms, Census 2027, Income Tax Act 2025, Blue Economy & Clusters (Press K)">⚖️ REFORMS</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -2695,6 +2696,73 @@
     </div>
   </div>
   <script src="features_v65.js"></script>
+    <!-- 27. CONSTITUTIONAL REFORMS, CENSUS 2027, TAX CODE, BLUE ECONOMY & CLUSTERS MODAL (v7.5) -->
+  <div id="modal-v75" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v75-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v7.5 · CONSTITUTIONAL AMENDMENTS · CENSUS 2027 · BLUE ECONOMY · INDUSTRIAL CLUSTERS</span>
+          <h2 id="v75-title">Constitutional Reform Chamber, Maritime Shipping &amp; Industrial Clusters</h2>
+        </div>
+        <button type="button" id="btn-close-v75" class="btn-icon" aria-label="Close Reforms Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v75-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v75-tab="const">1. AMENDMENTS &amp; CENSUS 2027</button>
+          <button type="button" class="layer-btn" data-v75-tab="tax25">2. INCOME TAX ACT 2025</button>
+          <button type="button" class="layer-btn" data-v75-tab="maritime">3. BLUE ECONOMY (₹70K CR)</button>
+          <button type="button" class="layer-btn" data-v75-tab="clusters">4. INDUSTRIAL CLUSTERS (6)</button>
+        </div>
+
+        <!-- SUBVIEW 1: CONSTITUTIONAL AMENDMENTS & DIGITAL CENSUS 2027 -->
+        <div id="v75-panel-const" class="v25-subview">
+          <div id="v75-const-strip" class="realism-kpi-grid"></div>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Digital Census 2027 Enumeration Mission (Ref. Date: Mar 1, 2027)</h3>
+              <div class="header-actions">
+                <span id="v75-census-badge" class="badge badge-saffron mono">0% ENUMERATED</span>
+                <button type="button" id="btn-v75-census-push" class="btn-secondary">ACCELERATE DIGITAL FIELDWORK (+18%)</button>
+              </div>
+            </div>
+            <p class="small-muted">
+              Completing India's fully digital Census 2027 permanently reduces welfare subsidy leakage (-0.30% Deficit), sharpens demographic data, and unlocks consensus for federal representation reforms.
+            </p>
+            <div class="progress-track"><div id="v75-census-bar" class="progress-fill fill-blue" style="width:18%"></div></div>
+          </article>
+          <div id="v75-amendments-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: INCOME TAX ACT 2025 & DIRECT TAX MODERNIZATION -->
+        <div id="v75-panel-tax25" class="v25-subview hidden">
+          <div id="v75-tax-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Enact structural clauses of the simplified Income Tax Act, 2025 framework—trading narrow short-term tax exemptions for higher compliance, global capital tooling, and IT/GCC certainty.
+          </p>
+          <div id="v75-tax-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: BLUE ECONOMY & ₹70,000 CR SHIPPING COMMAND -->
+        <div id="v75-panel-maritime" class="v25-subview hidden">
+          <div id="v75-maritime-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Expand India's domestic shipbuilding, Indian-flagged merchant tonnage, duty-free EEZ deep-sea fisheries, and subsea cable resilience to cut foreign freight Forex drain every month.
+          </p>
+          <div id="v75-maritime-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: 200 LEGACY INDUSTRIAL CLUSTERS & RARE-EARTH MAGNETS -->
+        <div id="v75-panel-clusters" class="v25-subview hidden">
+          <div id="v75-clusters-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Rejuvenate India's core manufacturing and rare-earth industrial clusters (Tier 1 → Tier 3) to supercharge Champion MSMEs, electronics/EV exports, and semi-urban employment.
+          </p>
+          <div id="v75-clusters-grid" class="tenders-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v70.js"></script>
+  <script src="features_v75.js"></script>
 </body>
 </html>
