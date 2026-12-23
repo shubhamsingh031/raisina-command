@@ -1762,6 +1762,7 @@
     if (window.RaisinaFeaturesV40) window.RaisinaFeaturesV40.onRender();
     if (window.RaisinaFeaturesV45) window.RaisinaFeaturesV45.onRender();
     if (window.RaisinaFeaturesV50) window.RaisinaFeaturesV50.onRender();
+    if (window.RaisinaPolishV55) window.RaisinaPolishV55.onRender();
     if (window.RaisinaEngineV20) window.RaisinaEngineV20.onRender();
   }
 
@@ -2495,6 +2496,7 @@
     if (window.RaisinaFeaturesV40) window.RaisinaFeaturesV40.onInit();
     if (window.RaisinaFeaturesV45) window.RaisinaFeaturesV45.onInit();
     if (window.RaisinaFeaturesV50) window.RaisinaFeaturesV50.onInit();
+    if (window.RaisinaPolishV55) window.RaisinaPolishV55.onInit();
     const hasAuto = Boolean(localStorage.getItem(STORAGE_PREFIX + 'auto'));
     if (hasAuto && loadFromSlot('auto')) {
       showToast('Restored your latest South Block Auto-Save.', 'info');

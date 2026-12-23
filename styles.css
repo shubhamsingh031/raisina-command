@@ -4268,3 +4268,238 @@ html, body {
 .v50-card.shadow-rebutted {
   border-left: 4px solid var(--emerald);
 }
+
+/* ==========================================================================
+   EXECUTIVE POLISH & THEMES v5.5 — DOCK, ACTIONABLE ALERTS, 4 THEMES & MAP
+   ========================================================================== */
+
+/* 4-Row Shell Grid accommodating Executive Command Dock */
+.war-room-shell {
+  grid-template-rows: auto auto 1fr var(--ticker-height) !important;
+}
+
+/* Executive Command Dock */
+.exec-command-dock {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 14px;
+  background: rgba(7, 12, 20, 0.94);
+  border-bottom: 1px solid var(--border-subtle);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  z-index: 19;
+}
+.dock-eyebrow {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--brass-accent);
+  opacity: 0.85;
+  flex-shrink: 0;
+  padding-right: 4px;
+  border-right: 1px solid var(--border-subtle);
+}
+.exec-dock-slots {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: nowrap;
+  flex: 1;
+  min-width: 0;
+}
+.exec-dock-slots > button {
+  height: 26px !important;
+  padding: 0 9px !important;
+  font-size: 10.5px !important;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 5px;
+}
+.dock-key-hint {
+  font-size: 9px;
+  opacity: 0.65;
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+}
+.dock-right {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.dock-status-pill {
+  font-size: 10px;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  padding: 3px 8px;
+  border-radius: 99px;
+  white-space: nowrap;
+}
+
+/* Inline Quick-Fix Buttons on PMO Alerts */
+.alert-quick-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 5px;
+  flex-wrap: wrap;
+}
+.alert-quick-btn {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fde68a;
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  border-radius: 4px;
+  padding: 3px 8px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.alert-quick-btn:hover {
+  background: rgba(245, 158, 11, 0.3);
+  color: #fff;
+}
+
+/* Dynamic SVG Frontier Glow Lines */
+.frontier-line {
+  fill: none;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-dasharray: 7 5;
+  pointer-events: none;
+  transition: stroke 260ms ease, opacity 260ms ease;
+}
+.frontier-line.lvl-calm { stroke: rgba(52, 211, 153, 0.55); }
+.frontier-line.lvl-warn { stroke: rgba(251, 191, 36, 0.88); filter: drop-shadow(0 0 4px rgba(245, 158, 11, 0.6)); }
+.frontier-line.lvl-hot  { stroke: rgba(248, 113, 113, 0.96); filter: drop-shadow(0 0 6px rgba(239, 68, 68, 0.85)); animation: frontierPulse 1.4s ease-in-out infinite; }
+@keyframes frontierPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.42; }
+}
+
+/* Theme Picker Grid */
+.theme-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+.theme-card {
+  background: rgba(11, 18, 30, 0.9);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  text-align: left;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.theme-card:hover { border-color: var(--border-brass); }
+.theme-card.active {
+  border-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.12);
+}
+.theme-swatch {
+  height: 18px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  margin-bottom: 3px;
+}
+
+/* ==========================================================================
+   ALTERNATE WAR ROOM THEMES (DRDO CYAN, SANSAD MAHOGANY, DAYLIGHT BRIEF)
+   ========================================================================== */
+html[data-theme="cyber"] {
+  --bg-base: #040c16;
+  --bg-deep: #02070d;
+  --bg-panel: rgba(7, 20, 36, 0.86);
+  --border-brass: rgba(56, 189, 248, 0.28);
+  --border-brass-strong: rgba(56, 189, 248, 0.58);
+  --brass-accent: #38bdf8;
+  --saffron: #0ea5e9;
+  --saffron-soft: rgba(14, 165, 233, 0.18);
+}
+
+html[data-theme="sansad"] {
+  --bg-base: #140d0a;
+  --bg-deep: #0c0705;
+  --bg-panel: rgba(28, 18, 14, 0.86);
+  --border-brass: rgba(217, 160, 91, 0.34);
+  --border-brass-strong: rgba(245, 158, 11, 0.62);
+  --brass-accent: #e6b873;
+}
+
+html[data-theme="daylight"] {
+  --bg-base: #eef2f6;
+  --bg-deep: #e2e8f0;
+  --bg-panel: rgba(255, 255, 255, 0.94);
+  --bg-panel-solid: #ffffff;
+  --bg-panel-hover: #f8fafc;
+  --border-brass: rgba(180, 130, 52, 0.35);
+  --border-brass-strong: rgba(180, 83, 9, 0.6);
+  --border-subtle: rgba(15, 23, 42, 0.13);
+  --brass-accent: #9a6715;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+}
+html[data-theme="daylight"] body {
+  background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+  color: #0f172a;
+}
+html[data-theme="daylight"] .top-hud,
+html[data-theme="daylight"] .nav-rail,
+html[data-theme="daylight"] .exec-command-dock {
+  background: rgba(255, 255, 255, 0.95);
+  color: #0f172a;
+}
+html[data-theme="daylight"] .panel,
+html[data-theme="daylight"] .modal-card,
+html[data-theme="daylight"] .kpi-pill,
+html[data-theme="daylight"] .metric-box,
+html[data-theme="daylight"] .alert-item,
+html[data-theme="daylight"] .memo-item,
+html[data-theme="daylight"] .action-card,
+html[data-theme="daylight"] .sector-card,
+html[data-theme="daylight"] .bill-card,
+html[data-theme="daylight"] .nation-card,
+html[data-theme="daylight"] .diplo-btn,
+html[data-theme="daylight"] .minister-card,
+html[data-theme="daylight"] .guide-box,
+html[data-theme="daylight"] .v50-card,
+html[data-theme="daylight"] .realism-pulse-item,
+html[data-theme="daylight"] .delta-ribbon,
+html[data-theme="daylight"] .rail-footer,
+html[data-theme="daylight"] .choice-btn,
+html[data-theme="daylight"] .cmd-input {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.07);
+}
+html[data-theme="daylight"] .brand-title,
+html[data-theme="daylight"] .view-header h2,
+html[data-theme="daylight"] .panel-header h3,
+html[data-theme="daylight"] .modal-header h2,
+html[data-theme="daylight"] .date-main,
+html[data-theme="daylight"] .choice-title,
+html[data-theme="daylight"] .minister-name,
+html[data-theme="daylight"] .project-head h3 {
+  color: #0f172a;
+}
+html[data-theme="daylight"] .btn-secondary,
+html[data-theme="daylight"] .btn-icon {
+  background: #f1f5f9;
+  color: #0f172a;
+  border-color: rgba(15, 23, 42, 0.18);
+}
+html[data-theme="daylight"] .nav-btn.active {
+  background: rgba(245, 158, 11, 0.16);
+  color: #78350f;
+}
+html[data-theme="daylight"] .news-ticker {
+  background: #1e293b;
+}

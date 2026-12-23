@@ -104,6 +104,7 @@
           <button id="btn-pause" class="btn-icon active" data-speed="0" title="Pause Simulation">❚❚</button>
           <button id="btn-speed-1x" class="btn-icon" data-speed="1" title="Normal Speed (1x)">1x</button>
           <button id="btn-speed-2x" class="btn-icon" data-speed="2" title="Fast Speed (2x)">2x</button>
+          <button id="btn-speed-4x" class="btn-icon" data-speed="4" title="Blitz Speed (4x)">4x</button>
           <button id="btn-next-month" class="btn-primary btn-advance" title="Advance 1 Month (Spacebar)">
             NEXT MONTH ▶
           </button>
@@ -130,12 +131,22 @@
           <button id="btn-v40-warroom" class="btn-danger mono" title="Grand Strategy War Room: Wargame, 8 Sensex Sectors, Counter-Intel, Scenarios & Hall of Fame (Press W)">⚔ WAR ROOM</button>
           <button id="btn-v45-hub" class="btn-secondary mono" title="Sovereign Ops Hub: ISRO Launch Control, PPP Tenders, Water/HDI, Supreme Court & Chanakya AI (Press X)">⚡ OPS HUB</button>
           <button id="btn-v50-global" class="btn-secondary mono" title="Global Summits, Supply Chains, Sovereign Wealth Fund, NDMA & Shadow Cabinet (Press V)">🌐 GLOBAL</button>
+          <button id="btn-theme-menu" class="btn-ghost mono" title="Switch War Room Theme & UI Scale">🎨 THEME</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
     </header>
 
     <!-- ===================== MAIN WORKSPACE GRID ===================== -->
+    <!-- EXECUTIVE COMMAND DOCK (v5.5) -->
+    <div id="exec-command-dock" class="exec-command-dock" role="toolbar" aria-label="Executive Command Suites">
+      <span class="dock-eyebrow mono">SUITES</span>
+      <div id="exec-dock-slots" class="exec-dock-slots"></div>
+      <div class="dock-right">
+        <span id="dock-session-pill" class="dock-status-pill mono">READY</span>
+      </div>
+    </div>
+
     <div class="workspace-body">
 
       <!-- LEFT NAVIGATION RAIL -->
@@ -2460,6 +2471,52 @@
     </div>
   </div>
   <script src="features_v45.js"></script>
+    <!-- 22. WAR ROOM THEME & DISPLAY SETTINGS MODAL (v5.5) -->
+  <div id="modal-theme" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="theme-title">
+    <div class="modal-card" style="width:min(520px,100%);">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">SOUTH BLOCK DISPLAY CALIBRATION</span>
+          <h2 id="theme-title">War Room Theme &amp; Interface Scale</h2>
+        </div>
+        <button type="button" id="btn-close-theme" class="btn-icon" aria-label="Close Theme Settings">✕</button>
+      </div>
+      <div class="modal-body">
+        <h4 class="small-muted mono" style="letter-spacing:0.08em;">VISUAL THEME</h4>
+        <div class="theme-picker-grid" id="theme-picker-grid">
+          <button type="button" class="theme-card active" data-set-theme="brass">
+            <span class="theme-swatch" style="background:linear-gradient(135deg,#0b111a,#d4af63);"></span>
+            <strong>South Block Brass</strong>
+            <span class="small-muted">Default charcoal &amp; gold</span>
+          </button>
+          <button type="button" class="theme-card" data-set-theme="cyber">
+            <span class="theme-swatch" style="background:linear-gradient(135deg,#040d18,#38bdf8);"></span>
+            <strong>DRDO Tactical Cyan</strong>
+            <span class="small-muted">High-contrast radar blue</span>
+          </button>
+          <button type="button" class="theme-card" data-set-theme="sansad">
+            <span class="theme-swatch" style="background:linear-gradient(135deg,#160d0b,#f59e0b);"></span>
+            <strong>Sansad Mahogany</strong>
+            <span class="small-muted">Warm parliamentary amber</span>
+          </button>
+          <button type="button" class="theme-card" data-set-theme="daylight">
+            <span class="theme-swatch" style="background:linear-gradient(135deg,#f1f5f9,#b45309);"></span>
+            <strong>Daylight Brief</strong>
+            <span class="small-muted">Crisp light intelligence UI</span>
+          </button>
+        </div>
+
+        <div class="divider"></div>
+        <h4 class="small-muted mono" style="letter-spacing:0.08em;">INTERFACE TEXT SCALE</h4>
+        <div class="chronicle-filters" id="scale-picker-row">
+          <button type="button" class="layer-btn" data-set-scale="0.92">COMPACT (92%)</button>
+          <button type="button" class="layer-btn active" data-set-scale="1">STANDARD (100%)</button>
+          <button type="button" class="layer-btn" data-set-scale="1.08">COMFORT (108%)</button>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v50.js"></script>
+  <script src="polish_v55.js"></script>
 </body>
 </html>
