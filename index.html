@@ -149,6 +149,7 @@
           <button id="btn-v115-psu" class="btn-secondary mono" title="Maharatna PSU Boardroom, NICDC Smart Cities, Bio-Shield & Save Vault (Press Z)">🏭 PSU &amp; BIO</button>
           <button id="btn-v120-studio" class="btn-guide mono" title="v12.0 30-Module Studio: Macro Telemetry Charts + CSV, Election Manifesto, Contingency Reserve & Live Audit (Press ])">📡 v12 STUDIO</button>
           <button id="btn-v125-capital" class="btn-secondary mono" title="Dalal Street Capital Markets, BNS Justice Reform, Cabinet Audit & 8x Guard (Press [)">🏦 CAPITAL</button>
+          <button id="btn-v130-indopac" class="btn-secondary mono" title="Indo-Pacific Overseas Bases, Demographic Dividend (FLFPR/NEP), RBI Gold/CBDC Hedging & Dock Pinner (Press ;)">⚓ INDOPAC</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3571,6 +3572,99 @@
     </div>
   </div>
   <script src="features_v120.js"></script>
+    <!-- 38. INDO-PACIFIC BASES, DEMOGRAPHIC DIVIDEND, RBI GOLD/CBDC & DOCK PINNER MODAL (v13.0) -->
+  <div id="modal-v130" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v130-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v13.0 · 32 MODULES · INDO-PACIFIC BASES · WORKFORCE 2047 · GOLD/CBDC · DOCK CUSTOMIZER</span>
+          <h2 id="v130-title">Indo-Pacific Logistics Network, Demographic Dividend &amp; Sovereign Hedging</h2>
+        </div>
+        <button type="button" id="btn-close-v130" class="btn-icon" aria-label="Close Indo-Pacific Command">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v130-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v130-tab="bases">1. INDO-PACIFIC BASES (6)</button>
+          <button type="button" class="layer-btn" data-v130-tab="talent">2. WORKFORCE &amp; FLFPR 2047</button>
+          <button type="button" class="layer-btn" data-v130-tab="hedge">3. RBI GOLD, VOSTRO &amp; CBDC</button>
+          <button type="button" class="layer-btn" data-v130-tab="dock">4. CUSTOMIZE EXEC DOCK</button>
+        </div>
+
+        <!-- SUBVIEW 1: 6 INDO-PACIFIC OVERSEAS LOGISTICS BASES -->
+        <div id="v130-panel-bases" class="v25-subview">
+          <div id="v130-bases-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Develop India's overseas maritime, port, and radar logistics network from Oman to the Malacca Strait. Keeping average readiness &ge; 76% unlocks permanent IOR deterrence, Hormuz/Red Sea cooling, and Forex gains.
+          </p>
+          <div id="v130-bases-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: DEMOGRAPHIC DIVIDEND & WORKFORCE 2047 (NEP + FLFPR) -->
+        <div id="v130-panel-talent" class="v25-subview hidden">
+          <div id="v130-tal-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>4 National Human-Capital Pipelines</h3>
+                <span id="v130-div-badge" class="badge badge-saffron mono">DIVIDEND: BUILDING</span>
+              </div>
+              <div id="v130-tal-meters" class="meter-group"></div>
+              <p class="small-muted">
+                Reaching <strong>46%+ Female Labour Participation (FLFPR)</strong> and <strong>38%+ Higher Ed GER</strong> unlocks the permanent Demographic Dividend Surge (+0.06% GDP/mo &amp; falling unemployment).
+              </p>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>NEP 2020 &amp; Workforce Expansion Directives</h3>
+                <span class="mono panel-meta">SKILLING &amp; EQUITY</span>
+              </div>
+              <div id="v130-tal-actions" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 3: RBI PHYSICAL GOLD, RUPEE-VOSTRO & CBDC HEDGING DESK -->
+        <div id="v130-panel-hedge" class="v25-subview hidden">
+          <div id="v130-hdg-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Sovereign Reserve &amp; Monetary Armour</h3>
+                <span id="v130-collar-badge" class="badge badge-blue mono">OIL HEDGE: INACTIVE</span>
+              </div>
+              <div id="v130-hdg-meters" class="meter-group"></div>
+              <p class="small-muted">
+                Hold <strong>1,100+ Tonnes RBI Gold</strong> to strengthen the Rupee every month, expand <strong>35+ Vostro partners</strong> for sanctions-proof Autonomy, and scale <strong>50%+ e-Rupee CBDC</strong> for zero-leakage DBT.
+              </p>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Financial Warfare &amp; Hedging Operations</h3>
+                <span class="mono panel-meta">MINT ROAD DESK</span>
+              </div>
+              <div id="v130-hdg-actions" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 4: EXECUTIVE COMMAND DOCK PIN & VIEW CUSTOMIZER -->
+        <div id="v130-panel-dock" class="v25-subview hidden">
+          <div class="atlas-toolbar">
+            <span class="small-muted">Pin your most-used suites to the front of the Executive Command Dock, or switch to <strong>PINNED ONLY</strong> for a minimalist bar. Saved automatically on this PC.</span>
+            <div class="header-actions">
+              <div class="v95-stance-group" id="v130-dock-mode">
+                <button type="button" class="v95-stance-btn active" data-dock-mode="all">SHOW ALL SUITES</button>
+                <button type="button" class="v95-stance-btn" data-dock-mode="pinned">PINNED ONLY</button>
+              </div>
+              <button type="button" id="btn-v130-dock-reset" class="btn-ghost">RESET DEFAULTS</button>
+            </div>
+          </div>
+          <div id="v130-dock-grid" class="v130-dock-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="features_v125.js"></script>
+  <script src="features_v130.js"></script>
 </body>
 </html>

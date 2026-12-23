@@ -8,11 +8,11 @@ const MODULES = [
   'features_v45.js','features_v50.js','polish_v55.js','features_v60.js','features_v65.js',
   'features_v70.js','features_v75.js','features_v80.js','features_v85.js','features_v90.js',
   'features_v95.js','features_v100.js','features_v105.js','features_v110.js','features_v115.js',
-  'features_v120.js','features_v125.js'
+  'features_v120.js','features_v125.js','features_v130.js'
 ];
 
 let failures = 0;
-console.log('=== RAISINA COMMAND v12.5 — 31-MODULE AUTOMATED VERIFICATION SUITE ===');
+console.log('=== RAISINA COMMAND v13.0 — 32-MODULE AUTOMATED VERIFICATION SUITE ===');
 
 const html = fs.readFileSync('index.html', 'utf8');
 const appJs = fs.readFileSync('app.js', 'utf8');
@@ -64,7 +64,7 @@ if (openBr === closeBr) console.log(`[OK] styles.css brace balance verified (${o
 else { console.error(`[FAIL] styles.css brace mismatch: ${openBr} '{' vs ${closeBr} '}'`); failures++; }
 
 if (failures === 0) {
-  console.log('\n[PASS] ALL VERIFICATION CHECKS PASSED — 0 ERRORS ACROSS 31 MODULES!');
+  console.log('\n[PASS] ALL VERIFICATION CHECKS PASSED — 0 ERRORS ACROSS 32 MODULES!');
 } else {
   console.error(`\n[FAIL] ${failures} issue(s) found.`);
   process.exit(1);
