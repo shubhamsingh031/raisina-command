@@ -160,6 +160,7 @@
           <button id="btn-v180-oppai" class="btn-guide mono" title="v18.0 40-Module Landmark: Opposition Leader AI, Floor Warfare, AI Speech Studio & 2047 Century Simulator (Press F2)">🏛️ OPP AI</button>
           <button id="btn-v185-fedai" class="btn-secondary mono" title="6-Zone Federal Chief Ministers AI, Dalal Street FII/DII Sentiment AI, Live Debate Arena & 41-Module Inspector (Press F3)">🗺️ FED AI</button>
           <button id="btn-v190-intelai" class="btn-secondary mono" title="R&amp;AW/IB Intelligence AI, Media Pulse AI, Black-Swan Early Warning Radar &amp; Multi-Agent AI Matrix (Press F4)">🕵️ INTEL AI</button>
+          <button id="btn-v200-sovereign" class="btn-guide mono" title="v20.0 43-Module Landmark: Live 8-Agent AI Topology, World Arc Director, Extreme Crisis Gauntlet &amp; HTML Dossier (Press F6)">💠 v20 APEX</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -4530,6 +4531,104 @@
     </div>
   </div>
   <script src="ai_federal_v185.js"></script>
+    <!-- 49. SOVEREIGN AI-OS v20.0 LANDMARK MODAL (43 MODULES) -->
+  <div id="modal-v200" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v200-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v20.0 · 43-MODULE LANDMARK · 8-AGENT TOPOLOGY · WORLD DIRECTOR · CRISIS GAUNTLET (PRESS F6)</span>
+          <h2 id="v200-title">Sovereign AI-OS Topology, World Arc Director &amp; Extreme Crisis Gauntlet</h2>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="btn-v200-export-dossier" class="btn-primary">EXPORT DOSSIER (.HTML)</button>
+          <button type="button" id="btn-close-v200" class="btn-icon" aria-label="Close v20 Sovereign Modal">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v200-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v200-tab="topology">1. 8-AGENT AI TOPOLOGY</button>
+          <button type="button" class="layer-btn" data-v200-tab="director">2. WORLD ARC DIRECTOR</button>
+          <button type="button" class="layer-btn" data-v200-tab="gauntlet">3. AI CRISIS GAUNTLET (4)</button>
+          <button type="button" class="layer-btn" data-v200-tab="dossier">4. CENTENARY DOSSIER</button>
+        </div>
+
+        <!-- SUBVIEW 1: LIVE 8-AGENT MULTI-AI TOPOLOGY VISUALIZER -->
+        <div id="v200-panel-topology" class="v25-subview">
+          <div id="v200-top-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Live Multi-Agent Neural Command Graph</h3>
+                <span class="badge badge-emerald mono">CLICK ANY NODE</span>
+              </div>
+              <div id="v200-svg-graph" class="v200-graph-box"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Live Cross-Agent Telemetry Summary</h3>
+                <span class="mono panel-meta">43 MODULES</span>
+              </div>
+              <div id="v200-top-feed" class="action-card-list" style="max-height:310px;overflow-y:auto;padding-right:4px;"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 2: AUTONOMOUS WORLD ARC DIRECTOR -->
+        <div id="v200-panel-director" class="v25-subview hidden">
+          <div id="v200-dir-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">World Director Cadence (Zero Popups):</span>
+            <div class="v95-stance-group" id="v200-dir-mode">
+              <button type="button" class="v95-stance-btn" data-dir-mode="off">OFF</button>
+              <button type="button" class="v95-stance-btn active" data-dir-mode="balanced">BALANCED (6 MO)</button>
+              <button type="button" class="v95-stance-btn" data-dir-mode="cinematic">CINEMATIC (3 MO)</button>
+            </div>
+            <button type="button" id="btn-v200-dir-pulse" class="btn-primary">TRIGGER WORLD ARC NOW ▶</button>
+          </div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Active &amp; Available Global Story Arcs</h3>
+                <span class="mono panel-meta">DYNAMIC WORLD</span>
+              </div>
+              <div id="v200-dir-arcs" class="action-card-list"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Director Chronicle Feed</h3>
+                <span class="badge badge-saffron mono">LIVE HISTORY</span>
+              </div>
+              <div id="v200-dir-log" class="scroll-list" style="max-height:320px;"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 3: EXTREME 24-MONTH AI CRISIS GAUNTLET -->
+        <div id="v200-panel-gauntlet" class="v25-subview hidden">
+          <div id="v200-gau-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Non-destructive shock simulator: injects extreme real-world catastrophes into a sandboxed copy, runs your active AI PM for 24 months, grades survival, and restores your live save cleanly.</span>
+            <button type="button" id="btn-v200-gau-all" class="btn-primary">RUN ALL 4 SHOCK GAUNTLETS ▶▶</button>
+          </div>
+          <div id="v200-gau-grid" class="two-col-grid"></div>
+          <div id="v200-gau-results" class="v200-gau-results"></div>
+        </div>
+
+        <!-- SUBVIEW 4: CENTENARY 43-MODULE EXECUTIVE DOSSIER -->
+        <div id="v200-panel-dossier" class="v25-subview hidden">
+          <div id="v200-dos-strip" class="realism-kpi-grid"></div>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>PMO Sovereign Executive Dossier Preview (43 Modules)</h3>
+              <button type="button" id="btn-v200-dos-dl" class="btn-primary">DOWNLOAD PRINTABLE DOSSIER (.HTML)</button>
+            </div>
+            <div id="v200-dos-preview" class="v200-dossier-preview"></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="ai_intelligence_v190.js"></script>
+  <script src="ai_sovereign_v200.js"></script>
 </body>
 </html>

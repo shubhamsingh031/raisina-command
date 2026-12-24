@@ -6142,3 +6142,64 @@ html[data-theme="daylight"] .v190-agent-tile {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   SOVEREIGN AI-OS v20.0 — TOPOLOGY GRAPH, WORLD DIRECTOR & CRISIS GAUNTLET
+   ========================================================================== */
+.v200-graph-box {
+  width: 100%;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.10), rgba(6, 10, 18, 0.90));
+  border: 1px solid var(--border-brass);
+  border-radius: var(--radius-md);
+  padding: 8px;
+}
+.v200-graph-box svg {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+}
+.v200-svg-node {
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+.v200-svg-node:hover {
+  opacity: 0.85;
+}
+.v200-gau-card {
+  background: rgba(11, 18, 30, 0.94);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--crimson);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.v200-gau-card.passed {
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+.v200-gau-results {
+  margin-top: 8px;
+}
+.v200-dossier-preview {
+  background: rgba(8, 13, 22, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  max-height: 350px;
+  overflow-y: auto;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: #e2e8f0;
+}
+html[data-theme="daylight"] .v200-graph-box,
+html[data-theme="daylight"] .v200-gau-card,
+html[data-theme="daylight"] .v200-dossier-preview {
+  background: #ffffff;
+  color: #0f172a;
+}
