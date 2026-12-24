@@ -162,6 +162,7 @@
           <button id="btn-v190-intelai" class="btn-secondary mono" title="R&amp;AW/IB Intelligence AI, Media Pulse AI, Black-Swan Early Warning Radar &amp; Multi-Agent AI Matrix (Press F4)">🕵️ INTEL AI</button>
           <button id="btn-v200-sovereign" class="btn-guide mono" title="v20.0 43-Module Landmark: Live 8-Agent AI Topology, World Arc Director, Extreme Crisis Gauntlet &amp; HTML Dossier (Press F6)">💠 v20 APEX</button>
           <button id="btn-v205-hub" class="btn-primary mono" title="Master Feature Directory &amp; Engine/UX Diagnostics (Press / or F1)">🗂️ FEATURES</button>
+          <button id="btn-v210-liveops" class="btn-primary mono" title="Hand Over Full Operational Control to AI PM &amp; Open Live AI Window (Press F7)">🤖 FULL AI OPS</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -4687,6 +4688,64 @@
     </div>
   </div>
   <script src="ai_sovereign_v200.js"></script>
+    <!-- 51. FLOATING LIVE AI PRIME MINISTER OPERATIONS WINDOW (v21.0 — NON-BLOCKING PiP) -->
+  <aside id="v210-ai-window" class="v210-pip-window hidden" aria-label="AI Prime Minister Live Operations Window">
+    <div id="v210-drag-handle" class="v210-pip-header" title="Drag to move window">
+      <div class="v210-pip-title-wrap">
+        <span id="v210-live-dot" class="v210-dot"></span>
+        <strong class="mono" style="font-size:11.5px;letter-spacing:0.04em;">AI PM LIVE OPERATIONS</strong>
+      </div>
+      <div class="v210-pip-hdr-btns">
+        <select id="v210-persona-sel" class="v210-sel mono" title="Switch AI PM Archetype">
+          <option value="chanakya">Chanakya</option>
+          <option value="viksit">Viksit 2047</option>
+          <option value="fortress">Fortress</option>
+          <option value="antyodaya">Antyodaya</option>
+        </select>
+        <button type="button" id="btn-v210-min" class="v210-icon-btn mono" title="Minimize / Expand">—</button>
+        <button type="button" id="btn-v210-close" class="v210-icon-btn mono" title="Hide Window">✕</button>
+      </div>
+    </div>
+
+    <div class="v210-pip-body">
+      <div class="v210-ctrl-bar">
+        <button type="button" id="btn-v210-toggle-ops" class="v210-ops-pill mono active">FULL OPS: ON</button>
+        <div class="v210-spd-group">
+          <button type="button" id="btn-v210-sp-0" class="v210-spd-btn mono" title="Pause">❚❚</button>
+          <button type="button" id="btn-v210-sp-1" class="v210-spd-btn mono" title="1x Speed">1x</button>
+          <button type="button" id="btn-v210-sp-2" class="v210-spd-btn mono" title="2x Speed">2x</button>
+          <button type="button" id="btn-v210-sp-4" class="v210-spd-btn mono" title="4x Blitz">4x</button>
+          <button type="button" id="btn-v210-sp-8" class="v210-spd-btn mono" title="8x Hyper-Blitz">8x</button>
+          <button type="button" id="btn-v210-step" class="v210-spd-btn mono" title="Advance 1 Month">+1M</button>
+        </div>
+      </div>
+
+      <div id="v210-kpi-strip" class="v210-kpi-strip mono"></div>
+      <div id="v210-focus-line" class="v210-focus-line mono">AI PM ready — monitoring all 45 modules...</div>
+
+      <div id="v210-feed-filters" class="v210-filters">
+        <button type="button" class="v210-filt-btn active" data-v210-filt="all">ALL</button>
+        <button type="button" class="v210-filt-btn" data-v210-filt="crisis">CRISIS</button>
+        <button type="button" class="v210-filt-btn" data-v210-filt="economy">ECON</button>
+        <button type="button" class="v210-filt-btn" data-v210-filt="defence">DEF</button>
+        <button type="button" class="v210-filt-btn" data-v210-filt="tech">TECH</button>
+        <button type="button" class="v210-filt-btn" data-v210-filt="politics">POL</button>
+      </div>
+
+      <div id="v210-choice-feed" class="v210-choice-feed">
+        <div class="v210-empty mono">Give Full Operational Control and press 1x / 2x / 4x / +1M to watch every AI Prime Minister choice live.</div>
+      </div>
+
+      <div class="v210-pip-footer">
+        <span id="v210-choice-count" class="small-muted mono">0 choices logged</span>
+        <div class="v210-foot-btns">
+          <button type="button" id="btn-v210-export" class="v210-mini-btn mono">EXPORT</button>
+          <button type="button" id="btn-v210-handback" class="v210-mini-btn danger mono">TAKE OVER</button>
+        </div>
+      </div>
+    </div>
+  </aside>
   <script src="ux_engine_v205.js"></script>
+  <script src="ai_live_ops_v210.js"></script>
 </body>
 </html>

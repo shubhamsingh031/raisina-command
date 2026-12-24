@@ -1101,6 +1101,7 @@
     if (window.RaisinaAIFedV185) window.RaisinaAIFedV185.onPassiveTick();
     if (window.RaisinaAIIntelV190) window.RaisinaAIIntelV190.onPassiveTick();
     if (window.RaisinaAISovV200) window.RaisinaAISovV200.onPassiveTick();
+    if (window.RaisinaAILiveOpsV210) window.RaisinaAILiveOpsV210.onPassiveTick();
     if (window.RaisinaUXv205) window.RaisinaUXv205.onPassiveTick();
     let handledSpecial = window.RaisinaExpansion && window.RaisinaExpansion.onTick();
     if (!handledSpecial && window.RaisinaExpansionV13) handledSpecial = window.RaisinaExpansionV13.onEventTick();
@@ -1818,6 +1819,7 @@
     if (window.RaisinaAIFedV185) window.RaisinaAIFedV185.onRender();
     if (window.RaisinaAIIntelV190) window.RaisinaAIIntelV190.onRender();
     if (window.RaisinaAISovV200) window.RaisinaAISovV200.onRender();
+    if (window.RaisinaAILiveOpsV210) window.RaisinaAILiveOpsV210.onRender();
     if (window.RaisinaUXv205) window.RaisinaUXv205.onRender();
     if (window.RaisinaEngineV20) window.RaisinaEngineV20.onRender();
   }
@@ -2579,6 +2581,7 @@
     if (window.RaisinaAIFedV185) window.RaisinaAIFedV185.onInit();
     if (window.RaisinaAIIntelV190) window.RaisinaAIIntelV190.onInit();
     if (window.RaisinaAISovV200) window.RaisinaAISovV200.onInit();
+    if (window.RaisinaAILiveOpsV210) window.RaisinaAILiveOpsV210.onInit();
     if (window.RaisinaUXv205) window.RaisinaUXv205.onInit();
     const hasAuto = Boolean(localStorage.getItem(STORAGE_PREFIX + 'auto'));
     if (hasAuto && loadFromSlot('auto')) {
