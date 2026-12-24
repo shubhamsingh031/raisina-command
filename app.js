@@ -1101,6 +1101,7 @@
     if (window.RaisinaAIFedV185) window.RaisinaAIFedV185.onPassiveTick();
     if (window.RaisinaAIIntelV190) window.RaisinaAIIntelV190.onPassiveTick();
     if (window.RaisinaAISovV200) window.RaisinaAISovV200.onPassiveTick();
+    if (window.RaisinaUXv205) window.RaisinaUXv205.onPassiveTick();
     let handledSpecial = window.RaisinaExpansion && window.RaisinaExpansion.onTick();
     if (!handledSpecial && window.RaisinaExpansionV13) handledSpecial = window.RaisinaExpansionV13.onEventTick();
     if (!handledSpecial && window.RaisinaContentV25) handledSpecial = window.RaisinaContentV25.onEventTick();
@@ -1424,6 +1425,7 @@
   }
 
   function autoSave() {
+    if (window.__RAISINA_HEADLESS) return;
     if (saveToSlot('auto')) {
       $('rail-autosave-status').textContent = `SAVED ${formatDate(state.month)}`;
     }
@@ -1686,6 +1688,7 @@
   }
 
   function renderAll() {
+    if (window.__RAISINA_HEADLESS) return;
     if (window.RaisinaEngineV20) window.RaisinaEngineV20.beforeRender();
     const e = state.economy;
     const app = getApproval(state);
@@ -1815,6 +1818,7 @@
     if (window.RaisinaAIFedV185) window.RaisinaAIFedV185.onRender();
     if (window.RaisinaAIIntelV190) window.RaisinaAIIntelV190.onRender();
     if (window.RaisinaAISovV200) window.RaisinaAISovV200.onRender();
+    if (window.RaisinaUXv205) window.RaisinaUXv205.onRender();
     if (window.RaisinaEngineV20) window.RaisinaEngineV20.onRender();
   }
 
@@ -2575,6 +2579,7 @@
     if (window.RaisinaAIFedV185) window.RaisinaAIFedV185.onInit();
     if (window.RaisinaAIIntelV190) window.RaisinaAIIntelV190.onInit();
     if (window.RaisinaAISovV200) window.RaisinaAISovV200.onInit();
+    if (window.RaisinaUXv205) window.RaisinaUXv205.onInit();
     const hasAuto = Boolean(localStorage.getItem(STORAGE_PREFIX + 'auto'));
     if (hasAuto && loadFromSlot('auto')) {
       showToast('Restored your latest South Block Auto-Save.', 'info');

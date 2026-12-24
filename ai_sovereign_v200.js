@@ -227,6 +227,7 @@
     const t0 = performance.now();
     let res = null;
 
+    window.__RAISINA_HEADLESS = true;
     try {
       const s0 = B.getState();
       if (!s0.v160) s0.v160 = { mode: 'auto', persona: 'chanakya', maxActionsPerMonth: 3, deficitCap: 5.8, autoMacro: true, autoInbox: true, decisionsTaken: 0, inboxResolved: 0, log: [] };
@@ -269,6 +270,7 @@
         endFx: Math.round(end.economy.forex), endSeats: end.parliament.seats, endApp: app.toFixed(1), endSec: sec
       };
     } finally {
+      window.__RAISINA_HEADLESS = false;
       B.setState(JSON.parse(origSnap));
       if (window.RaisinaCore) window.RaisinaCore.sanitizeState(B.getState());
       B.clampAllState();

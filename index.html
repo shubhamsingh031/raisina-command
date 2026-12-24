@@ -161,6 +161,7 @@
           <button id="btn-v185-fedai" class="btn-secondary mono" title="6-Zone Federal Chief Ministers AI, Dalal Street FII/DII Sentiment AI, Live Debate Arena & 41-Module Inspector (Press F3)">🗺️ FED AI</button>
           <button id="btn-v190-intelai" class="btn-secondary mono" title="R&amp;AW/IB Intelligence AI, Media Pulse AI, Black-Swan Early Warning Radar &amp; Multi-Agent AI Matrix (Press F4)">🕵️ INTEL AI</button>
           <button id="btn-v200-sovereign" class="btn-guide mono" title="v20.0 43-Module Landmark: Live 8-Agent AI Topology, World Arc Director, Extreme Crisis Gauntlet &amp; HTML Dossier (Press F6)">💠 v20 APEX</button>
+          <button id="btn-v205-hub" class="btn-primary mono" title="Master Feature Directory &amp; Engine/UX Diagnostics (Press / or F1)">🗂️ FEATURES</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -4629,6 +4630,63 @@
     </div>
   </div>
   <script src="ai_intelligence_v190.js"></script>
+    <!-- 50. MASTER FEATURE DIRECTORY, UX SUPERVISOR & ENGINE DIAGNOSTICS MODAL (v20.5) -->
+  <div id="modal-v205" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v205-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v20.5 · 44 VERIFIED MODULES · UNIFIED FEATURE LAUNCHER &amp; UX/ENGINE SUPERVISOR (PRESS / OR F1)</span>
+          <h2 id="v205-title">Master Feature Directory, Hotkey Map &amp; UX / Engine Diagnostics</h2>
+        </div>
+        <button type="button" id="btn-close-v205" class="btn-icon" aria-label="Close Feature Directory">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v205-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v205-tab="directory">1. ALL FEATURES LAUNCHER</button>
+          <button type="button" class="layer-btn" data-v205-tab="uxhealth">2. UX &amp; ENGINE FIXES MONITOR</button>
+          <button type="button" class="layer-btn" data-v205-tab="hotkeys">3. COMPLETE HOTKEY MAP</button>
+        </div>
+
+        <!-- SUBVIEW 1: CATEGORIZED SEARCHABLE FEATURE LAUNCHER -->
+        <div id="v205-panel-directory" class="v25-subview">
+          <div class="v205-search-bar">
+            <input type="text" id="v205-search-input" class="cmd-input" placeholder="Search any feature, ministry, AI agent, or hotkey (e.g. 'quantum', 'gold', 'ai pm', 'bullet rail', '543')..." />
+            <span id="v205-match-count" class="badge badge-emerald mono">0 SUITES</span>
+          </div>
+          <div class="chronicle-filters" id="v205-cat-filters">
+            <button type="button" class="layer-btn active" data-v205-cat="all">ALL SUITES</button>
+            <button type="button" class="layer-btn" data-v205-cat="core">CORE &amp; REALISM</button>
+            <button type="button" class="layer-btn" data-v205-cat="economy">ECONOMY &amp; MARKETS</button>
+            <button type="button" class="layer-btn" data-v205-cat="defence">DEFENCE &amp; SECURITY</button>
+            <button type="button" class="layer-btn" data-v205-cat="politics">PARLIAMENT &amp; FEDERAL</button>
+            <button type="button" class="layer-btn" data-v205-cat="infra">INFRA, SPACE &amp; TECH</button>
+            <button type="button" class="layer-btn" data-v205-cat="ai">MULTI-AGENT AI (8)</button>
+          </div>
+          <div id="v205-feature-grid" class="v205-feature-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: LIVE UX & ENGINE OPTIMIZATION TELEMETRY -->
+        <div id="v205-panel-uxhealth" class="v25-subview hidden">
+          <div id="v205-ux-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Live runtime audit verifying Single-Modal Focus Guard, Headless Turbo Accelerator, Throttled Autosave, Post-AI Sanitizer, and Dock Pin Order.</span>
+            <div class="header-actions">
+              <button type="button" id="btn-v205-resync-dock" class="btn-secondary">RESYNC DOCK PINS</button>
+              <button type="button" id="btn-v205-full-heal" class="btn-primary">RUN 44-MODULE AUDIT &amp; HEAL ▶</button>
+            </div>
+          </div>
+          <div id="v205-ux-checks" class="v120-audit-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: COMPLETE KEYBOARD SHORTCUT MATRIX -->
+        <div id="v205-panel-hotkeys" class="v25-subview hidden">
+          <p class="small-muted">Click any command tile below to jump directly to that suite, or press its dedicated hotkey anywhere outside text inputs.</p>
+          <div id="v205-hotkeys-grid" class="v115-az-grid" style="max-height:420px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="ai_sovereign_v200.js"></script>
+  <script src="ux_engine_v205.js"></script>
 </body>
 </html>

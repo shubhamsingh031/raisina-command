@@ -27,6 +27,7 @@
       msg
     });
     if (errorLog.length > 50) errorLog.pop();
+    window.__RAISINA_HEADLESS = true;
     try { console.error(`[RaisinaCore:${modName}:${phase}]`, err); } catch {}
   }
 
@@ -389,6 +390,7 @@
         ticks++;
       }
     } finally {
+      window.__RAISINA_HEADLESS = false;
       // Restore exact pre-test state so player campaign is untouched
       const restored = JSON.parse(snapshot);
       B.setState(restored);

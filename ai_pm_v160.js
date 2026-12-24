@@ -502,6 +502,7 @@
     let res = null;
 
     benchmarkSilent = true;
+    window.__RAISINA_HEADLESS = true;
     try {
       const s0 = B.getState();
       const startGdp = s0.economy.gdp;
@@ -559,6 +560,7 @@
       };
     } finally {
       benchmarkSilent = false;
+      window.__RAISINA_HEADLESS = false;
       B.setState(JSON.parse(origSnap));
       if (window.RaisinaCore) window.RaisinaCore.sanitizeState(B.getState());
       B.clampAllState();

@@ -165,6 +165,7 @@
     const checkpoints = [];
     let summary = null;
 
+    window.__RAISINA_HEADLESS = true;
     try {
       const s0 = B.getState();
       if (!s0.v160) s0.v160 = { mode: 'auto', persona: 'chanakya', maxActionsPerMonth: 2, deficitCap: 5.6, autoMacro: true, autoInbox: true, decisionsTaken: 0, inboxResolved: 0, log: [] };
@@ -222,6 +223,7 @@
         checkpoints
       };
     } finally {
+      window.__RAISINA_HEADLESS = false;
       B.setState(JSON.parse(origSnap));
       if (window.RaisinaCore) window.RaisinaCore.sanitizeState(B.getState());
       B.clampAllState();

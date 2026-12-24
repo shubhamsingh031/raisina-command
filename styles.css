@@ -6203,3 +6203,74 @@ html[data-theme="daylight"] .v200-dossier-preview {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   UX OVERHAUL & FEATURE HUB v20.5 — SINGLE-MODAL POLISH, ACCESSIBILITY & HUB
+   ========================================================================== */
+.modal-backdrop .modal-card {
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+}
+.modal-backdrop .modal-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--saffron) !important;
+  outline-offset: 2px;
+}
+body.v205-modal-open {
+  overflow: hidden;
+}
+
+.v205-search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.v205-search-bar input {
+  flex: 1;
+  min-width: 240px;
+}
+
+.v205-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+  gap: 9px;
+  max-height: 390px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.v205-feat-card {
+  background: rgba(11, 18, 30, 0.94);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  text-align: left;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  transition: border-color 0.14s ease, transform 0.14s ease, background 0.14s ease;
+}
+.v205-feat-card:hover {
+  border-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.10);
+  transform: translateY(-1px);
+}
+.v205-feat-card.cat-ai { border-left-color: #34d399; }
+.v205-feat-card.cat-economy { border-left-color: #fbbf24; }
+.v205-feat-card.cat-defence { border-left-color: #f87171; }
+.v205-feat-card.cat-politics { border-left-color: #a78bfa; }
+.v205-feat-card.cat-infra { border-left-color: #38bdf8; }
+
+html[data-theme="daylight"] .v205-feat-card {
+  background: #ffffff;
+  color: #0f172a;
+}
