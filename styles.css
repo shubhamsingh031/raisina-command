@@ -6033,3 +6033,50 @@ html[data-theme="daylight"] .v180-cen-box {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   FEDERAL CM AI & DEBATE ARENA v18.5 — 6-ZONE CMs, FII/DII & 5-ROUND DEBATE
+   ========================================================================== */
+.v185-cm-card {
+  background: rgba(11, 18, 30, 0.93);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.v185-cm-card.aligned {
+  border-color: rgba(16, 185, 129, 0.52);
+  border-top-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+.v185-cm-card.friction {
+  border-color: rgba(239, 68, 68, 0.55);
+  border-top-color: var(--crimson);
+  background: rgba(239, 68, 68, 0.08);
+}
+.v185-round-card {
+  background: rgba(11, 18, 30, 0.94);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 11px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.v185-round-card.pm-win {
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+.v185-round-card.opp-win {
+  border-left-color: var(--crimson);
+  background: rgba(239, 68, 68, 0.08);
+}
+html[data-theme="daylight"] .v185-cm-card,
+html[data-theme="daylight"] .v185-round-card {
+  background: #ffffff;
+  color: #0f172a;
+}

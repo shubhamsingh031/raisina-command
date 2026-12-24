@@ -158,6 +158,7 @@
           <button id="btn-v165-council" class="btn-secondary mono" title="AI Cabinet Council, Natural-Language PM Orders, Election AI & Custom Brain (Press ')">🧠 AI COUNCIL</button>
           <button id="btn-v170-worldai" class="btn-secondary mono" title="Rival Foreign Leaders AI, 5-Year AI Horizon, Self-Learning Memory & Human vs AI Scorecard (Press `)">🌍 WORLD AI</button>
           <button id="btn-v180-oppai" class="btn-guide mono" title="v18.0 40-Module Landmark: Opposition Leader AI, Floor Warfare, AI Speech Studio & 2047 Century Simulator (Press F2)">🏛️ OPP AI</button>
+          <button id="btn-v185-fedai" class="btn-secondary mono" title="6-Zone Federal Chief Ministers AI, Dalal Street FII/DII Sentiment AI, Live Debate Arena & 41-Module Inspector (Press F3)">🗺️ FED AI</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -4358,6 +4359,89 @@
     </div>
   </div>
   <script src="ai_geopolitics_v170.js"></script>
+    <!-- 47. 6-ZONE FEDERAL CM AI, FII/DII MARKET AI, DEBATE ARENA & 41-MODULE INSPECTOR MODAL (v18.5) -->
+  <div id="modal-v185" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v185-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v18.5 · 41 MODULES · 6-ZONE FEDERAL CM AI · FII/DII MARKET AI · DEBATE ARENA (PRESS F3)</span>
+          <h2 id="v185-title">Federal Chief Ministers AI, Dalal Street Sentiment AI &amp; National Debate Arena</h2>
+        </div>
+        <button type="button" id="btn-close-v185" class="btn-icon" aria-label="Close Federal AI Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v185-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v185-tab="cmai">1. 6-ZONE FEDERAL CM AI</button>
+          <button type="button" class="layer-btn" data-v185-tab="mktai">2. FII / DII MARKET AI</button>
+          <button type="button" class="layer-btn" data-v185-tab="debate">3. AI PM VS OPP DEBATE</button>
+          <button type="button" class="layer-btn" data-v185-tab="release">4. 41-MODULE RELEASE AUDIT</button>
+        </div>
+
+        <!-- SUBVIEW 1: 6-ZONE AUTONOMOUS CHIEF MINISTERS AI -->
+        <div id="v185-panel-cmai" class="v25-subview">
+          <div id="v185-cm-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Six autonomous state-bloc Chief Ministers track 16th FC Devolution, GST, Inflation, and Infra Capex—hosting State Investor Summits when aligned (&ge; 72%) or escalating fiscal disputes when alienated (&lt; 45%).
+          </p>
+          <div id="v185-cm-grid" class="tenders-grid"></div>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Inter-State Council &amp; Chief Minister AI Wire</h3>
+              <span id="v185-cm-count" class="badge badge-blue mono">0 DISPATCHES</span>
+            </div>
+            <div id="v185-cm-log" class="scroll-list" style="max-height:130px;">
+              <div class="alert-item sev-good"><span class="item-body mono">Inter-State Council monitoring all 6 regional CM blocs automatically.</span></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- SUBVIEW 2: DALAL STREET FII VS DII SENTIMENT AI -->
+        <div id="v185-panel-mktai" class="v25-subview hidden">
+          <div id="v185-mkt-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Institutional Capital Sentiment Oscillators</h3>
+                <span id="v185-mkt-badge" class="badge badge-emerald mono">BULLISH</span>
+              </div>
+              <div id="v185-mkt-meters" class="meter-group"></div>
+              <p class="small-muted">
+                Sustaining combined FII + DII Sentiment &ge; 72 triggers passive monthly Sensex compounding and Forex inflows. Risk-Off (&lt; 42) triggers FII capital outflows until stabilized.
+              </p>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Mint Road &amp; Dalal Street Stabilization Levers</h3>
+                <span class="mono panel-meta">CAPITAL FLOWS</span>
+              </div>
+              <div id="v185-mkt-actions" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 3: LIVE 5-ROUND AI PM VS OPPOSITION AI DEBATE ARENA -->
+        <div id="v185-panel-debate" class="v25-subview hidden">
+          <div id="v185-deb-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Stage a live 5-round televised national debate scored against your real Macro, CPI, Defence, Federal, and 2047 metrics vs. the Autonomous Opposition AI.</span>
+            <button type="button" id="btn-v185-run-debate" class="btn-primary">STAGE 5-ROUND NATIONAL DEBATE ▶</button>
+          </div>
+          <div id="v185-deb-stage" class="action-card-list" style="max-height:385px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+
+        <!-- SUBVIEW 4: 41-MODULE AI ECOSYSTEM & RELEASE INSPECTOR -->
+        <div id="v185-panel-release" class="v25-subview hidden">
+          <div id="v185-rel-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Verifies full 41-module stack cohesion across Core Engine, Autonomous PM, Cabinet Council, World AI, Opposition AI, and Federal AI.</span>
+            <button type="button" id="btn-v185-export-snap" class="btn-primary">EXPORT 41-MODULE SNAPSHOT (.JSON)</button>
+          </div>
+          <div id="v185-rel-checks" class="v120-audit-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="ai_parliament_v180.js"></script>
+  <script src="ai_federal_v185.js"></script>
 </body>
 </html>
