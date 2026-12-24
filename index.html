@@ -157,6 +157,7 @@
           <button id="btn-v160-aipm" class="btn-guide mono" title="Autonomous AI Prime Minister & Co-Pilot Brain (Press \)">🤖 AI PM: OFF</button>
           <button id="btn-v165-council" class="btn-secondary mono" title="AI Cabinet Council, Natural-Language PM Orders, Election AI & Custom Brain (Press ')">🧠 AI COUNCIL</button>
           <button id="btn-v170-worldai" class="btn-secondary mono" title="Rival Foreign Leaders AI, 5-Year AI Horizon, Self-Learning Memory & Human vs AI Scorecard (Press `)">🌍 WORLD AI</button>
+          <button id="btn-v180-oppai" class="btn-guide mono" title="v18.0 40-Module Landmark: Opposition Leader AI, Floor Warfare, AI Speech Studio & 2047 Century Simulator (Press F2)">🏛️ OPP AI</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -4252,6 +4253,111 @@
     </div>
   </div>
   <script src="ai_cabinet_v165.js"></script>
+    <!-- 46. AUTONOMOUS OPPOSITION AI, FLOOR WARFARE, SPEECH STUDIO & 2047 SIMULATOR MODAL (v18.0) -->
+  <div id="modal-v180" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v180-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v18.0 · 40-MODULE LANDMARK · OPPOSITION AI · FLOOR WARFARE · AI SPEECH STUDIO · 2047 SIMULATOR</span>
+          <h2 id="v180-title">Autonomous Opposition AI, Lok Sabha Floor Warfare &amp; 2047 Era Simulator</h2>
+        </div>
+        <button type="button" id="btn-close-v180" class="btn-icon" aria-label="Close Opposition AI Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v180-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v180-tab="opp">1. OPPOSITION LEADER AI</button>
+          <button type="button" class="layer-btn" data-v180-tab="floor">2. LOK SABHA FLOOR WARFARE</button>
+          <button type="button" class="layer-btn" data-v180-tab="speech">3. AI PM SPEECH STUDIO</button>
+          <button type="button" class="layer-btn" data-v180-tab="century">4. VIKSIT 2047 SIMULATOR</button>
+        </div>
+
+        <!-- SUBVIEW 1: AUTONOMOUS OPPOSITION LEADER AI -->
+        <div id="v180-panel-opp" class="v25-subview">
+          <div id="v180-opp-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Opposition Alliance AI Tactical Posture</h3>
+                <span id="v180-opp-posture" class="badge badge-saffron mono">ISSUE BLITZ</span>
+              </div>
+              <div id="v180-opp-card" class="v180-opp-profile"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>PMO Counter-Campaign Directives</h3>
+                <span class="mono panel-meta">ZERO-POPUP</span>
+              </div>
+              <div id="v180-opp-counters" class="action-card-list"></div>
+            </article>
+          </div>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Opposition AI Campaign &amp; Parliamentary Intercepts</h3>
+              <span id="v180-opp-count" class="badge badge-blue mono">0 MOVES</span>
+            </div>
+            <div id="v180-opp-log" class="scroll-list" style="max-height:135px;">
+              <div class="alert-item sev-good"><span class="item-body mono">Sansad Floor Desk active — Opposition AI moves and AI PM rebuttals appear here automatically.</span></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- SUBVIEW 2: LOK SABHA FLOOR WARFARE & CONFIDENCE VOTES -->
+        <div id="v180-panel-floor" class="v25-subview hidden">
+          <div id="v180-fl-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Sansad Bhavan Floor Arithmetic &amp; Productivity</h3>
+                <span class="mono panel-meta">543 SEATS</span>
+              </div>
+              <div id="v180-fl-bar" class="meter-group"></div>
+              <div class="divider"></div>
+              <div id="v180-fl-actions" class="action-card-list"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Parliamentary Division &amp; Floor Test Record</h3>
+                <span class="badge badge-emerald mono">LIVE LEDGER</span>
+              </div>
+              <div id="v180-fl-history" class="scroll-list" style="max-height:310px;"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 3: DYNAMIC AI PM SPEECH & PRESS BRIEFING STUDIO -->
+        <div id="v180-panel-speech" class="v25-subview hidden">
+          <div class="atlas-toolbar">
+            <div class="v95-stance-group" id="v180-sp-type-group">
+              <button type="button" class="v95-stance-btn active" data-sp-type="lok_sabha">LOK SABHA REBUTTAL</button>
+              <button type="button" class="v95-stance-btn" data-sp-type="press">NATIONAL PRESS Q&amp;A</button>
+              <button type="button" class="v95-stance-btn" data-sp-type="summit">GLOBAL SUMMIT KEYNOTE</button>
+            </div>
+            <div class="header-actions">
+              <button type="button" id="btn-v180-sp-gen" class="btn-primary">SYNTHESIZE LIVE BRIEF ▶</button>
+              <button type="button" id="btn-v180-sp-copy" class="btn-secondary">COPY TEXT</button>
+              <button type="button" id="btn-v180-sp-export" class="btn-ghost">EXPORT (.TXT)</button>
+            </div>
+          </div>
+          <div id="v180-sp-output" class="v180-speech-sheet"></div>
+        </div>
+
+        <!-- SUBVIEW 4: MULTI-DECADE VIKSIT 2047 AUTONOMOUS AI SIMULATOR -->
+        <div id="v180-panel-century" class="v25-subview hidden">
+          <div id="v180-cen-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Non-destructive multi-decade sandbox: lets your active AI PM archetype govern India for 10, 21 (to 2047), or 30 years, then restores your exact live campaign automatically.</span>
+            <div class="header-actions">
+              <button type="button" id="btn-v180-cen-10y" class="btn-secondary">10-YR (120 MO) ▶</button>
+              <button type="button" id="btn-v180-cen-2047" class="btn-primary">VIKSIT 2047 (252 MO) ▶▶</button>
+              <button type="button" id="btn-v180-cen-50y" class="btn-secondary">30-YR ERA (360 MO) ▶▶</button>
+            </div>
+          </div>
+          <div id="v180-cen-output" class="v180-cen-box"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="ai_geopolitics_v170.js"></script>
+  <script src="ai_parliament_v180.js"></script>
 </body>
 </html>

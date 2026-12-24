@@ -5972,3 +5972,64 @@ html[data-theme="daylight"] .v170-vs-card {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   OPPOSITION AI & 2047 SIMULATOR v18.0 — PARLIAMENT WARFARE & ERA CHECKPOINTS
+   ========================================================================== */
+.v180-opp-profile {
+  background: rgba(8, 13, 22, 0.85);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--crimson);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v180-speech-sheet {
+  background: linear-gradient(180deg, rgba(14, 21, 34, 0.96), rgba(8, 13, 22, 0.98));
+  border: 1px solid var(--border-brass-strong);
+  border-left: 4px solid var(--saffron);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: #f3ede0;
+  max-height: 390px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.v180-cen-box {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-radius: var(--radius-md);
+  padding: 13px 15px;
+  max-height: 360px;
+  overflow-y: auto;
+}
+.v180-cen-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+}
+.v180-cen-table th,
+.v180-cen-table td {
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 7px 9px;
+  text-align: left;
+}
+.v180-cen-table th {
+  color: var(--brass-accent);
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+}
+html[data-theme="daylight"] .v180-opp-profile,
+html[data-theme="daylight"] .v180-speech-sheet,
+html[data-theme="daylight"] .v180-cen-box {
+  background: #ffffff;
+  color: #0f172a;
+}
