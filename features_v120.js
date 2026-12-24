@@ -177,7 +177,8 @@
     ['33 Water/6G v13.5', () => Boolean(window.RaisinaFeaturesV135)],
     ['34 Space/H2 v14.0', () => Boolean(window.RaisinaFeaturesV140)],
     ['35 Quantum v14.5',  () => Boolean(window.RaisinaFeaturesV145)],
-    ['36 Core v15.0',     () => Boolean(window.RaisinaCore)]
+    ['36 Core v15.0',     () => Boolean(window.RaisinaCore)],
+    ['37 AI PM v16.0',    () => Boolean(window.RaisinaAIPM)]
   ];
 
   let activeV120Tab = 'telemetry';

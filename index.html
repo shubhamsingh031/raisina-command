@@ -154,6 +154,7 @@
           <button id="btn-v140-orbital" class="btn-guide mono" title="Bharatiya Antariksh Station (BAS), Green Hydrogen, 7 Bullet Rail Corridors & Cross-Module Quick-Sweep (Press -)">🚀 SPACE &amp; H2</button>
           <button id="btn-v145-quantum" class="btn-secondary mono" title="National Quantum Mission, 16th Finance Commission Devolution, Narrative Command & Challenge Mutators (Press ,)">⚛️ QUANTUM</button>
           <button id="btn-v150-core" class="btn-secondary mono" title="Engine Core v15.0: Fault Isolation, Tick Profiler, State Sanitizer & AI-PM Control Plane (Press .)">🛠️ CORE</button>
+          <button id="btn-v160-aipm" class="btn-guide mono" title="Autonomous AI Prime Minister & Co-Pilot Brain (Press \)">🤖 AI PM: OFF</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -3926,6 +3927,122 @@
     </div>
   </div>
   <script src="features_v145.js"></script>
+    <!-- 43. AUTONOMOUS AI PRIME MINISTER COMMAND MODAL (v16.0) -->
+  <div id="modal-v160" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v160-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v16.0 · 37 MODULES · AUTONOMOUS AI PRIME MINISTER · UTILITY DECISION ENGINE (PRESS \)</span>
+          <h2 id="v160-title">Autonomous AI Prime Minister, Decision Brain &amp; Benchmark Arena</h2>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="btn-v160-spectate-4x" class="btn-primary">WATCH AI (4X) ▶</button>
+          <button type="button" id="btn-v160-spectate-8x" class="btn-secondary">TURBO AI (8X) ▶▶</button>
+          <button type="button" id="btn-close-v160" class="btn-icon" aria-label="Close AI PM Modal">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v160-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v160-tab="control">1. AI CONTROL &amp; ARCHETYPES</button>
+          <button type="button" class="layer-btn" data-v160-tab="brain">2. LIVE DECISION BRAIN</button>
+          <button type="button" class="layer-btn" data-v160-tab="log">3. REASONING TRANSCRIPT</button>
+          <button type="button" class="layer-btn" data-v160-tab="arena">4. 60-MO AI ARENA</button>
+        </div>
+
+        <!-- SUBVIEW 1: AI PM MODE, ARCHETYPES & GUARDRAILS -->
+        <div id="v160-panel-control" class="v25-subview">
+          <div id="v160-ctrl-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Executive Authority Mode:</span>
+            <div class="v95-stance-group" id="v160-mode-group">
+              <button type="button" class="v95-stance-btn active" data-ai-mode="off">MANUAL (OFF)</button>
+              <button type="button" class="v95-stance-btn" data-ai-mode="copilot">CO-PILOT (ADVISE)</button>
+              <button type="button" class="v95-stance-btn" data-ai-mode="auto">AUTONOMOUS PM (FULL AUTO)</button>
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Select AI Prime Minister Archetype</h3>
+                <span class="mono panel-meta">UTILITY WEIGHTS</span>
+              </div>
+              <div id="v160-persona-grid" class="action-card-list"></div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Executive Guardrails &amp; Cadence</h3>
+                <span class="mono panel-meta">ZERO-POPUP SAFE</span>
+              </div>
+              <div class="slider-row">
+                <div class="slider-head"><label for="v160-actions-slider">Max Directives Executed / Month</label><span id="v160-actions-val" class="mono">2 / mo</span></div>
+                <input type="range" id="v160-actions-slider" min="1" max="4" step="1" value="2" />
+              </div>
+              <div class="slider-row">
+                <div class="slider-head"><label for="v160-defcap-slider">Fiscal Deficit Spending Ceiling</label><span id="v160-defcap-val" class="mono">5.6%</span></div>
+                <input type="range" id="v160-defcap-slider" min="4.4" max="7.0" step="0.2" value="5.6" />
+              </div>
+              <div class="divider"></div>
+              <div class="action-card-list">
+                <div class="v160-toggle-row">
+                  <div>
+                    <strong style="font-size:12.5px;">Auto-Tune Budget, Tax, RBI &amp; Doctrines</strong>
+                    <div class="small-muted">Smoothly aligns North Block sliders, 16th FC &amp; 3 Doctrines to archetype.</div>
+                  </div>
+                  <button type="button" id="btn-v160-tog-macro" class="auto-toggle-btn on">ON</button>
+                </div>
+                <div class="v160-toggle-row">
+                  <div>
+                    <strong style="font-size:12.5px;">Auto-Resolve Zero-Popup PM Inbox</strong>
+                    <div class="small-muted">Silently picks best Cabinet briefing response in Autonomous mode.</div>
+                  </div>
+                  <button type="button" id="btn-v160-tog-inbox" class="auto-toggle-btn on">ON</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 2: LIVE UTILITY-SCORED DECISION BRAIN -->
+        <div id="v160-panel-brain" class="v25-subview hidden">
+          <div id="v160-brain-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Live utility-scored candidate queue evaluated across all 36 modules for the current month. Click any directive to execute immediately, or run a full AI cycle.</span>
+            <button type="button" id="btn-v160-step-ai" class="btn-primary">EXECUTE AI PM CYCLE NOW ▶</button>
+          </div>
+          <div id="v160-candidates-list" class="action-card-list" style="max-height:390px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+
+        <!-- SUBVIEW 3: AI CABINET REASONING TRANSCRIPT -->
+        <div id="v160-panel-log" class="v25-subview hidden">
+          <div id="v160-log-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Complete audit trail of every autonomous directive, macro adjustment, and Inbox dispatch resolved by the AI Prime Minister.</span>
+            <div class="header-actions">
+              <button type="button" id="btn-v160-export-log" class="btn-secondary">EXPORT TRANSCRIPT (.TXT)</button>
+              <button type="button" id="btn-v160-clear-log" class="btn-ghost">CLEAR LOG</button>
+            </div>
+          </div>
+          <div id="v160-log-list" class="scroll-list" style="max-height:390px;"></div>
+        </div>
+
+        <!-- SUBVIEW 4: NON-DESTRUCTIVE 60-MO AI PM BENCHMARK ARENA -->
+        <div id="v160-panel-arena" class="v25-subview hidden">
+          <div id="v160-arena-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Sandboxed multi-year simulation: snapshots your live campaign, lets the AI PM govern for 3–5 years, grades performance, and restores your exact state automatically.</span>
+            <div class="header-actions">
+              <button type="button" id="btn-v160-bench-one" class="btn-primary">60-MO SOLO BENCHMARK ▶</button>
+              <button type="button" id="btn-v160-bench-all" class="btn-secondary">COMPARE ALL 4 ARCHETYPES (36-MO) ▶▶</button>
+            </div>
+          </div>
+          <div id="v160-arena-results" class="two-col-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="engine_core_v150.js"></script>
+  <script src="ai_pm_v160.js"></script>
 </body>
 </html>

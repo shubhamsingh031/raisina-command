@@ -5701,3 +5701,109 @@ html[data-theme="daylight"] .v145-mutator-card {
   background: #ffffff;
   color: #0f172a;
 }
+
+/* ==========================================================================
+   AUTONOMOUS AI PM v16.0 — ARCHETYPES, DECISION BRAIN, TRANSCRIPT & ARENA
+   ========================================================================== */
+#btn-v160-aipm.ai-mode-auto {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.28), rgba(14, 165, 233, 0.25)) !important;
+  border-color: rgba(16, 185, 129, 0.78) !important;
+  color: #a7f3d0 !important;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.26);
+}
+#btn-v160-aipm.ai-mode-copilot {
+  background: rgba(56, 189, 248, 0.18) !important;
+  border-color: rgba(56, 189, 248, 0.65) !important;
+  color: #bae6fd !important;
+}
+
+.v160-persona-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--steel-blue);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  text-align: left;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+.v160-persona-card:hover {
+  border-color: var(--border-brass);
+}
+.v160-persona-card.active {
+  border-color: rgba(245, 158, 11, 0.72);
+  border-left-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.12);
+}
+
+.v160-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: rgba(11, 18, 30, 0.86);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 9px 11px;
+}
+
+.v160-cand-row {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 10px 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.v160-cand-row.urgent {
+  border-left-color: var(--crimson);
+  background: rgba(239, 68, 68, 0.08);
+}
+.v160-cand-row.high {
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.07);
+}
+.v160-score-pill {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: rgba(245, 158, 11, 0.16);
+  color: #fde68a;
+  border: 1px solid rgba(245, 158, 11, 0.45);
+}
+
+.v160-arena-card {
+  background: rgba(11, 18, 30, 0.94);
+  border: 1px solid var(--border-brass);
+  border-top: 3px solid var(--emerald);
+  border-radius: var(--radius-md);
+  padding: 13px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v160-arena-card.winner {
+  border-color: var(--saffron);
+  border-top-color: var(--saffron);
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.12), rgba(11, 18, 30, 0.95));
+}
+
+html[data-theme="daylight"] .v160-persona-card,
+html[data-theme="daylight"] .v160-toggle-row,
+html[data-theme="daylight"] .v160-cand-row,
+html[data-theme="daylight"] .v160-arena-card {
+  background: #ffffff;
+  color: #0f172a;
+}
+html[data-theme="daylight"] .v160-score-pill {
+  color: #92400e;
+}
