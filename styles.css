@@ -5807,3 +5807,98 @@ html[data-theme="daylight"] .v160-arena-card {
 html[data-theme="daylight"] .v160-score-pill {
   color: #92400e;
 }
+
+/* ==========================================================================
+   AI CABINET COUNCIL v16.5 — LIVE THOUGHT RIBBON, MINISTERS & NL CONSOLE
+   ========================================================================== */
+.war-room-shell.has-ai-ribbon {
+  grid-template-rows: auto auto auto 1fr var(--ticker-height) !important;
+}
+.v165-ai-ribbon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 4px 14px;
+  background: linear-gradient(90deg, rgba(16, 185, 129, 0.14), rgba(11, 18, 30, 0.96) 45%, rgba(56, 189, 248, 0.12));
+  border-bottom: 1px solid rgba(16, 185, 129, 0.35);
+  z-index: 18;
+  flex-wrap: wrap;
+}
+.v165-ai-ribbon.hidden {
+  display: none !important;
+}
+.v165-ribbon-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+}
+.v165-rib-thought {
+  font-size: 11px;
+  color: #d1fae5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.v165-ribbon-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+.v165-ribbon-actions > button {
+  padding: 2px 8px !important;
+  font-size: 10px !important;
+  height: 22px !important;
+}
+
+.v165-minister-card {
+  background: rgba(11, 18, 30, 0.94);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v165-minister-card.sev-urgent {
+  border-left-color: var(--crimson);
+  background: rgba(239, 68, 68, 0.08);
+}
+.v165-minister-card.sev-watch {
+  border-left-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.07);
+}
+.v165-minister-card.sev-ok {
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.07);
+}
+
+.v165-nl-bar {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+.v165-nl-bar input {
+  flex: 1;
+  min-width: 240px;
+}
+.v165-quick-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+html[data-theme="daylight"] .v165-ai-ribbon,
+html[data-theme="daylight"] .v165-minister-card {
+  background: #ffffff;
+  color: #0f172a;
+}
+html[data-theme="daylight"] .v165-rib-thought {
+  color: #065f46;
+}

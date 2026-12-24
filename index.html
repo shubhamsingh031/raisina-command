@@ -155,6 +155,7 @@
           <button id="btn-v145-quantum" class="btn-secondary mono" title="National Quantum Mission, 16th Finance Commission Devolution, Narrative Command & Challenge Mutators (Press ,)">⚛️ QUANTUM</button>
           <button id="btn-v150-core" class="btn-secondary mono" title="Engine Core v15.0: Fault Isolation, Tick Profiler, State Sanitizer & AI-PM Control Plane (Press .)">🛠️ CORE</button>
           <button id="btn-v160-aipm" class="btn-guide mono" title="Autonomous AI Prime Minister & Co-Pilot Brain (Press \)">🤖 AI PM: OFF</button>
+          <button id="btn-v165-council" class="btn-secondary mono" title="AI Cabinet Council, Natural-Language PM Orders, Election AI & Custom Brain (Press ')">🧠 AI COUNCIL</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -167,6 +168,20 @@
       <div id="exec-dock-slots" class="exec-dock-slots"></div>
       <div class="dock-right">
         <span id="dock-session-pill" class="dock-status-pill mono">READY</span>
+      </div>
+    </div>
+
+    <!-- LIVE AI PM THOUGHT RIBBON (v16.5 — visible when AI PM is AUTO or CO-PILOT) -->
+    <div id="v165-ai-ribbon" class="v165-ai-ribbon hidden" role="status" aria-live="polite">
+      <div class="v165-ribbon-left">
+        <span id="v165-rib-mode" class="badge badge-emerald mono">AI AUTO</span>
+        <span id="v165-rib-phase" class="badge badge-saffron mono">GROWTH SPRINT</span>
+        <span id="v165-rib-thought" class="v165-rib-thought mono">AI PM standing by — scanning 38 modules...</span>
+      </div>
+      <div class="v165-ribbon-actions">
+        <button type="button" id="btn-v165-rib-step" class="btn-ghost mono">STEP AI ▶</button>
+        <button type="button" id="btn-v165-rib-toggle" class="btn-ghost mono">PAUSE AI</button>
+        <button type="button" id="btn-v165-rib-open" class="btn-ghost mono">COUNCIL</button>
       </div>
     </div>
 
@@ -4043,6 +4058,127 @@
     </div>
   </div>
   <script src="engine_core_v150.js"></script>
+    <!-- 44. AI CABINET COUNCIL, NL PM ORDERS & ELECTION AI MODAL (v16.5) -->
+  <div id="modal-v165" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v165-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v16.5 · 38 MODULES · 4-MINISTER AI COUNCIL · NL DIRECTIVES · ELECTION AI (PRESS ')</span>
+          <h2 id="v165-title">AI Cabinet Council, Natural-Language PM Orders &amp; Custom Brain Studio</h2>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="btn-v165-approve-all" class="btn-primary">APPROVE CONSENSUS MOTIONS ▶</button>
+          <button type="button" id="btn-close-v165" class="btn-icon" aria-label="Close AI Council Modal">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v165-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v165-tab="council">1. 4-MINISTER AI COUNCIL</button>
+          <button type="button" class="layer-btn" data-v165-tab="orders">2. NATURAL-LANGUAGE PM ORDERS</button>
+          <button type="button" class="layer-btn" data-v165-tab="election">3. PRE-ELECTION WAR AI</button>
+          <button type="button" class="layer-btn" data-v165-tab="custom">4. CUSTOM AI BRAIN WEIGHTS</button>
+        </div>
+
+        <!-- SUBVIEW 1: 4-MINISTER AI CABINET DEBATE CHAMBER -->
+        <div id="v165-panel-council" class="v25-subview">
+          <div id="v165-coun-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Four autonomous Cabinet Ministers audit live national telemetry every month, flag bottlenecks in their domains, and submit competing motions. Approve individual motions or enact all consensus picks at once.
+          </p>
+          <div id="v165-ministers-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 2: OFFLINE NATURAL-LANGUAGE PMO COMMAND CONSOLE -->
+        <div id="v165-panel-orders" class="v25-subview hidden">
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Issue Plain-English Executive Order to Your AI PM</h3>
+              <span class="badge badge-emerald mono">100% OFFLINE PARSER</span>
+            </div>
+            <p class="small-muted">
+              Type a strategic order below (e.g., <em>"crush inflation"</em>, <em>"prepare for war"</em>, <em>"win the next election"</em>, <em>"boost gdp and tech"</em>, <em>"fix all crises"</em>, <em>"cut deficit"</em>, <em>"switch to fortress auto"</em>) and the AI PM will immediately translate and execute it across relevant ministries.
+            </p>
+            <div class="v165-nl-bar">
+              <input type="text" id="v165-nl-input" class="cmd-input" placeholder="Type executive directive for your AI PM (e.g. 'crush inflation and boost cyber')..." />
+              <button type="button" id="btn-v165-nl-send" class="btn-primary">EXECUTE ORDER ▶</button>
+            </div>
+            <div class="v165-quick-chips" id="v165-quick-chips">
+              <button type="button" class="v95-stance-btn" data-nl-cmd="fix all crises">FIX ALL CRISES</button>
+              <button type="button" class="v95-stance-btn" data-nl-cmd="crush inflation">CRUSH INFLATION</button>
+              <button type="button" class="v95-stance-btn" data-nl-cmd="boost gdp and tech">BOOST GDP &amp; TECH</button>
+              <button type="button" class="v95-stance-btn" data-nl-cmd="prepare for war">PREPARE FOR WAR</button>
+              <button type="button" class="v95-stance-btn" data-nl-cmd="win the next election">WIN NEXT ELECTION</button>
+              <button type="button" class="v95-stance-btn" data-nl-cmd="cut fiscal deficit">CUT DEFICIT</button>
+              <button type="button" class="v95-stance-btn" data-nl-cmd="boost space and quantum">SPACE &amp; QUANTUM</button>
+            </div>
+          </article>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>PMO Directive Execution History</h3>
+              <span id="v165-nl-count" class="badge badge-blue mono">0 ORDERS</span>
+            </div>
+            <div id="v165-nl-log" class="scroll-list" style="max-height:240px;">
+              <div class="alert-item sev-good"><span class="item-body mono">AI Secretariat listening. Enter an order above or tap any preset chip.</span></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- SUBVIEW 3: AUTONOMOUS PRE-ELECTION WAR-ROOM AI -->
+        <div id="v165-panel-election" class="v25-subview hidden">
+          <div id="v165-el-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Election Cycle Auto-Shift Policy</h3>
+                <button type="button" id="btn-v165-el-toggle" class="auto-toggle-btn on">AUTO-SHIFT ON</button>
+              </div>
+              <p class="small-muted">
+                When enabled, the AI PM automatically detects the final <strong>12 months before every 5-year General Election</strong> and engages <strong>Pre-Election Victory Mode</strong>: holding GST low, cooling CPI, shoring up Regional Allies, and targeting vulnerable voter blocs.
+              </p>
+              <div id="v165-el-demographics" class="meter-group"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Immediate Electoral Blitz Directives</h3>
+                <span id="v165-el-status" class="badge badge-saffron mono">TERM CYCLE</span>
+              </div>
+              <div id="v165-el-actions" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 4: CUSTOM 6-AXIS AI UTILITY WEIGHT STUDIO -->
+        <div id="v165-panel-custom" class="v25-subview hidden">
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Tune Custom AI Brain Multipliers</h3>
+                <div class="header-actions">
+                  <button type="button" id="btn-v165-cw-toggle" class="auto-toggle-btn">CUSTOM OFF</button>
+                  <button type="button" id="btn-v165-cw-reset" class="btn-ghost">RESET 1.0x</button>
+                </div>
+              </div>
+              <p class="small-muted">
+                Override the default archetype weights with your own 6-axis utility priorities (`0.50x` to `2.00x`). When enabled, the AI PM boosts your chosen domains on every autonomous tick.
+              </p>
+              <div id="v165-cw-sliders"></div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-header">
+                <h3>Live AI Strategic Posture Summary</h3>
+                <span id="v165-cw-badge" class="badge badge-blue mono">ARCHETYPE DEFAULT</span>
+              </div>
+              <div id="v165-cw-summary" class="guide-box"></div>
+              <div class="divider"></div>
+              <button type="button" id="btn-v165-open-v160" class="btn-secondary">OPEN FULL AI PM ARENA (v16.0) ▶</button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="ai_pm_v160.js"></script>
+  <script src="ai_cabinet_v165.js"></script>
 </body>
 </html>

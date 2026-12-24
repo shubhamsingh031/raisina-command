@@ -178,7 +178,8 @@
     ['34 Space/H2 v14.0', () => Boolean(window.RaisinaFeaturesV140)],
     ['35 Quantum v14.5',  () => Boolean(window.RaisinaFeaturesV145)],
     ['36 Core v15.0',     () => Boolean(window.RaisinaCore)],
-    ['37 AI PM v16.0',    () => Boolean(window.RaisinaAIPM)]
+    ['37 AI PM v16.0',    () => Boolean(window.RaisinaAIPM)],
+    ['38 AI Council v16.5', () => Boolean(window.RaisinaAICabinetV165)]
   ];
 
   let activeV120Tab = 'telemetry';
