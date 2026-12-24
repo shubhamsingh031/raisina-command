@@ -5902,3 +5902,73 @@ html[data-theme="daylight"] .v165-minister-card {
 html[data-theme="daylight"] .v165-rib-thought {
   color: #065f46;
 }
+
+/* ==========================================================================
+   WORLD LEADERS AI & LEARNING v17.0 — FOREIGN AI, HORIZON, MEMORY & VERSUS
+   ========================================================================== */
+.v170-rival-card {
+  background: rgba(11, 18, 30, 0.94);
+  border: 1px solid var(--border-brass);
+  border-left: 4px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v170-rival-card.post-aggressive {
+  border-left-color: var(--crimson);
+  background: rgba(239, 68, 68, 0.08);
+}
+.v170-rival-card.post-containment {
+  border-left-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.07);
+}
+.v170-rival-card.post-cooperative {
+  border-left-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.07);
+}
+
+.v170-phase-card {
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--steel-blue);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.v170-phase-card.active-phase {
+  border-color: rgba(245, 158, 11, 0.7);
+  border-top-color: var(--saffron);
+  background: rgba(245, 158, 11, 0.09);
+}
+.v170-phase-card.done-phase {
+  border-color: rgba(16, 185, 129, 0.6);
+  border-top-color: var(--emerald);
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.v170-vs-card {
+  background: rgba(11, 18, 30, 0.94);
+  border: 1px solid var(--border-brass);
+  border-top: 4px solid var(--steel-blue-bright);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.v170-vs-card.leading {
+  border-color: rgba(16, 185, 129, 0.72);
+  border-top-color: var(--emerald);
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.11), rgba(11, 18, 30, 0.95));
+}
+
+html[data-theme="daylight"] .v170-rival-card,
+html[data-theme="daylight"] .v170-phase-card,
+html[data-theme="daylight"] .v170-vs-card {
+  background: #ffffff;
+  color: #0f172a;
+}

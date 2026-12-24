@@ -156,6 +156,7 @@
           <button id="btn-v150-core" class="btn-secondary mono" title="Engine Core v15.0: Fault Isolation, Tick Profiler, State Sanitizer & AI-PM Control Plane (Press .)">🛠️ CORE</button>
           <button id="btn-v160-aipm" class="btn-guide mono" title="Autonomous AI Prime Minister & Co-Pilot Brain (Press \)">🤖 AI PM: OFF</button>
           <button id="btn-v165-council" class="btn-secondary mono" title="AI Cabinet Council, Natural-Language PM Orders, Election AI & Custom Brain (Press ')">🧠 AI COUNCIL</button>
+          <button id="btn-v170-worldai" class="btn-secondary mono" title="Rival Foreign Leaders AI, 5-Year AI Horizon, Self-Learning Memory & Human vs AI Scorecard (Press `)">🌍 WORLD AI</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -4179,6 +4180,78 @@
     </div>
   </div>
   <script src="ai_pm_v160.js"></script>
+    <!-- 45. RIVAL FOREIGN LEADERS AI, 5-YEAR AI HORIZON, SELF-LEARNING & HUMAN VS AI MODAL (v17.0) -->
+  <div id="modal-v170" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v170-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v17.0 · 39 MODULES · RIVAL WORLD LEADERS AI · 5-YEAR AI HORIZON · SELF-LEARNING MEMORY</span>
+          <h2 id="v170-title">Foreign Leaders AI Theatre, 5-Year Horizon, Policy Learning &amp; Human vs. AI</h2>
+        </div>
+        <button type="button" id="btn-close-v170" class="btn-icon" aria-label="Close World AI Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v170-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v170-tab="rivals">1. RIVAL FOREIGN AI (4)</button>
+          <button type="button" class="layer-btn" data-v170-tab="horizon">2. 5-YEAR AI HORIZON</button>
+          <button type="button" class="layer-btn" data-v170-tab="learning">3. SELF-LEARNING MEMORY</button>
+          <button type="button" class="layer-btn" data-v170-tab="versus">4. HUMAN VS. AI PM</button>
+        </div>
+
+        <!-- SUBVIEW 1: 4 AUTONOMOUS RIVAL FOREIGN LEADERS AI -->
+        <div id="v170-panel-rivals" class="v25-subview">
+          <div id="v170-riv-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Four autonomous foreign capitals continuously read India's GDP, alliances, defence posture, and trade flows—executing independent monthly diplomatic, economic, or grey-zone counter-moves.
+          </p>
+          <div id="v170-rivals-grid" class="two-col-grid"></div>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Foreign Capital AI Intelligence Wire</h3>
+              <span id="v170-wire-count" class="badge badge-blue mono">0 INTERCEPTS</span>
+            </div>
+            <div id="v170-wire-log" class="scroll-list" style="max-height:135px;">
+              <div class="alert-item sev-good"><span class="item-body mono">MEA &amp; R&amp;AW signals desk active — foreign capital AI moves appear here automatically.</span></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- SUBVIEW 2: AI PRIME MINISTER 5-YEAR STRATEGIC HORIZON -->
+        <div id="v170-panel-horizon" class="v25-subview hidden">
+          <div id="v170-hor-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Structures your Autonomous AI PM across 4 multi-year governance phases rather than short-term reactions alone.</span>
+            <button type="button" id="btn-v170-hor-toggle" class="auto-toggle-btn on">HORIZON PLANNER ON</button>
+          </div>
+          <div id="v170-phases-grid" class="two-col-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 3: SELF-LEARNING POLICY REINFORCEMENT MEMORY -->
+        <div id="v170-panel-learning" class="v25-subview hidden">
+          <div id="v170-lrn-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Evaluates live Composite Health deltas every quarter and adapts domain confidence weights automatically (`0.75x` to `1.45x`).</span>
+            <div class="header-actions">
+              <button type="button" id="btn-v170-lrn-toggle" class="auto-toggle-btn on">SELF-LEARNING ON</button>
+              <button type="button" id="btn-v170-lrn-reset" class="btn-ghost">RESET MEMORY</button>
+            </div>
+          </div>
+          <div id="v170-lrn-grid" class="tenders-grid"></div>
+        </div>
+
+        <!-- SUBVIEW 4: HUMAN PM VS. AUTONOMOUS AI PM HEAD-TO-HEAD SCORECARD -->
+        <div id="v170-panel-versus" class="v25-subview hidden">
+          <div id="v170-vs-strip" class="realism-kpi-grid"></div>
+          <div id="v170-vs-grid" class="two-col-grid"></div>
+          <div class="atlas-toolbar" style="margin-top:8px;">
+            <span class="small-muted">Every month you govern manually logs under Human PM; every month run in Autonomous mode logs under AI PM.</span>
+            <button type="button" id="btn-v170-vs-reset" class="btn-ghost">RESET LEDGER</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="ai_cabinet_v165.js"></script>
+  <script src="ai_geopolitics_v170.js"></script>
 </body>
 </html>
