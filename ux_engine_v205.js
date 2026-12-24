@@ -64,7 +64,7 @@
     { cat: 'ai',       key: 'F3', ver: 'v18.5', btnId: 'btn-v185-fedai',    name: '6-Zone CM AI, Market AI & Debate', desc: 'Regional CMs AI, FII/DII Sentiment AI, 5-Round Televised Debate & Audit.' },
     { cat: 'ai',       key: 'F4', ver: 'v19.0', btnId: 'btn-v190-intelai',  name: 'R&AW/IB Intel, Media & Risk AI',   desc: '4 Intel Cells, 4 Media Ecosystems, Black-Swan Risk Radar & 8-Agent Matrix.' },
     { cat: 'ai',       key: 'F6', ver: 'v20.0', btnId: 'btn-v200-sovereign',name: 'Sovereign AI-OS Topology & HTML',  desc: '8-Agent SVG Topology, World Arc Director, 4 Shock Gauntlets & HTML Dossier.' },
-    { cat: 'ai',       key: 'F7', ver: 'v21.0', btnId: 'btn-v210-liveops',  name: 'Floating Live AI PM Ops Window',   desc: 'Full-cabinet AI takeover with draggable live choice window & instant handback.' }
+    { cat: 'ai',       key: 'F7', ver: 'v21.5', btnId: 'btn-v210-liveops',  name: 'Advanced AI PM Command Deck (PiP)',desc: 'Floating 4-tab AI window: Live Choices, 3-Mo Planner (F8), Approval Gate, Veto/Undo, Delegation & Sparklines.' }
   ];
 
   let activeV205Tab = 'directory';

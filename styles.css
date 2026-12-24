@@ -6573,3 +6573,221 @@ html[data-theme="daylight"] .v210-choice-why {
 html[data-theme="daylight"] .v210-choice-impact {
   color: #047857;
 }
+
+/* ==========================================================================
+   ADVANCED AI COMMAND PiP v21.5 — PLANNER, APPROVAL GATE, DELEGATION & SPARKS
+   ========================================================================== */
+.v210-pip-window.v215-expanded {
+  width: 540px;
+}
+.v210-pip-window.v215-expanded .v210-choice-feed,
+.v210-pip-window.v215-expanded .v215-panel-scroll {
+  height: 320px;
+}
+
+.v215-top-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.v215-goal-sel {
+  flex: 1;
+  min-width: 150px;
+  background: rgba(15, 23, 42, 0.94);
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  color: #fde68a;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 4px 7px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.v215-gate-btn {
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: 800;
+  border-radius: 5px;
+  border: 1px solid rgba(56, 189, 248, 0.48);
+  background: rgba(56, 189, 248, 0.14);
+  color: #bae6fd;
+  cursor: pointer;
+}
+.v215-gate-btn.supervised {
+  border-color: rgba(245, 158, 11, 0.72);
+  background: rgba(245, 158, 11, 0.22);
+  color: #fef3c7;
+}
+
+.v215-tabs-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+.v215-tab-btn {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 5px 4px;
+  border-radius: 5px;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  background: rgba(15, 23, 42, 0.86);
+  color: #94a3b8;
+  cursor: pointer;
+  text-align: center;
+}
+.v215-tab-btn.active {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.24), rgba(56, 189, 248, 0.22));
+  border-color: rgba(16, 185, 129, 0.72);
+  color: #ecfdf5;
+}
+
+.v215-gate-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.55);
+  border-radius: 6px;
+  padding: 7px 9px;
+}
+.v215-gate-box.hidden {
+  display: none !important;
+}
+.v215-prop-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  background: rgba(11, 18, 30, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 5px;
+  padding: 6px 8px;
+}
+.v215-prop-actions {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.v215-panel-scroll {
+  height: 255px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-right: 3px;
+}
+.v215-panel-scroll.hidden {
+  display: none !important;
+}
+
+.v215-plan-card {
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-left: 3px solid #f59e0b;
+  border-radius: 6px;
+  padding: 7px 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.v215-plan-card.blocked {
+  opacity: 0.55;
+  border-left-color: #ef4444;
+}
+
+.v215-min-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+.v215-min-tile {
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-top: 3px solid #10b981;
+  border-radius: 6px;
+  padding: 8px 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.v215-min-tile.manual {
+  border-top-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.08);
+}
+
+.v215-spark-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+.v215-spark-card {
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 6px;
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.v215-spark-card svg {
+  width: 100%;
+  height: 36px;
+  display: block;
+}
+
+.v215-fb-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 3px;
+  padding-top: 3px;
+  border-top: 1px dashed rgba(148, 163, 184, 0.16);
+}
+.v215-fb-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  color: #cbd5e1;
+  font-size: 9.5px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.v215-fb-btn:hover {
+  border-color: var(--saffron);
+  color: #fef3c7;
+}
+
+.v215-cmd-row {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+.v215-cmd-row input {
+  flex: 1;
+  min-width: 0;
+  background: rgba(15, 23, 42, 0.94);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 5px;
+  color: #f8fafc;
+  font-size: 10.5px;
+  padding: 5px 8px;
+}
+
+html[data-theme="daylight"] .v215-tab-btn,
+html[data-theme="daylight"] .v215-plan-card,
+html[data-theme="daylight"] .v215-min-tile,
+html[data-theme="daylight"] .v215-spark-card,
+html[data-theme="daylight"] .v215-prop-row,
+html[data-theme="daylight"] .v215-cmd-row input {
+  background: #ffffff;
+  color: #0f172a;
+}
+html[data-theme="daylight"] .v215-goal-sel {
+  background: #ffffff;
+  color: #92400e;
+}
