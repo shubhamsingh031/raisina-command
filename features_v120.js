@@ -182,7 +182,8 @@
     ['38 AI Council v16.5', () => Boolean(window.RaisinaAICabinetV165)],
     ['39 World AI v17.0',   () => Boolean(window.RaisinaAIGeoV170)],
     ['40 Opp AI v18.0',     () => Boolean(window.RaisinaAIParlV180)],
-    ['41 Fed AI v18.5',     () => Boolean(window.RaisinaAIFedV185)]
+    ['41 Fed AI v18.5',     () => Boolean(window.RaisinaAIFedV185)],
+    ['42 Intel AI v19.0',   () => Boolean(window.RaisinaAIIntelV190)]
   ];
 
   let activeV120Tab = 'telemetry';

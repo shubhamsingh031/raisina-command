@@ -159,6 +159,7 @@
           <button id="btn-v170-worldai" class="btn-secondary mono" title="Rival Foreign Leaders AI, 5-Year AI Horizon, Self-Learning Memory & Human vs AI Scorecard (Press `)">🌍 WORLD AI</button>
           <button id="btn-v180-oppai" class="btn-guide mono" title="v18.0 40-Module Landmark: Opposition Leader AI, Floor Warfare, AI Speech Studio & 2047 Century Simulator (Press F2)">🏛️ OPP AI</button>
           <button id="btn-v185-fedai" class="btn-secondary mono" title="6-Zone Federal Chief Ministers AI, Dalal Street FII/DII Sentiment AI, Live Debate Arena & 41-Module Inspector (Press F3)">🗺️ FED AI</button>
+          <button id="btn-v190-intelai" class="btn-secondary mono" title="R&amp;AW/IB Intelligence AI, Media Pulse AI, Black-Swan Early Warning Radar &amp; Multi-Agent AI Matrix (Press F4)">🕵️ INTEL AI</button>
           <button id="btn-new-game" class="btn-ghost" title="New Campaign / Briefing">NEW</button>
         </div>
       </div>
@@ -4442,6 +4443,93 @@
     </div>
   </div>
   <script src="ai_parliament_v180.js"></script>
+    <!-- 48. R&AW/IB INTEL AI, MEDIA PULSE, BLACK-SWAN RADAR & MULTI-AGENT MATRIX MODAL (v19.0) -->
+  <div id="modal-v190" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="v190-title">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow mono">RAISINA COMMAND v19.0 · 42 MODULES · R&amp;AW/IB INTEL AI · MEDIA PULSE AI · BLACK-SWAN RADAR · 8-AGENT MATRIX (PRESS F4)</span>
+          <h2 id="v190-title">Intelligence Directorate AI, Media Pulse, Risk Radar &amp; Multi-Agent Control</h2>
+        </div>
+        <button type="button" id="btn-close-v190" class="btn-icon" aria-label="Close Intelligence AI Modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="guide-tabs" id="v190-tabs" role="tablist">
+          <button type="button" class="layer-btn active" data-v190-tab="intel">1. R&amp;AW / IB INTEL AI (4)</button>
+          <button type="button" class="layer-btn" data-v190-tab="media">2. MEDIA &amp; SOCIAL AI (4)</button>
+          <button type="button" class="layer-btn" data-v190-tab="radar">3. BLACK-SWAN RISK RADAR</button>
+          <button type="button" class="layer-btn" data-v190-tab="matrix">4. 8-AGENT AI MATRIX</button>
+        </div>
+
+        <!-- SUBVIEW 1: R&AW / IB / NTRO AUTONOMOUS INTELLIGENCE AI -->
+        <div id="v190-panel-intel" class="v25-subview">
+          <div id="v190-intel-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Direct India's 4 sovereign intelligence cells. Keeping average coverage &ge; 78% generates passive Intel Points, blunts Foreign Capital AI (`v170`) grey-zone pressure, and shields domestic stability.
+          </p>
+          <div id="v190-cells-grid" class="two-col-grid"></div>
+          <article class="panel">
+            <div class="panel-header">
+              <h3>Joint Intelligence Committee (JIC) Signals Feed</h3>
+              <span id="v190-intel-count" class="badge badge-blue mono">0 CABLES</span>
+            </div>
+            <div id="v190-intel-log" class="scroll-list" style="max-height:130px;">
+              <div class="alert-item sev-good"><span class="item-body mono">JIC encrypted feed active — autonomous R&amp;AW/IB/NTRO intercepts appear here.</span></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- SUBVIEW 2: NATIONAL MEDIA & SOCIAL SENTIMENT AI -->
+        <div id="v190-panel-media" class="v25-subview hidden">
+          <div id="v190-med-strip" class="realism-kpi-grid"></div>
+          <div class="two-col-grid">
+            <article class="panel">
+              <div class="panel-header">
+                <h3>4 Autonomous Media &amp; Digital Ecosystems</h3>
+                <span class="mono panel-meta">LIVE SENTIMENT</span>
+              </div>
+              <div id="v190-med-grid" class="action-card-list"></div>
+            </article>
+            <article class="panel">
+              <div class="panel-header">
+                <h3>PMO Communications &amp; Public Outreach</h3>
+                <span class="mono panel-meta">SOFT POWER</span>
+              </div>
+              <p class="small-muted">
+                Holding composite Media Sentiment &ge; 70% generates passive monthly Approval and cools Opposition Unity (`v180`). Below 45% amplifies voter frustration during CPI spikes.
+              </p>
+              <div id="v190-med-actions" class="action-card-list"></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- SUBVIEW 3: BLACK-SWAN EARLY WARNING & PRE-EMPTIVE RISK RADAR -->
+        <div id="v190-panel-radar" class="v25-subview hidden">
+          <div id="v190-rad-strip" class="realism-kpi-grid"></div>
+          <p class="small-muted">
+            Probabilistic risk engine auditing all 42 modules for impending tail-risk shocks. Inoculate any threat above 40% early to neutralize cascading macro or security damage.
+          </p>
+          <div id="v190-rad-grid" class="action-card-list" style="max-height:390px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+
+        <!-- SUBVIEW 4: UNIFIED 8-AGENT AI ECOSYSTEM CONTROL MATRIX -->
+        <div id="v190-panel-matrix" class="v25-subview hidden">
+          <div id="v190-mat-strip" class="realism-kpi-grid"></div>
+          <div class="atlas-toolbar">
+            <span class="small-muted">Global Multi-Agent Intensity:</span>
+            <div class="v95-stance-group" id="v190-intensity-group">
+              <button type="button" class="v95-stance-btn" data-ai-int="calm">CALM (0.75x)</button>
+              <button type="button" class="v95-stance-btn active" data-ai-int="realistic">REALISTIC (1.0x)</button>
+              <button type="button" class="v95-stance-btn" data-ai-int="dynamic">HYPER-DYNAMIC (1.35x)</button>
+            </div>
+            <button type="button" id="btn-v190-full-spectate" class="btn-primary">LAUNCH FULL 8-AGENT SPECTATOR (4X) ▶</button>
+          </div>
+          <div id="v190-mat-grid" class="two-col-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <script src="ai_federal_v185.js"></script>
+  <script src="ai_intelligence_v190.js"></script>
 </body>
 </html>
